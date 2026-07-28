@@ -28,10 +28,10 @@ Built as part of my ongoing work at Akruti Developer Ltd.
 
 <div align="center">
 
-### Welcome & Homepage
+### Live Demo Welcome & Homepage
 ![Homepage screenshot](assets/screenshots/welcome.gif), ![Homepage screenshot](assets/screenshots/home-page.gif)
 
-### Live Demo
+### some more screenshot
 ![Site walkthrough GIF](assets/screenshots/demo.gif)
 
 ### Mobile View
