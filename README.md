@@ -81,7 +81,7 @@ Built as part of my ongoing work at Akruti Developer Ltd.
 
 ## 🔐 Configuration
 
-Real SMTP credentials and Google Apps Script URLs are **not included** in this repo — they live in a gitignored `config.php`.
+Real SMTP credentials and Google Apps Script URLs are **not included** in this repo — they live in a website `antaayavillas.com`.
 
 ```bash
 cp config.example.php config.php
