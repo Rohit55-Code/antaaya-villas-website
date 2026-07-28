@@ -28,8 +28,8 @@ Built as part of my ongoing work at Akruti Developer Ltd.
 
 <div align="center">
 
-### Live Demo Welcome & Homepage
-![Homepage screenshot](assets/screenshots/welcome.gif), ![Homepage screenshot](assets/screenshots/home-page.gif)
+### Live Demo full Website
+![Homepage screenshot](assets/screenshots/welcome.gif), ![Homepage screenshot](assets/screenshots/home-page.gif), ![Homepage screenshot](assets/screenshots/booking-page.gif), ![Homepage screenshot](assets/screenshots/about-page.gif), ![Homepage screenshot](assets/screenshots/attraction-page.gif), ![Homepage screenshot](assets/screenshots/avlclub-page.gif), ![Homepage screenshot](assets/screenshots/contact-page.gif)
 
 ### some more screenshot
 ![Site walkthrough GIF](assets/screenshots/demo.gif)
