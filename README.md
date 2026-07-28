@@ -126,7 +126,7 @@ antaaya-villas-website/
 
 ## 📌 Notes
 
-This repo reflects the site's earlier structure. A separate, more advanced villa configurator build (multiple layout variants, interactive floor plan overlays, PDF brochure export) exists as a follow-on project.
+This repo reflects the site's earlier structure. A separate add-on website for advanced villa configurator build (multiple layout variants, interactive floor plan overlays, PDF brochure export) exists as a follow-on project.
 
 <div align="center">
 
