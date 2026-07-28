@@ -28,8 +28,8 @@ Built as part of my ongoing work at Akruti Developer Ltd.
 
 <div align="center">
 
-### Homepage
-![Homepage screenshot](assets/screenshots/home-page.gif)
+### Welcome & Homepage
+![Homepage screenshot](assets/screenshots/welcome.gif), ![Homepage screenshot](assets/screenshots/home-page.gif)
 
 ### Live Demo
 ![Site walkthrough GIF](assets/screenshots/demo.gif)
