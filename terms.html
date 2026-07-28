@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions | Antaaya Villas</title>
+    <!-- Favicon -->
+    <link rel="icon" href="image/AVL White SVG .svg" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon-size.svg">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&display=swap">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <!-- Navbar Wrapper -->
+        <div class="navbar-wrapper" id="navWrapper">
+            <nav class="navbar" id="navbar">
+
+                <div class="nav-logo-group">
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Akruti White Background Logo.svg" alt="Villa Logo">
+                    </a>
+                    <span class="nav-logo-divider" aria-hidden="true"></span>
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Antaaya Villa Lonavala Logo.png" alt="Villa Logo">
+                    </a>
+                </div>
+
+                <!-- Links -->
+                <ul class="nav-links" role="list">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- Right Actions -->
+                <div class="nav-actions">
+                    <a class="nav-cta" href="booking.html">Book Now</a>
+                    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+            </nav>
+        </div>
+
+        <!-- Mobile Full-Screen Menu -->
+        <div class="nav-mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="avlclub.html">AVL Club</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="booking.html" class="mobile-cta">Book Now</a>
+        </div>
+
+    </header>
+
+    <!-- hero section in front on first bg img-->
+    <style>
+        /* Terms Hero - Fixed Background */
+        .terms-hero {
+            position: relative;
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        .terms-bg-fixed {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: blur(4px) brightness(0.55);
+            transform: scale(1.06);
+            z-index: -1;
+        }
+
+        .terms-overlay-fixed {
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(to bottom,
+                    rgba(0, 0, 0, 0.281) 0%,
+                    rgba(0, 0, 0, 0.493) 60%,
+                    rgba(0, 0, 0, 0.568) 100%);
+            z-index: -1;
+        }
+
+        .terms-scroll-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 200px 32px 80px;
+            animation: termsFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        .terms-main-heading {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(2rem, 5vw, 3.1rem);
+            font-weight: 600;
+            color: #fff;
+            letter-spacing: 0.04em;
+            margin-bottom: 12px;
+            text-align: center;
+            opacity: 0;
+            animation: termsFadeUp 0.9s 0.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .terms-sub-heading {
+            font-size: 13px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 52px;
+            opacity: 0;
+            animation: termsFadeUp 0.9s 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .terms-section {
+            margin-bottom: 40px;
+            opacity: 0;
+            animation: termsFadeUp 0.9s 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .terms-section-title {
+            font-family: 'Jost', sans-serif;
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            font-weight: 300;
+            color: #fff;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .terms-para {
+            font-size: 15px;
+            line-height: 1.75;
+            color: rgba(255, 255, 255, 0.67);
+            letter-spacing: 0.01em;
+            margin-bottom: 12px;
+        }
+
+        .terms-para ol,
+        .terms-para ul,
+        .terms-list {
+            padding-left: 20px;
+            margin-top: 10px;
+            color: rgba(255, 255, 255, 0.67);
+        }
+
+        .terms-para li,
+        .terms-list li {
+            margin-bottom: 8px;
+            color: rgba(255, 255, 255, 0.67);
+        }
+
+        @keyframes termsFadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(28px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+    <!-- Terms & Conditions Page -->
+    <section class="terms-hero">
+        <img src="image/main/avlclub/connection-bg.jpg" alt="Antaaya Villas" class="terms-bg-fixed">
+        <div class="terms-overlay-fixed"></div>
+
+        <div class="terms-scroll-content">
+            <h1 class="terms-main-heading">Terms &amp; Conditions</h1>
+            <p class="terms-sub-heading">Website Terms and Conditions of Use — Please read carefully before using this
+                site</p>
+
+            <!-- About Us -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">About Us</h2>
+                <p class="terms-para">
+                    www.antaayavillas.com is a site operated by Akruti Developers and its group companies (that is,
+                    its affiliates, subsidiaries, ultimate holding company and its subsidiaries) ("we", "our", "us", or
+                    "Akruti").
+                </p>
+            </div>
+
+            <!-- Terms of Website Use -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Terms of Website Use</h2>
+                <p class="terms-para">
+                    These terms of use (together with the documents referred therein) set out the terms on which you may
+                    make use of our website www.antaayavillas.com, www.antaayavillas.in, and any other website or
+                    mobile application operated by us ("Our Sites"), whether as a guest or a registered user. Use of Our
+                    Sites includes accessing, browsing or registering to use Our Sites.
+                </p>
+                <p class="terms-para">
+                    By proceeding to view Our Sites or any part of it, you acknowledge that you have read, understood
+                    and accepted these terms which shall constitute the entire binding agreement between you and Akruti.
+                    These terms may be varied by Akruti from time to time and the revised terms will be deemed to apply
+                    at the relevant time in respect of your registration and/or use of Our Sites. If you do not agree to
+                    these terms, you must not use Our Sites.
+                </p>
+            </div>
+
+            <!-- Changes to These Terms -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Changes to These Terms</h2>
+                <p class="terms-para">
+                    We may revise these terms at any time by amending this page. Please check this page from time to
+                    time to take notice of any changes we made, as they are binding on you.
+                </p>
+            </div>
+
+            <!-- Accuracy of Information -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Accuracy of Information on Our Site</h2>
+                <p class="terms-para">
+                    We may update Our Sites from time to time, and may change the content at any time. Although we make
+                    reasonable efforts to update the information on Our Sites, please note that any of the content may
+                    be out of date at any given time, and we are under no obligation to update it. We do not guarantee
+                    that Our Sites, or their content, will be free from errors or omissions.
+                </p>
+                <p class="terms-para">
+                    The information contained on Our Sites is provided for general guidance and for illustrative
+                    purposes only. Whilst reasonable care has been taken in providing this information, Akruti and its
+                    related companies accept no responsibility for any loss or damage arising out of or related to the
+                    accuracy or completeness of any information contained on Our Sites.
+                </p>
+                <p class="terms-para">
+                    Notwithstanding the generality of the above, please note that:
+                </p>
+                <ol class="terms-list">
+                    <li>All descriptions, dimensions, references to condition and necessary permission for use and
+                        occupation are given in good faith and believed to be correct, but no person should rely on them
+                        as statements of fact.</li>
+                    <li>Commentary, descriptions, figures, calculations, example financial projections, plans, images
+                        and representations are illustrative only.</li>
+                    <li>Images and plans may include artist impressions and computer-generated images which are not to
+                        scale.</li>
+                    <li>Changes to the property may be made during further planning or development stages, and
+                        dimensions, fittings, finishes and specifications are subject to change without notice.</li>
+                    <li>Measurements provided are taken at the widest points of rooms, except on angled walls where the
+                        measurement is taken at the centre of the room.</li>
+                    <li>Apartment numbers are for sales purposes only and postal addresses may differ.</li>
+                    <li>All journey times stated are approximate.</li>
+                </ol>
+            </div>
+
+            <!-- Accessing Our Site -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Accessing Our Site</h2>
+                <p class="terms-para">
+                    Our Sites are made available free of charge. If you are provided with a user identification code or
+                    password as part of our security procedures, you must treat such information as confidential and
+                    must not disclose it to any third party.
+                </p>
+                <p class="terms-para">
+                    We do not guarantee that Our Sites, or any content on them, will always be available or be
+                    uninterrupted. We may suspend, withdraw, discontinue or change all or any part of Our Sites without
+                    notice. We will not be liable to you if for any reason any of Our Sites are unavailable at any time
+                    or for any period.
+                </p>
+            </div>
+
+            <!-- Intellectual Property -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Intellectual Property Rights</h2>
+                <p class="terms-para">
+                    We are the owner or the licensee of all intellectual property rights in Our Sites, and in the
+                    material published on them. All copyright, database rights and any other intellectual property
+                    rights which subsist in the design, layout, processes, functions, data and content of Our Sites are
+                    the property of Akruti or our licensors.
+                </p>
+                <p class="terms-para">
+                    No part of Our Sites, their content or any of their underlying software and databases may be copied,
+                    reproduced, shared with third parties, reverse engineered, or used to create any derivative work
+                    without our prior written consent. You must not use any part of the content on Our Sites for
+                    commercial purposes without obtaining a licence to do so from us or our licensors.
+                </p>
+            </div>
+
+            <!-- Limitation of Liability -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Limitation of Our Liability</h2>
+                <p class="terms-para">
+                    To the extent permitted by law, we exclude all conditions, warranties, representations or other
+                    terms which may apply to Our Sites or any content on them, whether express or implied. We will not
+                    be liable to any user for any loss or damage, whether in contract, tort (including negligence),
+                    breach of statutory duty, or otherwise, arising under or in connection with use of, or inability to
+                    use, Our Sites.
+                </p>
+                <p class="terms-para">
+                    If you are a business user, we will not be liable for: loss of profits, sales, business, or revenue;
+                    business interruption; loss of anticipated savings; loss of business opportunity, goodwill or
+                    reputation; or any indirect or consequential loss or damage.
+                </p>
+            </div>
+
+            <!-- Viruses -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Viruses</h2>
+                <p class="terms-para">
+                    We do not guarantee that Our Sites will be secure or free from bugs or viruses. You are responsible
+                    for configuring your information technology, computer programmes and platform in order to access Our
+                    Sites. You should use your own virus protection software.
+                </p>
+                <p class="terms-para">
+                    You must not misuse Our Sites by knowingly introducing viruses, trojans, worms, logic bombs or other
+                    material which is malicious or technologically harmful. By breaching this provision, you would
+                    commit a criminal offence under the Information Technology Act, 2000. We will report any such breach
+                    to the relevant law enforcement authorities.
+                </p>
+            </div>
+
+            <!-- Links -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Links</h2>
+                <p class="terms-para">
+                    Where Our Sites contain links to other sites and resources provided by third parties, these links
+                    are provided for your information only. We have no control over the contents of those sites or
+                    resources and assume no responsibility for the content of websites linked on Our Sites.
+                </p>
+                <p class="terms-para">
+                    You may link to our home page, provided you do so in a way that is fair and legal and does not
+                    damage our reputation or take advantage of it. Our Site must not be framed on any other site, nor
+                    may you create a link to any part of Our Site other than the home page.
+                </p>
+            </div>
+
+            <!-- Indemnity -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Indemnity</h2>
+                <p class="terms-para">
+                    If you breach any of the terms and conditions or any law or do any act or deed that affects our
+                    rights or of the third parties, we reserve the right to terminate your right to use Our Sites
+                    forthwith without any notice to you. You shall also be liable to indemnify us, our respective
+                    subsidiaries, affiliates, associates, directors, officers, agents and employees and hold us harmless
+                    from any claim or demand arising out of any such breach by you.
+                </p>
+            </div>
+
+            <!-- Other Applicable Terms -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Other Applicable Terms</h2>
+                <p class="terms-para">
+                    For information about Akruti's data protection practices, please read Akruti's Privacy Policy. This
+                    policy explains how Akruti treats your personal information and protects your privacy when you use
+                    Our Sites. You agree to the use of your data in accordance with Akruti's Privacy Policies.
+                </p>
+            </div>
+
+            <!-- Applicable Law -->
+            <div class="terms-section">
+                <h2 class="terms-section-title">Applicable Law</h2>
+                <p class="terms-para">
+                    These terms, its subject matter and its formation, shall be governed by the laws of India and the
+                    Courts of Mumbai shall have exclusive jurisdiction in respect of any matter or dispute arising out
+                    of or in respect of these terms.
+                </p>
+                <p class="terms-para"
+                    style="color: rgba(255,255,255,0.45); font-size: 14px; text-align: center; margin-top: 40px;">
+                    Thank you for visiting our sites.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <!-- Left Logo -->
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo">
+                </a>
+
+                <span>|</span>
+
+                <a href="index.html">
+                    <img src="image/AVL White SVG .svg" alt="AVL Logo" style="width: 80px;">
+                </a>
+            </div>
+
+            <div class="footer-logo-right">
+                <a href="index.html">
+                    <img src="image/Antaaya Villa Lonavala Logo.png" alt="Akruti Logo">
+                </a>
+            </div>
+        </div>
+
+        <!-- Middle Section -->
+        <div class="footer-middle">
+            <!-- India Map -->
+            <div class="footer-map">
+                <img src="image/white-world-map.png" alt="India Map">
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <!--<li><a href="#">Career</a></li>-->
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>NH-4 Mumbai-Pune Highway,<br>
+                    Lonavala, Pune,<br>
+                    Maharashtra, India. - 410405</p>
+
+                <p>Email: avlinfoakruti@gmail.com</p>
+                <p>Phone: +91 8007-44-9944</p>
+
+                <div class="social-icons footer-follow-icons">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 Akruti Developer. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>|</span>
+                <a href="terms.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+91 8007-44-9944" class="floating-btn all-btn" title="Contact All">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918007449944" class="floating-btn whatsapp-btn" title="Contact on WhatsApp"
+            target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

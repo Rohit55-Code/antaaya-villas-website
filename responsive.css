@@ -1,0 +1,3759 @@
+﻿/* ================================================================
+   RESPONSIVE.CSS — Antaaya Villas
+   Complete system — DO NOT edit style.css for responsive rules
+
+   4 MAJOR BREAKPOINTS:
+   ┌─────────────────────────────────────────────────────────┐
+   │  @media (max-width: 1440px)  — Large / Wide Laptop      │
+   │  @media (max-width: 1024px)  — Small Laptop             │
+   │  @media (max-width: 768px)   — Tablet                   │
+   │  @media (max-width: 425px)   — Mobile & below           │
+   └─────────────────────────────────────────────────────────┘
+
+   SECTIONS IN THIS FILE:
+   01. Global Base
+   02. Navbar
+   03. Index Landing Hero  (index.html)
+   04. Home Hero Animated  (home.html — logo + headings)
+   05. Home About Section
+   06. Home Scene / AVL Club Banner
+   07. Home Attractions Banner
+   08. About Page Hero
+   09. About Grid & Image Section
+   10. AVL Club Page Hero
+   11. AVL Club Amenities Slider
+   12. Attractions Page Hero
+   13. Attractions Carousel Section
+   14. Contact Page Hero
+   15. Contact Form & Info
+   16. Contact Map Section
+   17. Booking Page Hero
+   18. Booking Villa Form
+   19. Footer
+   20. Floating Buttons
+   21. Scroll Hints
+================================================================ */
+
+
+/* ================================================================
+   01. GLOBAL BASE
+================================================================ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+img,
+video {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* ================================================================
+   02. NAVBAR
+   Base desktop:  logo 48px | links 14px | CTA 13px | max-w 1300px
+   style.css already has 680px collapse — we add 1440/1024/768/425
+================================================================ */
+
+/* ── 1440px: Large laptop ── */
+@media (max-width: 1440px) {
+    .navbar-wrapper {
+        padding: 18px 20px;
+    }
+
+    .navbar {
+        max-width: 100%;
+        gap: 10px;
+        padding: 8px 12px 8px 18px;
+    }
+
+    .nav-logo img {
+        height: 44px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        padding: 6px 13px;
+    }
+
+    .nav-cta {
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+}
+
+/* ── 1024px: Small laptop ── */
+@media (max-width: 1024px) {
+    .navbar-wrapper {
+        padding: 14px 14px;
+    }
+
+    .navbar {
+        gap: 6px;
+        padding: 7px 10px 7px 14px;
+    }
+
+    .nav-logo img {
+        height: 38px;
+    }
+
+    .nav-logo-divider {
+        height: 24px;
+    }
+
+    .nav-links {
+        gap: 2px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+        padding: 5px 9px;
+    }
+
+    .nav-cta {
+        font-size: 11px;
+        padding: 7px 14px;
+    }
+}
+
+/* ── 768px: Tablet — hide links, show hamburger ── */
+@media (max-width: 768px) {
+    .navbar-wrapper {
+        padding: 12px 12px;
+    }
+
+    .navbar {
+        grid-template-columns: 1fr auto;
+        padding: 7px 10px 7px 14px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-hamburger {
+        display: flex;
+    }
+
+    .nav-logo img {
+        height: 36px;
+    }
+}
+
+/* ── 425px: Mobile ── */
+@media (max-width: 425px) {
+    .navbar-wrapper {
+        padding: 10px 8px;
+    }
+
+    .navbar {
+        padding: 6px 8px 6px 10px;
+    }
+
+    .nav-logo img {
+        height: 30px;
+    }
+
+    .nav-logo-divider {
+        height: 18px;
+    }
+
+    .nav-logo-group {
+        gap: 3px;
+    }
+
+    /* Mobile full-screen overlay menu */
+    .nav-mobile-menu a {
+        font-size: 20px !important;
+        padding: 8px 22px !important;
+    }
+
+    .nav-mobile-menu .mobile-cta {
+        font-size: 13px !important;
+        padding: 10px 30px !important;
+        margin-top: 14px !important;
+    }
+}
+
+
+/* ================================================================
+   03. INDEX.HTML — Landing Splash Hero
+   Classes: .hero  .hero-video  .hero-overlay  .hero-branding
+            .hero-branding-logo-akruti  .hero-branding-logo
+            .hero-logo-wrap  .hero-subtitle  .hero-heading
+            .hero-text  .hero-btn
+   Base:  branding-akruti 220px | branding-logo 350px
+          subtitle 24px | heading 40px | text 17px | btn 16px
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .hero {
+        height: 100vh;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .hero-video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .hero-overlay {
+        max-width: 1000px;
+        height: 82vh;
+        padding: 0 24px;
+    }
+
+    .hero-branding {
+        height: 28vh;
+        margin-top: 60px;
+    }
+
+    .hero-branding-logo-akruti {
+        max-width: 210px;
+    }
+
+    .hero-branding-logo {
+        max-width: 340px;
+    }
+
+    .hero-logo-wrap {
+        max-width: 380px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-heading {
+        font-size: 38px;
+        margin: 26px 8px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .hero-btn {
+        font-size: 15px;
+        padding: 11px 30px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .hero {
+        height: 100vh !important;
+        width: 100% !important;
+        overflow: hidden !important;
+    }
+
+    .hero-video {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+
+    .hero-overlay {
+        max-width: 100%;
+        height: 80vh;
+        padding: 0 20px;
+    }
+
+    .hero-branding {
+        height: 28vh;
+        margin-top: 50px;
+    }
+
+    .hero-branding-logo-akruti {
+        max-width: 200px;
+    }
+
+    .hero-branding-logo {
+        max-width: 320px;
+    }
+
+    .hero-logo-wrap {
+        max-width: 360px;
+    }
+
+    .hero-subtitle {
+        font-size: 20px;
+    }
+
+    .hero-heading {
+        font-size: 34px;
+        margin: 22px 6px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+        max-width: 540px;
+    }
+
+    .hero-btn {
+        font-size: 14px;
+        padding: 10px 28px;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .hero {
+        height: 100vh !important;
+        width: 100% !important;
+        overflow: hidden !important;
+    }
+
+    .hero-video {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+
+    .hero-overlay {
+        height: 80vh;
+        padding: 0 18px;
+    }
+
+    .hero-branding {
+        height: 28vh;
+        margin-top: 40px;
+    }
+
+    .hero-branding-logo-akruti {
+        max-width: 180px;
+    }
+
+    .hero-branding-logo {
+        max-width: 280px;
+    }
+
+    .hero-logo-wrap {
+        max-width: 320px;
+    }
+
+    .hero-subtitle {
+        font-size: 17px;
+        letter-spacing: 0.06em;
+    }
+
+    .hero-heading {
+        font-size: 28px;
+        margin: 18px 4px;
+    }
+
+    .hero-text {
+        font-size: 14px;
+        max-width: 88%;
+        margin-bottom: 40px;
+    }
+
+    .hero-btn {
+        font-size: 13px;
+        padding: 10px 24px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .hero {
+        height: 100vh !important;
+        width: 100% !important;
+        overflow: hidden !important;
+    }
+
+    .hero-video {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+
+    .hero-overlay {
+        height: 70vh;
+        padding: 0 10px;
+        margin-bottom: 50px;
+    }
+
+    .hero-branding {
+        height: 26vh;
+        margin-top: 0;
+    }
+
+    .hero-branding-logo-akruti {
+        max-width: 155px;
+        margin-bottom: 0 !important;
+    }
+
+    .hero-branding-logo {
+        max-width: 240px;
+        margin-bottom: -28px !important;
+    }
+
+    .hero-logo-wrap {
+        max-width: 270px;
+        margin-top: -18px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    .hero-heading {
+        font-size: 22px;
+        margin: 12px 2px;
+    }
+
+    .hero-text {
+        font-size: 12.5px;
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .hero-btn {
+        font-size: 12px;
+        padding: 9px 20px;
+    }
+}
+
+
+/* ================================================================
+   04. HOME.HTML — Animated Logo + Page Headings
+   Classes: #home .logo-block  #home .logo-block img  #home .v-divider
+            #home .page-heading  (also #avlclub mirrors same styles)
+   Base:  logo-block 250px | v-divider height 90px | heading 38px
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+
+    #home .logo-block,
+    #avlclub .logo-block {
+        width: 230px;
+    }
+
+    #home .logo-block img,
+    #avlclub .logo-block img {
+        width: 230px;
+    }
+
+    #home .hero-left {
+        width: 90%;
+        margin: 0 auto;
+
+    }
+
+    #home .page-heading {
+        font-size: 36px;
+
+
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+
+    #home .logo-block,
+    #avlclub .logo-block {
+        width: 200px;
+    }
+
+    #home .logo-block img,
+    #avlclub .logo-block img {
+        width: 200px;
+    }
+
+    #home .v-divider.show,
+    #avlclub .v-divider.show {
+        height: 75px;
+    }
+
+    #home .page-heading {
+        font-size: 30px;
+        letter-spacing: 0.05em;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+
+    #home .logo-block,
+    #avlclub .logo-block {
+        width: 155px;
+    }
+
+    #home .logo-block img,
+    #avlclub .logo-block img {
+        width: 155px;
+    }
+
+    #home .v-divider,
+    #avlclub .v-divider {
+        margin: 0 12px;
+    }
+
+    #home .v-divider.show,
+    #avlclub .v-divider.show {
+        height: 65px;
+    }
+
+    #home .page-heading {
+        font-size: 22px !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 0.3rem !important;
+        letter-spacing: 0.04em !important;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    #home .hero-head-overlay {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 12px !important;
+        margin: 0 auto !important;
+    }
+
+    #home .hero-logo-stage {
+        overflow: hidden !important;
+    }
+
+    #home .center-stage {
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 20px !important;
+    }
+
+    #home .logo-block {
+        width: 180px !important;
+        margin: 0 auto !important;
+    }
+
+    #home #logoLeft {
+        animation: homeLogoMobileUp 2.8s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+    }
+
+    #home #logoRight {
+        animation: homeLogoMobileDown 2.8s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+        animation-delay: 1s !important;
+    }
+
+    #home .logo-block img {
+        width: 180px !important;
+    }
+
+    #home .v-divider.show,
+    #home .v-divider {
+        display: none !important;
+        opacity: 0 !important;
+        height: 0 !important;
+        margin: 0 !important;
+    }
+
+    #home .hero-left .page-heading {
+        font-size: 15px !important;
+        letter-spacing: 0.03em !important;
+        gap: 0.2rem !important;
+    }
+}
+
+@keyframes homeLogoMobileUp {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(6px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes homeLogoMobileDown {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(-6px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 425px) {
+    #avlclub .hero-logo-stage {
+        overflow: hidden !important;
+    }
+
+    #avlclub .center-stage {
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 30px !important;
+    }
+
+    #avlclub .logo-block {
+        width: 180px !important;
+        margin: 0 auto !important;
+    }
+
+    #avlclub #logoLeft {
+        animation: homeLogoMobileUp 2.8s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+    }
+
+    #avlclub #logoRight {
+        animation: homeLogoMobileDown 2.8s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+        animation-delay: 1s !important;
+    }
+
+    #avlclub .logo-block img {
+        width: 180px !important;
+    }
+
+    #avlclub .v-divider.show,
+    #avlclub .v-divider {
+        display: none !important;
+        opacity: 0 !important;
+        height: 0 !important;
+        margin: 0 !important;
+    }
+}
+
+
+/* ================================================================
+   05. HOME.HTML — About Section
+   Classes: .home-about  .home-about-content  .home-about-image-wrap
+            .home-about-text  .home-about-heading  .home-about-heading em
+            .home-about-body  .logos-container  .home-about-logo
+            .home-about-buttons  .btn
+   Base:  section 95vw / 100vh / padding 160px 60px
+          image-wrap 900px × 650px  |  heading 46px  |  body 14px
+   NOTE: style.css has an @media(max-width:780px) block — we keep it
+         and add our 4 breakpoints on top.
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .home-about {
+        height: auto;
+        padding: 140px 50px 80px;
+        max-width: 100%;
+    }
+
+    .home-about-content {
+        gap: 80px;
+    }
+
+    .home-about-image-wrap {
+        width: 680px;
+        height: 540px;
+    }
+
+    .home-about-heading {
+        font-size: 43px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .home-about {
+        height: auto;
+        padding: 110px 32px 70px;
+    }
+
+    .home-about-content {
+        gap: 48px;
+    }
+
+    .home-about-image-wrap {
+        width: 460px;
+        height: 400px;
+    }
+
+    .home-about-heading {
+        font-size: 36px;
+    }
+
+    .home-about-heading em {
+        font-size: 30px;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .home-about {
+        height: auto;
+        padding: 80px 20px 60px;
+    }
+
+    .home-about-content {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .home-about-image-wrap {
+        width: 100%;
+        height: 360px;
+        flex: none;
+    }
+
+    .home-about-text {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .home-about-heading {
+        font-size: 32px;
+    }
+
+    .home-about-heading em {
+        font-size: 26px;
+    }
+
+    .home-about-body {
+        font-size: 13.5px;
+    }
+
+    .logos-container {
+        gap: 14px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+
+    .home-about-logo {
+        height: 36px;
+    }
+
+    .home-about-buttons {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0 40px !important;
+        justify-content: space-between;
+        margin-top: 24px;
+    }
+
+    .home-about-buttons .btn {
+        flex: 1 1 48%;
+        min-width: 120px;
+        padding: 10px 16px;
+        font-size: 11px;
+        justify-content: center;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .home-about {
+        padding: 60px 14px 50px;
+    }
+
+    .home-about-image-wrap {
+        height: 250px;
+    }
+
+    .home-about-heading {
+        font-size: 26px;
+    }
+
+    .home-about-heading em {
+        font-size: 22px;
+    }
+
+    .home-about-body {
+        font-size: 12.5px;
+        line-height: 1.8;
+    }
+
+    .home-about-logo {
+        height: 28px;
+    }
+
+    .logos-container {
+        gap: 10px;
+    }
+
+    .home-about-rule {
+        width: 60px;
+    }
+
+    .btn {
+        font-size: 11px;
+        padding: 11px 18px;
+    }
+}
+
+
+/* ================================================================
+   06. HOME.HTML — Scene / AVL Club Banner
+   Classes: .scene  .content  .overlay  .logo-wrap  .heading-block
+            .line1  .line1 .big  .line2  .line2 .accent  .dash
+            .body-text  .bottom-block  .next-btn  .scroll-hint
+   Base:  content max-width 600px / padding 48px 52px
+          line1 clamp(25,5.5vw,35)  big clamp(60,10vw,80)
+          body-text clamp(14,1.35vw,17)
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .scene .content {
+        max-width: 560px;
+        padding: 44px 48px 52px;
+    }
+
+    .scene .logo-wrap {
+        margin-top: 50%;
+    }
+
+    .scene .bottom-block {
+        margin-bottom: 90px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .scene .content {
+        max-width: 480px;
+        padding: 28px 28px 32px;
+    }
+
+    .scene .logo-wrap {
+        margin-top: 60% !important;
+    }
+
+    .scene .logo-wrap img {
+        height: 30px;
+    }
+
+    .scene .line1 {
+        font-size: clamp(18px, 3.5vw, 28px);
+    }
+
+    .scene .line1 .big {
+        font-size: clamp(48px, 8.5vw, 68px);
+    }
+
+    .scene .line2 {
+        font-size: clamp(18px, 3.5vw, 28px);
+    }
+
+    .scene .line2 .accent {
+        font-size: clamp(48px, 8.5vw, 68px);
+    }
+
+    .scene .body-text {
+        font-size: 15px !important;
+        max-width: 360px;
+    }
+
+    .scene .bottom-block {
+        margin-bottom: 180px;
+    }
+
+    .scene .scroll-hint {
+        right: 24px;
+        bottom: 40px;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .scene {
+        height: 100vh;
+        min-height: 580px;
+    }
+
+    .content {
+        max-width: 60%;
+        padding: 28px 24px 34px;
+    }
+
+    .overlay {
+        background: linear-gradient(160deg,
+                rgba(6, 6, 6, 0.90) 0%,
+                rgba(6, 6, 6, 0.82) 32%,
+                rgba(6, 6, 6, 0.45) 62%,
+                rgba(6, 6, 6, 0.05) 100%);
+    }
+
+    .logo-wrap {
+        margin-top: 60%;
+    }
+
+    .logo-wrap img {
+        height: 28px;
+    }
+
+    .line1 {
+        font-size: clamp(18px, 4.5vw, 22px);
+    }
+
+    .line1 .big {
+        font-size: clamp(44px, 10vw, 58px);
+    }
+
+    .line2 {
+        font-size: clamp(18px, 4.5vw, 22px);
+    }
+
+    .line2 .accent {
+        font-size: clamp(44px, 10vw, 58px);
+    }
+
+    .body-text {
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .bottom-block {
+        margin-bottom: 140px;
+        gap: 14px;
+    }
+
+    .scroll-hint {
+        right: 16px;
+        bottom: 30px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .content {
+        max-width: 90%;
+        padding: 20px 16px 24px;
+    }
+
+    .logo-wrap {
+        margin-top: 70% !important;
+    }
+
+    .logo-wrap img {
+        height: 25px;
+    }
+
+    .line1 {
+        font-size: clamp(15px, 5.5vw, 22px);
+    }
+
+    .line1 .big {
+        font-size: clamp(36px, 11vw, 52px);
+    }
+
+    .line2 {
+        font-size: clamp(15px, 5.5vw, 22px);
+    }
+
+    .line2 .accent {
+        font-size: clamp(36px, 11vw, 52px);
+    }
+
+    .dash {
+        width: 14px;
+    }
+
+    .body-text {
+        font-size: 12.5px;
+        line-height: 1.72;
+    }
+
+    .next-btn {
+        font-size: 0.64rem;
+        padding: 7px 14px;
+        gap: 10px;
+    }
+
+    .next-btn .arrow {
+        width: 24px;
+        height: 24px;
+    }
+
+    .bottom-block {
+        margin-bottom: 270px !important;
+        gap: 10px !important;
+    }
+
+    .scroll-hint {
+        display: none;
+    }
+}
+
+/* ================================================================
+   HOME AKRUTI ABOUT SECTION
+================================================================ */
+
+@media (max-width: 1024px) {
+    .about-left {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .about-intro {
+        font-size: 14px !important;
+    }
+
+    .aboutimg {
+        width: 380px !important;
+        height: auto;
+
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-akruti {
+        width: 100%;
+        height: 70vh !important;
+
+
+    }
+
+    .about-container {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        gap: 50px !important;
+        align-items: flex-start !important;
+        padding: 0 20px !important;
+    }
+
+    .about-left {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 16px !important;
+        align-items: center !important;
+        text-align: center !important;
+        width: 100% !important;
+        order: 1 !important;
+    }
+
+    .about-left h1 {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .about-intro {
+        font-size: 13px !important;
+        letter-spacing: 1px !important;
+        margin: 0 !important;
+    }
+
+    .about-intro::after {
+        display: none !important;
+    }
+
+    .aboutimg {
+        width: 280px !important;
+        height: auto !important;
+        display: block !important;
+        margin: 0 auto !important;
+    }
+
+    .about-right {
+        font-size: 14px !important;
+        width: 100% !important;
+        order: 2 !important;
+        text-align: center !important;
+    }
+
+    .about-right p {
+        text-align: left !important;
+        margin-bottom: 18px !important;
+    }
+
+    .contact-btn {
+        display: flex !important;
+        justify-content: left !important;
+        align-items: center !important;
+        margin-top: 20px !important;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+
+    .about-container {
+        gap: 40px !important;
+        padding: 0 1px !important;
+        grid-template-columns: 1fr !important;
+    }
+
+    .about-left {
+        gap: 14px !important;
+        width: 100% !important;
+        order: 1 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .about-left h1 {
+        margin: 0 !important;
+    }
+
+    .about-intro {
+        font-size: 11px !important;
+        letter-spacing: 0.8px !important;
+        margin: 0 !important;
+    }
+
+    .aboutimg {
+        width: 200px !important;
+        height: auto !important;
+        display: block !important;
+        margin: 0 auto !important;
+    }
+
+    .about-right {
+        font-size: 12px !important;
+        width: 100% !important;
+        order: 2 !important;
+        text-align: center !important;
+    }
+
+    .about-right p {
+        text-align: left !important;
+        margin-bottom: 14px !important;
+        font-size: 12px !important;
+    }
+
+    .about-right p strong {
+        font-weight: 700 !important;
+    }
+
+    .contact-btn {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        font-size: 12px !important;
+        margin-top: 16px !important;
+    }
+}
+
+
+/* ================================================================
+   07. HOME.HTML — Attractions Banner Section
+   Classes: .attraction-home-section  .attraction-content
+            .attraction-content h1  .attraction-content p
+   Base:  h1 72px / p 16px / section 100vh
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .attraction-content h1 {
+        font-size: 64px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .attraction-content h1 {
+        font-size: 54px;
+    }
+
+    .attraction-content p {
+        font-size: 15px;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .attraction-content h1 {
+        font-size: 44px;
+        line-height: 1.14;
+    }
+
+    .attraction-content p {
+        font-size: 14px;
+        margin-bottom: 26px;
+    }
+
+    .attraction-content {
+        width: 94%;
+        padding: 18px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .attraction-content {
+        width: 96%;
+        padding: 14px;
+    }
+
+    .attraction-content h1 {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    .attraction-content p {
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+}
+
+
+/* ================================================================
+   08. ABOUT.HTML — Hero Overlay
+   Classes: #about .hero-head-overlay  #about .about-logo
+            #about .about-heading  .line1  .line2  .line3
+            #about .about-cta  #about .about-tag
+   Base:  logo 180px | line2 clamp(68,12vw,130) | padding 3rem 2rem
+   SAME STRUCTURE USED BY avlclub.html (#avlclub) AND booking.html (#about)
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+
+    #about .hero-head-overlay,
+    #avlclub .hero-head-overlay {
+        padding: 3rem 2.5rem;
+    }
+
+    #about .about-logo,
+    #avlclub .about-logo {
+        max-width: 170px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+
+    #about .hero-head-overlay,
+    #avlclub .hero-head-overlay {
+        padding: 2.8rem 2rem;
+    }
+
+    #about .about-logo,
+    #avlclub .about-logo {
+        max-width: 155px;
+    }
+
+    #about .about-heading .line2,
+    #avlclub .about-heading .line2 {
+        font-size: clamp(64px, 11vw, 115px);
+    }
+
+    #about .about-heading .line1,
+    #about .about-heading .line3,
+    #avlclub .about-heading .line1,
+    #avlclub .about-heading .line3 {
+        font-size: clamp(14px, 3vw, 24px);
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+
+    #about .hero-head-overlay,
+    #avlclub .hero-head-overlay {
+        padding: 2rem 1.5rem;
+    }
+
+    #about .about-logo,
+    #avlclub .about-logo {
+        max-width: 140px;
+        margin-bottom: 8px;
+    }
+
+    #about .about-heading .line2,
+    #avlclub .about-heading .line2 {
+        font-size: clamp(56px, 13vw, 100px);
+    }
+
+    #about .about-heading .line1,
+    #about .about-heading .line3,
+    #avlclub .about-heading .line1,
+    #avlclub .about-heading .line3 {
+        font-size: clamp(13px, 2.8vw, 22px);
+        letter-spacing: 0.16em;
+    }
+
+    #about .about-cta,
+    #avlclub .about-cta {
+        margin-top: 1.6rem;
+        padding: 10px 22px;
+        font-size: 11px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+
+    #about .hero-head-overlay,
+    #avlclub .hero-head-overlay {
+        padding: 1.5rem 1rem;
+    }
+
+    #about .about-logo,
+    #avlclub .about-logo {
+        max-width: 115px;
+        margin-bottom: 6px;
+    }
+
+    #about .about-heading .line2,
+    #avlclub .about-heading .line2 {
+        font-size: clamp(42px, 15vw, 72px);
+    }
+
+    #about .about-heading .line1,
+    #about .about-heading .line3,
+    #avlclub .about-heading .line1,
+    #avlclub .about-heading .line3 {
+        font-size: clamp(11px, 3.2vw, 18px);
+        letter-spacing: 0.13em;
+    }
+
+    #about .about-cta,
+    #avlclub .about-cta {
+        margin-top: 1.2rem;
+        padding: 9px 18px;
+        font-size: 10.5px;
+    }
+
+    #about .about-tag,
+    #avlclub .about-tag {
+        font-size: 10px;
+        letter-spacing: 0.16em;
+        margin-bottom: 0.8rem;
+    }
+}
+
+
+/* ================================================================
+   09. ABOUT.HTML — Travel / Grid Section  (about page only)
+   Classes: .travel-about  .about-grid  .about-title
+            .about-main-head  .about-main-head-sm  .about-image
+            .about-copy  .island-section  .image-grid  .image-card
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .travel-about {
+        height: auto;
+        min-height: 70vh;
+        padding: 90px 6vw;
+    }
+
+    .about-grid {
+        width: 100%;
+        gap: 5vw;
+    }
+
+    .about-title .about-main-head {
+        font-size: 80px;
+    }
+
+    .about-image {
+        height: 500px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .travel-about {
+        height: auto;
+        padding: 80px 5vw;
+    }
+
+    .about-grid {
+        gap: 4vw;
+    }
+
+    .about-title .sans-line {
+        font-size: 20px !important;
+        letter-spacing: 0.1em;
+
+    }
+
+    .about-title .about-main-head {
+        font-size: 60px !important;
+    }
+
+    .about-title .about-main-head-sm {
+        font-size: 40px !important;
+    }
+
+    .about-copy p {
+        font-size: 0.9rem !important;
+    }
+
+    .about-image {
+        height: 420px !important;
+    }
+
+    /* Island section */
+    .island-section {
+        padding: 40px 4% !important;
+        padding-bottom: 80px !important;
+    }
+
+    .island-section .title {
+        font-size: 26px !important;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .travel-about {
+        padding: 60px 3vw !important;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr !important;
+        gap: 3rem;
+        width: 100%;
+    }
+
+    .about-title .about-main-head {
+        font-size: 72px !important;
+    }
+
+    .about-title .about-main-head-sm {
+        font-size: 46px !important;
+    }
+
+    .about-copy p {
+        font-size: 14px !important;
+    }
+
+    .about-image {
+        height: 380px;
+        width: 100%;
+    }
+
+    /* Island section */
+    .island-section {
+        padding: 40px 3% !important;
+        padding-bottom: 80px !important;
+    }
+
+    .island-section .title {
+        font-size: 24px !important;
+    }
+
+    .description {
+        text-align: justify !important;
+
+    }
+
+    .description p {
+        margin-bottom: 11px !important;
+    }
+
+    .image-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .image-card img {
+        height: 230px;
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .travel-about {
+        padding: 50px 3vw !important;
+    }
+
+    .about-title .about-main-head {
+        font-size: 52px !important;
+    }
+
+    .about-title .about-main-head-sm {
+        font-size: 34px !important;
+    }
+
+    .about-copy p {
+        font-size: 13px !important;
+    }
+
+    .about-image {
+        height: 270px !important;
+    }
+
+    /* Island section */
+    .island-section {
+        padding: 30px 3% !important;
+        padding-bottom: 50px;
+    }
+
+    .island-section .title {
+        font-size: 20px !important;
+        margin-bottom: 20px;
+    }
+
+    .description {
+        font-size: 12px !important;
+        margin-bottom: 28px;
+    }
+
+    .image-card img {
+        height: 195px;
+    }
+}
+
+
+/* ================================================================
+   10. AVLCLUB.HTML — Hero  (mirrors #about — already covered in §08)
+   Additional avlclub-specific overrides only
+================================================================ */
+
+/* NOTE: hero scroll hint position for #avlclub is handled by the shared
+   scroll-hints section at the end of this file. */
+
+
+/* ================================================================
+   11. AVLCLUB.HTML — Amenities Slider
+   Inline <style> inside avlclub.html:
+     #amenities  .section-header  .section-label  .section-heading
+     .tagline-wrap  .slider-outer  .card (flex-0-0 var(--card-w) = 560px)
+     .card-title h3  .card-desc p  .arrow-btn  .counter
+   Base: card 560×400px | section-heading clamp(32,4.5vw,58)
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    #amenities {
+        height: auto;
+        min-height: 100vh;
+        padding: 48px 0 !important;
+    }
+
+    .slider-outer {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    .card {
+        flex: 0 0 500px;
+        height: 380px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    #amenities {
+        padding: 40px 0 !important;
+    }
+
+    .section-header {
+        margin-bottom: 24px !important;
+        padding: 0 20px !important;
+    }
+
+    .section-heading {
+        font-size: clamp(28px, 4.2vw, 48px);
+    }
+
+    .tagline-wrap {
+        font-size: 13px !important;
+    }
+
+    .card {
+        flex: 0 0 420px !important;
+        height: 340px !important;
+    }
+
+    .card-title h3 {
+        font-size: 20px !important;
+    }
+
+    .card-desc p {
+        font-size: 13.5px !important;
+    }
+
+    .slider-track-wrap {
+        padding: 8px !important;
+        max-width: 910px !important;
+        margin: 0 auto !important;
+        display: flex !important;
+        justify-content: center !important;
+    }
+
+    .slider-outer {
+        max-width: 910px !important;
+        margin: 0 auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .amenities-progress {
+        width: 100% !important;
+        max-width: 700px !important;
+        margin: 24px auto 0 !important;
+        display: flex !important;
+        gap: 15px !important;
+        justify-content: center !important;
+        align-items: center !important;
+        padding: 0 24px !important;
+    }
+
+    .progress-dot {
+        flex: 1 1 0 !important;
+        min-width: 24px !important;
+        max-width: 40px !important;
+        height: 2px !important;
+        border-radius: 999px !important;
+        background: rgba(255, 255, 255, 0.12) !important;
+        transition: background 0.35s ease, transform 0.35s ease, max-width 0.35s ease !important;
+        cursor: pointer !important;
+    }
+
+    .progress-dot.active {
+        background: linear-gradient(90deg, #7ac912ec, #76ca09) !important;
+        max-width: 60px !important;
+        transform: scaleX(1.15) !important;
+        box-shadow: 0 0 14px rgba(201, 168, 76, 0.25) !important;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    #amenities {
+        padding: 32px 0 !important;
+    }
+
+    .section-label {
+        font-size: 10px !important;
+        letter-spacing: 4px !important;
+        margin-bottom: 14px !important;
+    }
+
+    .section-heading {
+        font-size: clamp(24px, 5.5vw, 38px) !important;
+        letter-spacing: -0.5px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .tagline-wrap {
+        font-size: 12.5px !important;
+        gap: 12px !important;
+    }
+
+    .card {
+        flex: 0 0 310px !important;
+        height: 280px !important;
+        border-radius: 12px !important;
+    }
+
+    .card-title h3 {
+        font-size: 17px !important;
+    }
+
+    .card-desc p {
+        font-size: 13px !important;
+    }
+
+    .arrow-btn {
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .arrow-btn svg {
+        width: 18px !important;
+        height: 18px !important;
+    }
+
+    .nav-arrows {
+        margin-top: 18px !important;
+        gap: 14px !important;
+    }
+
+    .counter {
+        font-size: 11px !important;
+        margin-top: 14px !important;
+    }
+
+    .slider-track-wrap {
+        max-width: 680px !important;
+        margin: 0 auto !important;
+        padding: 8px !important;
+        display: flex !important;
+        justify-content: center !important;
+    }
+
+    .slider-outer {
+        max-width: 680px !important;
+        margin: 0 auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .amenities-progress {
+        width: 100% !important;
+        max-width: 700px !important;
+        margin: 24px auto 0 !important;
+        gap: 10px !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        padding: 0 24px !important;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    #amenities {
+        padding: 24px 0 !important;
+    }
+
+    #amenities .section-heading {
+        font-size: clamp(20px, 7vw, 30px) !important;
+    }
+
+    #amenities .tagline-wrap {
+        font-size: 12px !important;
+        gap: 10px !important;
+    }
+
+    #amenities .card {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 230px !important;
+        border-radius: 10px !important;
+    }
+
+    #amenities .card-title h3 {
+        font-size: 14px !important;
+        padding: 10px 16px 0 !important;
+    }
+
+    #amenities .card-desc p {
+        font-size: 12px !important;
+    }
+
+    #amenities .arrow-btn {
+        width: 36px !important;
+        height: 36px !important;
+    }
+
+    #amenities .arrow-btn svg {
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    #amenities .slider-track-wrap {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        padding: 10px !important;
+        display: flex !important;
+        justify-content: center !important;
+    }
+
+    #amenities .slider-outer {
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        padding: 0 10px !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    #amenities .amenities-progress {
+        gap: 8px !important;
+        width: calc(100% - 36px) !important;
+    }
+
+    #amenities .progress-dot {
+        min-width: 16px !important;
+    }
+
+    /* connecting place */
+
+    .cp-content {
+        margin: 0 auto !important;
+        padding: 30px 12px !important;
+        text-align: center !important;
+    }
+
+    .cp-heading {
+        font-size: clamp(1.6rem, 4vw, 2.4rem) !important;
+        font-weight: 800 !important;
+    }
+}
+
+
+/* ================================================================
+   12. ATTRACTIONS.HTML — Hero Overlay
+   Classes: #attractions .hero-head-overlay  #attractions .hero-left
+            #attractions .page-heading > em  #attractions .amp-exp
+            #attractions .amp-exp em  #attractions .hero-center
+            #attractions .hero-stat-label  #attractions .hero-stat-num
+   Base:  overlay padding 40px 100px | em 76px | hero-center mb 120px
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    #attractions .hero-head-overlay {
+        padding: 40px 80px;
+        gap: 40px;
+    }
+
+    #attractions .page-heading>em {
+        font-size: 70px;
+    }
+
+    #attractions .amp-exp em {
+        font-size: 70px;
+    }
+
+    #attractions .hero-center {
+        margin-bottom: 110px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    #attractions .hero-head-overlay {
+        padding: 40px 60px;
+        gap: 30px;
+    }
+
+    #attractions .page-heading>em {
+        font-size: 58px;
+    }
+
+    #attractions .amp-exp em {
+        font-size: 58px;
+    }
+
+    #attractions .hero-center {
+        margin-bottom: 100px;
+    }
+
+    #attractions .hero-stat-label {
+        font-size: 18px;
+    }
+
+    #attractions .hero-stat-num {
+        font-size: 40px;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    #attractions .hero-head-overlay {
+        padding: 28px 28px;
+        gap: 18px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    #attractions .hero-left {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    #attractions .page-heading>em {
+        font-size: 46px;
+    }
+
+    #attractions .amp-exp {
+        padding-left: 0;
+        justify-content: center;
+        gap: 10px;
+        margin-top: -4px;
+    }
+
+    #attractions .amp-exp em {
+        font-size: 46px;
+    }
+
+    #attractions .hero-center {
+        margin-bottom: 60px;
+    }
+
+    #attractions .hero-stat-label {
+        font-size: 16px;
+    }
+
+    #attractions .hero-stat-num {
+        font-size: 36px;
+    }
+
+    #attractions .hero-right {
+        bottom: 20px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    #attractions .hero-head-overlay {
+        padding: 18px 16px;
+        gap: 12px;
+    }
+
+    #attractions .page-heading>em {
+        font-size: 34px;
+    }
+
+    #attractions .amp-exp em {
+        font-size: 34px;
+    }
+
+    #attractions .hero-center {
+        margin-bottom: 170px;
+    }
+
+    #attractions .hero-stat-label {
+        font-size: 14px;
+    }
+
+    #attractions .hero-stat-num {
+        font-size: 28px;
+    }
+
+    #attractions .hero-stat-num em {
+        font-size: 20px;
+    }
+
+    #attractions .hero-right {
+        bottom: 14px;
+    }
+}
+
+
+/* ================================================================
+   13. ATTRACTIONS.HTML — Carousel Section
+   Inline <style> inside attractions.html:
+     .carousel-section  .carousel-section-heading  em inside it
+     .tagline-wrapper  .tagline  .carousel-wrapper  .cards-track
+     .card (absolute, 260×380)  .card-place  .card-country  .dots
+     .arrow-left / .arrow-right  .arrow-btn
+   Base:  card 260×380 | heading 30px | em clamp(42,6vw,80)
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .carousel-section-heading {
+        font-size: 28px !important;
+    }
+
+    .carousel-section-heading em {
+        font-size: clamp(40px, 5.8vw, 76px) !important;
+    }
+
+    .cards-track {
+        height: calc(360px + 70px) !important;
+    }
+
+    .card {
+        width: 245px !important;
+        height: 360px !important;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .carousel-section-heading {
+        font-size: 24px !important;
+        margin-top: 28px !important;
+    }
+
+    .carousel-section-heading em {
+        font-size: clamp(36px, 5.5vw, 66px) !important;
+    }
+
+    .cards-track {
+        height: calc(330px + 60px) !important;
+    }
+
+    .card {
+        width: 225px !important;
+        height: 330px !important;
+        border-radius: 16px !important;
+    }
+
+    .card-place {
+        font-size: 20px !important;
+    }
+
+    .tagline {
+        font-size: 24px !important;
+    }
+
+    .dots {
+        margin-top: 44px !important;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .carousel-section-heading {
+        font-size: 20px !important;
+        margin-top: 22px !important;
+    }
+
+    .carousel-section-heading em {
+        font-size: clamp(30px, 6vw, 52px) !important;
+    }
+
+    .tagline-wrapper {
+        margin-top: 18px !important;
+        margin-bottom: 14px !important;
+    }
+
+    .tagline {
+        font-size: 20px !important;
+    }
+
+    .cards-track {
+        height: calc(290px + 50px) !important;
+    }
+
+    .card {
+        width: 200px !important;
+        height: 290px !important;
+        border-radius: 14px !important;
+    }
+
+    .card-place {
+        font-size: 18px !important;
+    }
+
+    .card-country {
+        font-size: 10px !important;
+    }
+
+    .card-info {
+        padding: 22px 16px 18px !important;
+    }
+
+    .arrow-btn {
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .arrow-btn svg {
+        width: 18px !important;
+        height: 18px !important;
+    }
+
+    .dots {
+        margin-top: 32px !important;
+        gap: 8px !important;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .carousel-section {
+        width: 100% !important;
+        height: 100vh !important;
+    }
+
+    .carousel-section-heading {
+        font-size: 16px !important;
+        margin-top: 25px !important;
+    }
+
+    .carousel-section-heading em {
+        font-size: clamp(24px, 8vw, 40px) !important;
+    }
+
+    .tagline {
+        font-size: 16px !important;
+    }
+
+    .tagline-wrapper {
+        height: 26px !important;
+        margin-top: 12px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .cards-track {
+        height: calc(240px + 38px) !important;
+        margin-bottom: 80px !important;
+    }
+
+    .card {
+        width: 220px !important;
+        height: 340px !important;
+        border-radius: 12px !important;
+        margin: 0 auto !important;
+    }
+
+    .card-place {
+        font-size: 15px !important;
+    }
+
+    .card-info {
+        padding: 18px 14px 14px !important;
+    }
+
+    /* Center card(s) in mobile view */
+    .cards-track {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        padding-left: 0 !important;
+        gap: 12px !important;
+    }
+
+    .arrow-btn {
+        width: 36px !important;
+        height: 36px !important;
+    }
+
+    .arrow-btn svg {
+        width: 15px !important;
+        height: 15px !important;
+    }
+
+    .dots {
+        margin-top: 80px !important;
+        gap: 7px !important;
+    }
+}
+
+/* ================================================================
+   13B. ATTRACTIONS.HTML — Temple Section (Featured + 2×2 Grid)
+   Classes: .temple-section  .section-top  .cards-wrapper
+            .featured-card  .grid-cards  .image-card
+   Base:  cards-wrapper height 540px | featured flex 1.4 | grid 2×2
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .temple-section {
+        padding: 100px 20px 70px !important;
+    }
+
+    .section-top h2 {
+        font-size: 36px !important;
+    }
+
+    .cards-wrapper {
+        height: 500px !important;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .temple-section {
+        padding: 90px 16px 60px !important;
+    }
+
+    .section-top h2 {
+        font-size: 30px !important;
+        letter-spacing: -0.5px !important;
+    }
+
+    .section-top p {
+        font-size: 14px !important;
+    }
+
+    .cards-wrapper {
+        height: 440px !important;
+        gap: 10px !important;
+    }
+
+    .featured-card .card-content h3 {
+        font-size: 18px !important;
+    }
+
+    .image-card .card-content h3 {
+        font-size: 13px !important;
+    }
+
+    .image-card .card-content p {
+        font-size: 11px !important;
+    }
+
+    .grid-cards {
+        gap: 10px !important;
+    }
+}
+
+/* ── 768px — stack featured on top, grid below ── */
+@media (max-width: 768px) {
+    .temple-section {
+        padding: 80px 14px 50px !important;
+    }
+
+    .section-top {
+        margin-bottom: 36px !important;
+    }
+
+    .section-top h2 {
+        font-size: 26px !important;
+        letter-spacing: -0.3px !important;
+    }
+
+    .section-top p {
+        font-size: 13.5px !important;
+    }
+
+    .cards-wrapper {
+        flex-direction: column !important;
+        height: auto !important;
+        gap: 10px !important;
+    }
+
+    .featured-card {
+        flex: none !important;
+        width: 100% !important;
+        height: 320px !important;
+        border-radius: 10px !important;
+    }
+
+    .featured-card .card-content h3 {
+        font-size: 18px !important;
+    }
+
+    .featured-card .card-content p {
+        font-size: 13px !important;
+    }
+
+    .grid-cards {
+        flex: none !important;
+        width: 100% !important;
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-rows: 1fr 1fr !important;
+        gap: 10px !important;
+        height: 280px !important;
+    }
+
+    .image-card .card-content h3 {
+        font-size: 13px !important;
+    }
+
+    .image-card .card-content p {
+        font-size: 11px !important;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .temple-section {
+        padding: 70px 2px 44px !important;
+    }
+
+    .section-top {
+        margin-bottom: 26px !important;
+    }
+
+    .section-top h2 {
+        font-size: 21px !important;
+        letter-spacing: -0.2px !important;
+    }
+
+    .section-top p {
+        font-size: 13px !important;
+    }
+
+    .cards-wrapper {
+        flex-direction: column !important;
+        height: auto !important;
+        gap: 8px !important;
+    }
+
+    .featured-card {
+        flex: none !important;
+        width: 100% !important;
+        height: 260px !important;
+        border-radius: 10px !important;
+    }
+
+    .featured-card .card-content {
+        left: 16px !important;
+        bottom: 16px !important;
+    }
+
+    .featured-card .card-content h3 {
+        font-size: 16px !important;
+    }
+
+    .featured-card .card-content p {
+        font-size: 12px !important;
+    }
+
+    .grid-cards {
+        flex: none !important;
+        width: 100% !important;
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-rows: 1fr 1fr !important;
+        gap: 8px !important;
+        height: 220px !important;
+    }
+
+    .image-card {
+        border-radius: 8px !important;
+    }
+
+    .image-card .card-content {
+        left: 10px !important;
+        bottom: 10px !important;
+    }
+
+    .image-card .card-content h3 {
+        font-size: 11px !important;
+    }
+
+    .image-card .card-content p {
+        font-size: 10px !important;
+    }
+}
+
+
+/* ================================================================
+   14. CONTACT.HTML — Hero Overlay
+   Classes: #contact .hero-head-overlay  #contact .about-logo
+            #contact .hero-tag  #contact .page-heading
+            #contact .hero-cta  #contact .btn-light
+   Base:  page-heading clamp(64,12vw,130)  |  logo 180px
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    #contact .about-logo {
+        max-width: 165px;
+    }
+
+    #contact .page-heading {
+        font-size: clamp(60px, 10.5vw, 120px);
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    #contact .hero-head-overlay {
+        padding: 2.5rem 2rem;
+    }
+
+    #contact .about-logo {
+        max-width: 150px;
+    }
+
+    #contact .page-heading {
+        font-size: clamp(56px, 11vw, 112px);
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    #contact .hero-head-overlay {
+        padding: 2rem 1.5rem;
+    }
+
+    #contact .about-logo {
+        max-width: 138px;
+    }
+
+    #contact .page-heading {
+        font-size: clamp(50px, 13vw, 96px);
+        line-height: 0.92;
+    }
+
+    #contact .hero-cta {
+        margin-top: 36px;
+    }
+
+    #contact .btn-light {
+        font-size: 12.5px;
+        padding: 9px 22px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    #contact .hero-head-overlay {
+        padding: 1.5rem 1rem;
+    }
+
+    #contact .about-logo {
+        max-width: 112px;
+    }
+
+    #contact .page-heading {
+        font-size: clamp(38px, 16vw, 70px);
+        line-height: 0.9;
+    }
+
+    #contact .hero-cta {
+        margin-top: 26px;
+    }
+
+    #contact .btn-light {
+        font-size: 11.5px;
+        padding: 8px 18px;
+    }
+
+    #contact .hero-tag {
+        font-size: 9px;
+        letter-spacing: 0.2em;
+        margin-bottom: 1rem;
+    }
+}
+
+
+/* ================================================================
+   15. CONTACT.HTML — Form Section
+   Classes: .contact-section  .contact-heading  .container
+            .form-container  .form-row  .form-group  .form-group.half
+            .agent-message  .submit-btn  .contact-info  .info-block
+            .info-block .info-head  .checkbox-group
+   Base:  padding 200px 20px / height 95vh | heading 36px
+          form-container 60% | contact-info 40%
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .contact-section {
+        padding: 180px 24px 80px;
+        height: auto;
+        min-height: 90vh;
+    }
+
+    .container {
+        gap: 50px;
+        padding: 70px 0;
+    }
+
+    .contact-heading {
+        font-size: 33px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .contact-section {
+        padding: 160px 20px 70px;
+        height: auto;
+    }
+
+    .container {
+        gap: 40px;
+        padding: 60px 0;
+    }
+
+    .form-container {
+        width: 56%;
+    }
+
+    .contact-info {
+        width: 44%;
+        padding-left: 22px;
+    }
+
+    .contact-heading {
+        font-size: 29px;
+    }
+
+    .info-block .info-head {
+        font-size: 26px;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 120px 16px 60px;
+        height: auto;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 44px;
+        padding: 40px 0;
+    }
+
+    .form-container {
+        width: 100%;
+    }
+
+    .contact-info {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .contact-heading {
+        font-size: 25px;
+        margin-bottom: 32px;
+    }
+
+    .info-block .info-head {
+        font-size: 23px;
+    }
+
+    .info-block p {
+        font-size: 14px;
+    }
+
+    .contact-info .brand img {
+        max-width: 200px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .contact-section {
+        padding: 90px 12px 44px;
+        height: auto;
+    }
+
+    .container {
+        gap: 34px;
+        padding: 28px 0;
+    }
+
+    .contact-heading {
+        font-size: 19px;
+        margin-bottom: 24px;
+    }
+
+    /* Collapse 2-col form row to 1-col */
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-group.half {
+        flex: none;
+        width: 100%;
+        margin-bottom: 18px;
+    }
+
+    .form-group label {
+        font-size: 13px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 13.5px;
+    }
+
+    .form-row.full-width-row .form-group.full label {
+        font-size: 13px;
+    }
+
+    .form-row.full-width-row .form-group.full select {
+        font-size: 13.5px;
+    }
+
+    .agent-message {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .agent-message p {
+        font-size: 13.5px;
+    }
+
+    .checkbox-group label {
+        font-size: 13px;
+    }
+
+    .submit-btn {
+        max-width: 100%;
+        width: 100%;
+        font-size: 13px;
+        padding: 11px 14px;
+    }
+
+    .info-block .info-head {
+        font-size: 19px;
+    }
+
+    .info-block p {
+        font-size: 13px;
+    }
+}
+
+
+/* ================================================================
+   16. CONTACT.HTML — Map Section
+   Classes: .map-section  .map-top h2  .map-top p  .map-wrapper
+   Base:  (defined inside contact.html inline style)
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .map-section {
+        padding: 80px 6% !important;
+    }
+
+    .map-top h2 {
+        font-size: 42px !important;
+    }
+
+    .map-wrapper {
+        height: 520px !important;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .map-section {
+        padding: 70px 5% !important;
+    }
+
+    .map-top h2 {
+        font-size: 38px !important;
+    }
+
+    .map-wrapper {
+        height: 460px !important;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .map-section {
+        padding: 55px 4% !important;
+    }
+
+    .map-top h2 {
+        font-size: 30px !important;
+    }
+
+    .map-top p {
+        font-size: 14px !important;
+    }
+
+    .map-wrapper {
+        height: 380px !important;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .map-section {
+        padding: 40px 3% !important;
+    }
+
+    .map-top span {
+        font-size: 13px !important;
+        letter-spacing: 1px !important;
+    }
+
+    .map-top h2 {
+        font-size: 22px !important;
+    }
+
+    .map-top p {
+        font-size: 13px !important;
+    }
+
+    .map-wrapper {
+        height: 270px !important;
+        border-radius: 6px !important;
+    }
+}
+
+
+/* ================================================================
+   17. BOOKING.HTML — Hero  (uses #about selector — §08 already covers it)
+   No additional hero overrides needed.
+================================================================ */
+
+
+/* ================================================================
+   18. BOOKING.HTML — Villa Contact Form
+   Inline <style> inside booking.html:
+     .villa-form-wrap  .villa-form-title  .divider-line  .villa-form
+     .form-row (grid 1fr 1fr)  .form-group  .submit-btn  .checkbox-row
+   Base:  wrap padding 3rem 2rem | title 2rem | divider-line 350px
+          form max-width 860px | form-row grid 1fr 1fr
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .villa-form-wrap {
+        padding: 3rem 2.5rem;
+    }
+
+    .villa-form {
+        max-width: 800px;
+    }
+
+    .villa-form-title {
+        font-size: 1.9rem;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .villa-form-wrap {
+        padding: 3rem 2rem;
+    }
+
+    .villa-form {
+        max-width: 720px;
+    }
+
+    .villa-form-title {
+        font-size: 1.75rem;
+    }
+
+    .divider-line {
+        width: 300px;
+        margin-bottom: 48px;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .villa-form-wrap {
+        padding: 2.5rem 1.5rem;
+    }
+
+    .villa-form {
+        max-width: 100%;
+    }
+
+    .villa-form-title {
+        font-size: 1.55rem;
+    }
+
+    .divider-line {
+        width: 90%;
+        max-width: 340px;
+        margin-bottom: 40px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .villa-form-wrap {
+        padding: 2rem 1rem;
+    }
+
+    .villa-form-title {
+        font-size: 1.25rem;
+    }
+
+    .divider-line {
+        width: 92%;
+        margin-bottom: 28px;
+    }
+
+    /* Collapse 2-col grid to 1-col on mobile */
+    .villa-form .form-row {
+        grid-template-columns: 1fr !important;
+        gap: 1rem;
+    }
+
+    .villa-form .form-group label {
+        font-size: 12px;
+    }
+
+    .villa-form .form-group input,
+    .villa-form .form-group select {
+        font-size: 13.5px;
+        padding: 7px 0;
+    }
+
+    .villa-form .submit-btn {
+        font-size: 13px;
+        padding: 10px 14px;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .villa-form .checkbox-row label {
+        font-size: 12.5px;
+    }
+}
+
+
+/* ================================================================
+   19. FOOTER
+   Classes: .footer  .footer-top  .footer-logo  .footer-logo img
+            .footer-logo-right img  .footer-middle (grid)  .footer-map
+            .footer-col  .footer-col h4  .footer-col p/ul
+            .footer-divider  .footer-bottom  .footer-links
+   Base:  padding 40px 120px | height 80vh
+          grid 1.6fr 0.9fr 1.2fr | footer-logo img 200px
+          footer-logo-right img 250px (margin-right 100px)
+================================================================ */
+
+/* ── 1440px ── */
+@media (max-width: 1440px) {
+    .footer {
+        padding: 40px 80px;
+        height: auto;
+        min-height: 0;
+    }
+
+    .footer-top {
+        padding: 0 20px;
+    }
+
+    .footer-logo-right img {
+        width: 220px;
+        margin-right: 60px;
+    }
+
+    .footer-middle {
+        height: auto;
+        grid-template-columns: 1.4fr 1fr 1.2fr;
+        gap: 32px;
+    }
+
+    .footer-map img {
+        max-height: 300px;
+    }
+
+    .footer-col {
+        padding: 50px 16px;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .footer {
+        padding: 36px 40px;
+    }
+
+    .footer-logo img {
+        width: 160px;
+    }
+
+    .footer-logo-right img {
+        width: 185px;
+        margin-right: 20px;
+    }
+
+    .footer-middle {
+        height: auto;
+        grid-template-columns: 1.4fr 1fr 1.2fr;
+        gap: 32px;
+    }
+
+
+    .footer-map img {
+        max-height: 200px;
+        width: auto;
+    }
+
+    .footer-col {
+        padding: 30px 10px;
+    }
+
+    .footer-col h4 {
+        padding-left: 16px;
+    }
+
+    .footer-col p,
+    .footer-col ul {
+        padding-left: 14px;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .footer {
+        padding: 28px 22px;
+        height: auto;
+    }
+
+    .footer-top {
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+        padding: 0;
+        flex-wrap: wrap;
+    }
+
+    .footer-logo img {
+        width: 150px;
+    }
+
+    .footer-logo-right img {
+        width: 158px;
+        margin-right: 0;
+    }
+
+    .footer-middle {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0;
+        margin: 20px auto 0;
+        max-width: 920px;
+        width: 100%;
+        height: auto;
+    }
+
+    .footer-map {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        margin-bottom: 12px;
+    }
+
+    .footer-map img {
+        width: 100%;
+        max-height: none;
+        height: auto;
+        opacity: 0.55;
+    }
+
+    .footer-col {
+        width: 50%;
+        min-width: 180px;
+        padding: 18px 10px 0;
+        border-bottom: none;
+    }
+
+    .footer-col h4 {
+        font-size: 17px !important;
+        margin-bottom: 12px;
+    }
+
+    .footer-col p,
+    .footer-col ul,
+    .footer-col li a {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .footer-col ul {
+        padding-left: 0;
+    }
+
+    .footer-col li {
+        margin-bottom: 8px;
+    }
+
+    .footer-col li:last-child {
+        margin-bottom: 0;
+    }
+
+    .footer-follow-icons {
+        margin-left: 0;
+    }
+
+    .footer-bottom {
+        text-align: center;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .footer {
+        padding: 22px 14px;
+    }
+
+    .footer::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, #76ca09, transparent);
+        opacity: 1;
+    }
+
+    .footer-logo img {
+        width: 120px;
+    }
+
+    .footer-logo span {
+        font-size: 20px;
+        margin: 0 6px;
+    }
+
+    .footer-logo-right img {
+        width: 128px;
+    }
+
+    .footer-middle {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        width: 100%;
+    }
+
+    .footer-map {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .footer-map img {
+        width: 100%;
+        height: auto;
+        max-height: 200px;
+    }
+
+    .footer-col {
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+        border-bottom: none;
+    }
+
+    .footer-col h4 {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .footer-col p,
+    .footer-col ul li a {
+        font-size: 12.5px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+    .footer-links a {
+        font-size: 11.5px;
+    }
+
+    .social-icons a {
+        font-size: 22px;
+    }
+
+    /* Divider */
+    .footer-divider {
+        display: block;
+        width: 100%;
+        height: 1px;
+
+    }
+}
+
+
+/* ================================================================
+   20. FLOATING BUTTONS
+   Classes: .floating-buttons  .floating-btn  .floating-btn i
+            .whatsapp-btn i
+   Base:  bottom 30px / right 20px | btn 40×40px | icon 18px | wa 26px
+================================================================ */
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+    .floating-buttons {
+        bottom: 24px;
+        right: 16px;
+        gap: 14px;
+    }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+    .floating-buttons {
+        bottom: 16px;
+        right: 12px;
+        gap: 10px;
+    }
+
+    .floating-btn {
+        width: 36px;
+        height: 36px;
+    }
+
+    .floating-btn i {
+        font-size: 15px;
+    }
+
+    .whatsapp-btn i {
+        font-size: 21px;
+    }
+}
+
+
+/* ================================================================
+   21. SCROLL HINTS (Discover indicators)
+   Classes: #home .hero-right / #avlclub .hero-right
+            / #attractions .hero-right  .hero-scroll-line
+            .hero-scroll-label
+   Base:  bottom 36px | line 30px | label 10px
+================================================================ */
+
+@media (max-width: 768px) {
+
+    #home .hero-right,
+    #avlclub .hero-right,
+    #attractions .hero-right {
+        bottom: 22px;
+    }
+}
+
+@media (max-width: 425px) {
+
+    #home .hero-right,
+    #avlclub .hero-right,
+    #attractions .hero-right {
+        bottom: 100px;
+    }
+
+    #home .hero-scroll-line,
+    #avlclub .hero-scroll-line,
+    #attractions .hero-scroll-line {
+        height: 20px;
+    }
+
+    #home .hero-scroll-label,
+    #avlclub .hero-scroll-label,
+    #attractions .hero-scroll-label {
+        font-size: 9px;
+        letter-spacing: 0.16em;
+    }
+}
+
+
+/* ================================================================
+   SAFE AREA — notched phones (iOS/Android)
+================================================================ */
+@supports (padding: env(safe-area-inset-bottom)) {
+    .floating-buttons {
+        bottom: calc(16px + env(safe-area-inset-bottom));
+    }
+
+    .nav-mobile-menu {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+}
+
+/* ================================================================
+   WJ-HERO TABLET OVERRIDES
+================================================================ */
+@media (max-width: 768px) {
+    .wj-hero {
+        min-height: 90vh !important;
+    }
+
+    .wj-hero .wj-heading {
+        top: 100px !important;
+        padding: 20px 16px 0 !important;
+    }
+
+    .wj-hero .wj-heading h2 {
+        font-size: 1.9rem !important;
+    }
+
+    .wj-hero .wj-logo-text {
+        font-size: 1.1rem !important;
+    }
+
+    .wj-hero .wj-logo-text img {
+        width: 84px !important;
+        max-width: 84px !important;
+    }
+
+    .wj-hero .wj-tagline {
+        font-size: 22px !important;
+    }
+
+    .wj-hero .wj-description {
+        font-size: 0.78rem !important;
+        max-width: 95% !important;
+    }
+
+    .wj-hero .wj-slide-content {
+        bottom: 40px !important;
+        left: 24px !important;
+        right: 24px !important;
+    }
+
+    .wj-hero .wj-tabs {
+        right: 12px !important;
+        transform: none !important;
+        gap: 10px !important;
+        align-items: flex-end !important;
+        justify-content: center !important;
+    }
+
+    .wj-hero .wj-tab-label {
+        font-size: 0.74rem !important;
+        padding: 5px 12px !important;
+    }
+
+    .wj-hero .wj-tab-dot {
+        width: 9px !important;
+        height: 9px !important;
+    }
+
+    .wj-hero .wj-counter {
+        bottom: 18px !important;
+        right: 70px !important;
+        font-size: 0.95rem !important;
+    }
+
+    .wj-hero .wj-counter .current {
+        font-size: 1.2rem !important;
+    }
+}
+
+/* ================================================================
+   WJ-HERO MOBILE OVERRIDES
+================================================================ */
+@media (max-width: 425px) {
+    .wj-hero {
+        height: 100% !important;
+        max-height: 100vh !important;
+        overflow: hidden !important;
+    }
+
+    .wj-hero .wj-heading {
+        top: 90px !important;
+        padding: 16px 12px 0 !important;
+    }
+
+    .wj-hero .wj-heading h2 {
+        font-size: 1.45rem !important;
+        line-height: 1.15 !important;
+    }
+
+    .wj-hero .wj-logo-text {
+        font-size: 1rem !important;
+    }
+
+    .wj-hero .wj-logo-text img {
+        width: 72px !important;
+        max-width: 72px !important;
+    }
+
+    .wj-hero .wj-tagline {
+        font-size: 20px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .wj-hero .wj-description {
+        font-size: 0.72rem !important;
+        line-height: 1.5 !important;
+        max-width: 92% !important;
+    }
+
+    .wj-hero .wj-slide-content {
+        bottom: 24px !important;
+        left: 14px !important;
+        right: 14px !important;
+        max-width: calc(100% - 28px) !important;
+        padding-right: 0 !important;
+    }
+
+    .wj-hero .wj-tabs {
+        right: 12px !important;
+        transform: none !important;
+        gap: 10px !important;
+        align-items: flex-end !important;
+        justify-content: center !important;
+    }
+
+    .wj-hero .wj-tab-label {
+        font-size: 0.68rem !important;
+        padding: 4px 10px !important;
+    }
+
+    .wj-hero .wj-tab-dot {
+        width: 8px !important;
+        height: 8px !important;
+    }
+
+    .wj-hero .wj-counter {
+        bottom: 16px !important;
+        justify-content: center !important;
+        font-size: 0.85rem !important;
+    }
+
+    .wj-hero .wj-counter .current {
+        font-size: 1.15rem !important;
+    }
+
+    .wj-hero .wj-progress {
+        height: 1px !important;
+    }
+}
+
+/* ================================================================
+   BOOKING — Form Section (additional overrides for tablet/mobile)
+================================================================ */
+@media(max-width: 425px) {
+
+
+    .booking-form-grid-3 {
+        grid-template-columns: 1fr !important;
+    }
+
+    .booking-form-grid-2 {
+        grid-template-columns: 1fr !important;
+    }
+
+    .booking-form-villa-cards {
+        grid-template-columns: 1fr !important;
+    }
+
+    .booking-form-section-number {
+        display: none !important;
+    }
+
+    .booking-form-step-label {
+        display: none !important;
+    }
+
+    .booking-form-step-line {
+        width: 28px !important;
+    }
+
+    /* Reduce booking page mobile side padding */
+    .villa-booking-form {
+        padding: 0 12px !important;
+    }
+
+    .booking-form-form-wrapper {
+        padding: 0 12px 60px !important;
+    }
+
+    .booking-form-hero {
+        padding: 90px 12px 2px !important;
+    }
+
+    .booking-form-progress-bar {
+        padding: 15px 12px !important;
+    }
+
+    .booking-form-villa-cards,
+    .booking-form-visit-grid {
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+
+    .booking-form-consent-item {
+        padding: 0 10px !important;
+        max-width: 100% !important;
+    }
+}
+
+
+/* ================================================================
+   BOOKING — ROI Section (additional overrides for tablet/mobile)
+================================================================ */
+
+/* ─────────────────────────────────────────
+   1440px — Large Laptop
+───────────────────────────────────────── */
+@media (max-width: 1440px) {
+    #roi-fold {
+        padding: 100px 4vw 50px !important;
+    }
+
+    #amortization-section {
+        padding: 28px 4vw 28px !important;
+    }
+
+    .layout {
+        grid-template-columns: 420px 1fr !important;
+    }
+
+    .stat-card .val {
+        font-size: 15px !important;
+    }
+
+    .chart-wrap {
+        height: 350px !important;
+    }
+}
+
+/* ─────────────────────────────────────────
+   1024px — Small Laptop (keep 2-col layout)
+───────────────────────────────────────── */
+@media (max-width: 1024px) {
+    #roi-fold {
+        padding: 120px 1vw 50px !important;
+        min-height: auto !important;
+    }
+
+    #amortization-section {
+        padding: 28px 2vw 28px !important;
+        min-height: auto !important;
+    }
+
+    /* Keep side-by-side, just shrink the input panel */
+    .layout {
+        grid-template-columns: 300px 1fr !important;
+        gap: 14px !important;
+    }
+
+    .input-scroll {
+        height: calc(100% - 50px) !important;
+        overflow-y: auto !important;
+    }
+
+    .right-col {
+        overflow: visible !important;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+    }
+
+    .stat-card {
+        padding: 13px 12px !important;
+    }
+
+    .stat-card .val {
+        font-size: 14px !important;
+    }
+
+    .stat-card .label {
+        font-size: 9px !important;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    .charts {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    .chart-wrap {
+        height: 280px !important;
+    }
+}
+
+/* ─────────────────────────────────────────
+   768px — Tablet
+───────────────────────────────────────── */
+@media (max-width: 768px) {
+    #roi-fold {
+        padding: 70px 16px 24px !important;
+        min-height: auto !important;
+    }
+
+    #amortization-section {
+        padding: 24px 16px 24px !important;
+        min-height: auto !important;
+    }
+
+    .rio-header h1 {
+        font-size: 20px !important;
+    }
+
+    .glass {
+        padding: 14px 16px !important;
+        border-radius: 16px !important;
+    }
+
+    .input-scroll {
+        height: auto !important;
+        overflow-y: visible !important;
+    }
+
+    .panel-title {
+        font-size: 14px !important;
+    }
+
+    .field input {
+        padding: 9px 12px !important;
+        font-size: 13px !important;
+    }
+
+    .calc-btn {
+        padding: 12px !important;
+        font-size: 14px !important;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+    }
+
+    .stat-card .val {
+        font-size: 16px !important;
+    }
+
+    .stat-card .label {
+        font-size: 10px !important;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 8px !important;
+    }
+
+    .detail-item {
+        padding: 13px 12px !important;
+        border-radius: 10px !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 4px !important;
+    }
+
+    .detail-item .d-label {
+        font-size: 11px !important;
+    }
+
+    .detail-item .d-val {
+        font-size: 13px !important;
+    }
+
+    .charts {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+    }
+
+    .chart-wrap {
+        height: 220px !important;
+    }
+
+    .chart-card {
+        border-radius: 14px !important;
+    }
+
+    .am-header {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 10px !important;
+    }
+
+    .am-header h2 {
+        font-size: 20px !important;
+    }
+
+    .table-glass {
+        padding: 14px 12px !important;
+    }
+
+    table th,
+    table td {
+        padding: 9px 10px !important;
+        font-size: 11px !important;
+    }
+
+    #scrollBtn {
+        bottom: 16px !important;
+        right: 16px !important;
+        padding: 10px 18px !important;
+        font-size: 13px !important;
+    }
+}
+
+/* ─────────────────────────────────────────
+   425px — Mobile
+───────────────────────────────────────── */
+@media (max-width: 425px) {
+    #roi-fold {
+        padding: 58px 12px 20px !important;
+        height: auto !important;
+    }
+
+    #amortization-section {
+        padding: 20px 12px 20px !important;
+    }
+
+    .rio-header {
+        margin-bottom: 16px !important;
+    }
+
+    .rio-header h1 {
+        font-size: 17px !important;
+    }
+
+    .glass {
+        padding: 12px 13px 16px !important;
+        border-radius: 14px !important;
+    }
+
+    .panel-title {
+        font-size: 13px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .field {
+        margin-bottom: 9px !important;
+    }
+
+    .field label {
+        font-size: 10px !important;
+    }
+
+    .field input {
+        padding: 8px 11px !important;
+        font-size: 13px !important;
+        border-radius: 8px !important;
+    }
+
+    .divider {
+        margin: 8px 0 !important;
+    }
+
+    .calc-btn {
+        padding: 11px !important;
+        font-size: 14px !important;
+        border-radius: 10px !important;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 8px !important;
+    }
+
+    .stat-card {
+        padding: 11px 10px !important;
+        border-radius: 12px !important;
+    }
+
+    .stat-card .val {
+        font-size: 13px !important;
+    }
+
+    .stat-card .label {
+        font-size: 9px !important;
+        letter-spacing: 0.3px !important;
+        margin-bottom: 5px !important;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 7px !important;
+    }
+
+    .detail-item {
+        padding: 10px !important;
+        border-radius: 9px !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 2px !important;
+    }
+
+    .detail-item .d-label {
+        font-size: 10px !important;
+    }
+
+    .detail-item .d-val {
+        font-size: 12px !important;
+    }
+
+    .layout {
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
+    }
+
+    .charts {
+        grid-template-columns: 1fr !important;
+        gap: 10px !important;
+    }
+
+    .chart-wrap {
+        height: 200px !important;
+    }
+
+    .chart-card {
+        padding: 12px 13px 14px !important;
+        border-radius: 12px !important;
+    }
+
+    .chart-card h3 {
+        font-size: 12px !important;
+        margin-bottom: 8px !important;
+    }
+
+    .am-header {
+        margin-bottom: 14px !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 8px !important;
+    }
+
+    .am-header h2 {
+        font-size: 17px !important;
+    }
+
+    .table-glass {
+        padding: 12px 8px !important;
+        border-radius: 14px !important;
+    }
+
+    table th,
+    table td {
+        padding: 8px 7px !important;
+        font-size: 10px !important;
+    }
+
+    table th {
+        letter-spacing: 0.3px !important;
+    }
+
+    #scrollBtn {
+        bottom: 12px !important;
+        right: 12px !important;
+        padding: 9px 14px !important;
+        font-size: 12px !important;
+    }
+}
+
+/* ─────────────────────────────────────────
+   375px and below — Extra small
+───────────────────────────────────────── */
+@media (max-width: 375px) {
+    .detail-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .detail-item {
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+
+    table th,
+    table td {
+        padding: 7px 5px !important;
+        font-size: 9px !important;
+    }
+}
+
+/* ─────────────────────────────────────────
+   Terms and privacy pages 425px and below
+───────────────────────────────────────── */
+@media (max-width: 425px) {
+    .terms-scroll-content {
+        margin: 0 auto !important;
+        padding: 120px 15px 80px !important;
+    }
+
+    .privacy-content {
+        margin: 0 auto !important;
+        padding: 60px 15px !important;
+    }
+}

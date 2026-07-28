@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Antaaya Villas</title>
+    <!-- Favicon -->
+    <link rel="icon" href="image/AVL White SVG .svg" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon-size.svg">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&display=swap">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<style>
+    :root {
+        --dark: #ffffff;
+        --dark-soft: #0d0806;
+        --cream: #f5ede0;
+        --brown: #3a1f0d;
+        --white: #ffffff;
+    }
+
+
+    .travel-about {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        background: #ffffff;
+        padding: 110px 7vw;
+    }
+
+    .about-grid {
+        width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6vw;
+        align-items: center;
+    }
+
+    .section-label {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        color: #76ca09;
+        margin-bottom: 10px;
+    }
+
+    .about-title {
+        font-size: 60px;
+        font-weight: 300;
+        color: #0d0806;
+        line-height: 1.05;
+        text-transform: none;
+        letter-spacing: 0.02em;
+        margin-bottom: 20px;
+    }
+
+    .about-title .sans-line {
+        font-family: sans-serif;
+        font-size: 25px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #000000;
+        display: block;
+        margin-top: 6px;
+    }
+
+    .about-title .about-main-head {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-style: italic;
+        font-weight: 500;
+        font-size: 90px;
+        line-height: 1;
+        display: block;
+    }
+
+    .about-title .bottom-row {
+        display: flex;
+        align-items: baseline;
+        gap: 16px;
+        margin-top: 6px;
+    }
+
+    .about-title .about-main-head-sm {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-weight: 500;
+        font-size: 52px;
+        line-height: 1;
+    }
+
+    .about-copy p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        color: rgb(0, 0, 0);
+        font-weight: 300;
+        letter-spacing: 0.03em;
+        margin-bottom: 5px;
+    }
+
+    .about-image-box {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .about-image {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        border-radius: 6px;
+        display: block;
+        transform-origin: center center;
+        animation: zoomInLoop 12s ease-in-out infinite;
+    }
+
+    @keyframes zoomInLoop {
+        0% {
+            transform: scale(1);
+        }
+
+        40% {
+            transform: scale(1.12);
+        }
+
+        60% {
+            transform: scale(1.12);
+        }
+
+        100% {
+            transform: scale(1);
+        }
+    }
+
+    .image-tag {
+        position: absolute;
+        right: 0;
+        top: 0;
+        padding: 10px 15px;
+        opacity: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .image-tag-logo {
+        max-width: 120px;
+        width: 100%;
+        height: auto;
+        display: block;
+        /*animation: zoomInLoop 12s ease-in-out infinite;*/
+    }
+</style>
+
+<style>
+    /* SECTION */
+    .island-section {
+        padding: 60px 10%;
+        padding-bottom: 180px;
+        background: #ffffff;
+        text-align: center;
+
+    }
+
+    /* TITLE */
+    .title {
+        font-size: 30px;
+        font-weight: 500;
+        margin-bottom: 40px;
+        color: #000000;
+    }
+
+    /* DESCRIPTION */
+    .description {
+        max-width: 1300px;
+        margin: auto;
+        color: #2c2c2c;
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 60px;
+    }
+
+    .description p {
+        margin-bottom: 11px;
+    }
+
+    /* IMAGE GRID */
+    .image-grid {
+        display: flex;
+        gap: 25px;
+        margin-top: 50px;
+    }
+
+    /* CARD */
+    .image-card {
+        position: relative;
+        flex: 1;
+        overflow: hidden;
+        border-radius: 4px;
+    }
+
+    /* IMAGE */
+    .image-card img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        transition: 0.5s ease;
+    }
+
+    /* HOVER EFFECT */
+    .image-card:hover img {
+        transform: scale(1.05);
+    }
+
+    /* OVERLAY LOGO CENTER */
+    .overlay-logo {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 0, 0, 0.253);
+        backdrop-filter: blur(2px);
+        padding: 1rem;
+    }
+
+    .overlay-logo img {
+        max-width: 300px;
+        width: 100%;
+        height: auto;
+        opacity: 1;
+    }
+</style>
+
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <!-- Navbar Wrapper -->
+        <div class="navbar-wrapper" id="navWrapper">
+            <nav class="navbar" id="navbar">
+
+                <div class="nav-logo-group">
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Akruti White Background Logo.svg" alt="Villa Logo">
+                    </a>
+                    <span class="nav-logo-divider" aria-hidden="true"></span>
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Antaaya Villa Lonavala Logo.png" alt="Villa Logo">
+                    </a>
+                </div>
+
+                <!-- Links -->
+                <ul class="nav-links" role="list">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- Right Actions -->
+                <div class="nav-actions">
+                    <a class="nav-cta" href="booking.html">Book Now</a>
+                    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+            </nav>
+        </div>
+
+        <!-- Mobile Full-Screen Menu -->
+        <div class="nav-mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="avlclub.html">AVL Club</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="booking.html" class="mobile-cta">Book Now</a>
+        </div>
+
+    </header>
+
+    <!-- hero section in front on first bg img-->
+    <section class="hero" id="about">
+        <video id="bg-video" class="hero-video" autoplay muted loop playsinline preload="auto">
+            <source src="video/about.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-black-overlay"></div>
+
+        <div class="hero-head-overlay">
+
+            <img src="image/Antaaya Villa Lonavala Logo.png" alt="Antaaya Villas Lonavala" class="about-logo">
+            <h1 class="about-heading">
+                <span class="line1">The art of</span>
+                <span class="line2">Living</span>
+                <span class="line3">in nature</span>
+            </h1>
+            <a href="#aboutSection" class="about-cta">Our story &rarr;</a>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="travel-about" id="aboutSection">
+        <div class="about-grid">
+            <div class="about-content">
+                <div class="section-label">About Developer</div>
+
+                <h2 class="about-title">
+                    <span class="sans-line">We Make</span>
+                    <span class="about-main-head">Luxury</span>
+                    <div class="bottom-row">
+                        <span class="sans-line">Living</span>
+                        <span class="about-main-head-sm">Effortless</span>
+                    </div>
+                </h2>
+
+                <div class="about-copy">
+                    <p>We do not just build villas and spaces.</p>
+                    <p>
+                        We shape complete living experiences — before, during, and long after you arrive — anticipating
+                        your needs, refining every detail, and ensuring life flows effortlessly.
+                    </p>
+                    <p>
+                        From weekend escapes to lifelong investments, Akruti becomes a seamless extension of your
+                        lifestyle.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-image-box">
+                <img class="about-image" src="image/main/about-main2.png"
+                    alt="Traveler looking over a scenic destination" />
+                <div class="image-tag">
+                    <img src="image/avl-logo.png" alt="Antaaya Villas logo" class="image-tag-logo" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="island-section">
+
+        <!-- HEADING -->
+        <h2 class="title">
+            At Antaaya Villas, elegant residences come paired with world-class <br> comfort and personalized services.
+        </h2>
+
+        <!-- DESCRIPTION -->
+        <div class="description">
+            <p>
+                At <strong> Antaaya Villas</strong>, every experience is thoughtfully designed to offer a seamless blend
+                of luxury,
+                comfort, and personalized hospitality. Through <strong> Antaaya Design</strong>, each villa is crafted
+                with elegant
+                interiors, refined aesthetics, and premium detailing that create a sophisticated resort-style ambiance.
+                Complementing this experience, <strong> Akruti Home Care </strong> delivers professional property
+                management, ensuring
+                seamless upkeep, impeccable cleanliness, and meticulous attention to every detail so residents and
+                guests can enjoy effortless living at all times.
+            </p>
+
+            <p>
+                Enhancing the experience further, <strong> Akruti Customer Care </strong> provides dedicated assistance
+                and personalized
+                support tailored to every requirement. From managing guest requirements to delivering seamless service
+                and hospitality-driven care, every aspect is handled with professionalism and warmth to ensure a smooth,
+                comfortable, and memorable stay. Together, these thoughtfully curated services create a complete luxury
+                villa experience where design, maintenance, and hospitality come together in perfect harmony.
+            </p>
+
+        </div>
+
+        <!-- IMAGE GRID -->
+        <div class="image-grid">
+
+            <div class="image-card">
+                <img src="image/main/Antaaya Design.jpg" alt="">
+                <div class="overlay-logo">
+                    <img src="image/antaaya-design-white-logo.svg" alt="">
+                </div>
+            </div>
+
+            <div class="image-card">
+                <img src="image/main/Akruti Home Care.jpg" alt="">
+                <div class="overlay-logo">
+                    <img src="image/akruti-home-care-white-logo.svg" alt="">
+                </div>
+            </div>
+
+            <div class="image-card">
+                <img src="image/main/Akruti Cusotmer Care.jpg" alt="">
+                <div class="overlay-logo">
+                    <img src="image/akruti-cusotmer-care-white-logo.svg" alt="">
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <!-- Left Logo -->
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo">
+                </a>
+
+                <span>|</span>
+
+                <a href="index.html">
+                    <img src="image/AVL White SVG .svg" alt="AVL Logo" style="width: 80px;">
+                </a>
+            </div>
+
+            <div class="footer-logo-right">
+                <a href="index.html">
+                    <img src="image/Antaaya Villa Lonavala Logo.png" alt="Akruti Logo">
+                </a>
+            </div>
+        </div>
+
+        <!-- Middle Section -->
+        <div class="footer-middle">
+            <!-- India Map -->
+            <div class="footer-map">
+                <img src="image/white-world-map.png" alt="India Map">
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <!--<li><a href="#">Career</a></li>-->
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>NH-4 Mumbai-Pune Highway,<br>
+                    Lonavala, Pune,<br>
+                    Maharashtra, India. - 410405</p>
+
+                <p>Email: avlinfoakruti@gmail.com</p>
+                <p>Phone: +91 8007-44-9944</p>
+
+                <div class="social-icons footer-follow-icons">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 Akruti Developer. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>|</span>
+                <a href="terms.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+91 8007-44-9944" class="floating-btn all-btn" title="Contact All">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918007449944" class="floating-btn whatsapp-btn" title="Contact on WhatsApp"
+            target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

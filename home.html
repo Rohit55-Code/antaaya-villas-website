@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antaaya Villas</title>
+    <!-- Favicon -->
+    <link rel="icon" href="image/AVL White SVG .svg" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon-size.svg">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <!-- ═══════════════════════════════════════════
+       PASTE THIS INTO YOUR PROJECT'S HTML FILE
+       ═══════════════════════════════════════════ -->
+
+        <!-- Navbar Wrapper -->
+        <div class="navbar-wrapper" id="navWrapper">
+            <nav class="navbar" id="navbar">
+
+                <div class="nav-logo-group">
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Akruti White Background Logo.svg" alt="Villa Logo">
+                    </a>
+                    <span class="nav-logo-divider" aria-hidden="true"></span>
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Antaaya Villa Lonavala Logo.png" alt="Villa Logo">
+                    </a>
+                </div>
+
+                <!-- Links -->
+                <ul class="nav-links" role="list">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- Right Actions -->
+                <div class="nav-actions">
+                    <a class="nav-cta" href="booking.html">Book Now</a>
+                    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+            </nav>
+        </div>
+
+        <!-- Mobile Full-Screen Menu -->
+        <div class="nav-mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="avlclub.html">AVL Club</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="booking.html" class="mobile-cta">Book Now</a>
+        </div>
+
+    </header>
+
+    <!-- hero section in front on first bg img-->
+    <section class="hero" id="home">
+        <video class="hero-video" autoplay muted playsinline preload="auto">
+            <source src="video/home.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-black-overlay"></div>
+
+        <!-- Bottom overlay content -->
+        <div class="hero-head-overlay">
+            <!-- Logo Animation Stage -->
+            <div class="hero-logo-stage">
+                <div class="center-stage">
+                    <div class="logo-block" id="logoLeft">
+                        <img src="image/Akruti White Background Logo.svg" alt="Antanya"
+                            onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+                    </div>
+                    <div class="v-divider" id="vDivider"></div>
+                    <div class="logo-block" id="logoRight">
+                        <img src="image/Antaaya Villa Lonavala Logo.png" alt="Prestige"
+                            onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Heading Animation Stage -->
+            <div class="hero-bottom-content">
+                <div class="hero-left">
+                    <h1 class="page-heading hero-heading-primary"><span>WHERE</span>
+                        <span>LUXURY MEETS NATURE!</span>
+                    </h1>
+                    <h1 class="page-heading hero-heading-secondary"><span>EMBRACE</span>
+                        <span>A LIFE OF UNPARALLED LUXURY!</span>
+                    </h1>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <a href="#home-about" class="hero-scroll-hint">
+                    <div class="hero-scroll-line"></div>
+                    <div class="hero-scroll-label">Discover</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section home -->
+    <section class="home-about" id="home-about">
+
+        <!-- Image + Text -->
+        <div class="home-about-content">
+            <div class="home-about-image-wrap">
+                <img src="image/main/home-about3.jpg" alt="home about" class="slide active" />
+                <img src="image/main/home-about2.jpg" alt="about main" class="slide" />
+            </div>
+
+            <div class="home-about-text">
+                <div class="logos-container">
+                    <img src="image/Akruti Black Logo (Fetured Project).svg" alt="Lodha Logo" class="home-about-logo" />
+                    <img src="image/Antaaya Villa Lonavala Black Logo.png" alt="Alibaug Logo" class="home-about-logo" />
+                </div>
+                <h2 class="home-about-heading">Beyond a Destination <br> <em>A life well lived</em></h2>
+                <div class="home-about-rule"></div>
+                <p class="home-about-body">
+                    Escape the rhythm of the city and arrive in the calm of <strong>Lonavala</strong> — just moments
+                    from Mumbai. Where
+                    luxury is effortless, nature surrounds you, and every detail reflects refined living.
+                </p>
+                <p class="home-about-body">
+                    This isn't just an escape. <strong> It's your everyday</strong> . Welcome to Antaaya Villas.
+                </p>
+                <div class="home-about-buttons">
+                    <a href="about.html" class="btn btn-primary">Explore More</a>
+                    <a href="contact.html" class="btn btn-secondary">Schedule a Visit</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- For AVL Club -->
+    <section class="scene">
+
+        <!-- Full-bleed background image -->
+        <img class="bg-image" src="image/main/nature-view1.jpg" alt="Antaaya Villas scenic backdrop" />
+
+        <!-- Left-to-right fade overlay -->
+        <div class="overlay"></div>
+
+        <!-- Left content panel -->
+        <div class="content">
+
+            <!-- LOGO -->
+            <div class="logo-wrap">
+                <img src="image/avlclub-black-logo.png" alt="Antaaya Villas Logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+
+            </div>
+
+            <!-- HEADING -->
+            <div class="heading-block">
+                <h1>
+                    <div class="line1">
+                        <span class="big">Escape</span>
+                        Into
+                    </div>
+                    <div class="line2">
+                        <span class="dash"></span>
+                        Elevated
+                        <span class="accent">Living</span>
+                    </div>
+                </h1>
+            </div>
+
+            <!-- BODY TEXT + CTA -->
+            <div class="bottom-block">
+                <div class="rule"></div>
+                <p class="body-text">
+                    For four generations, we've been crafting the legacy of luxury —
+                    transforming raw nature into timeless retreats that breathe with calm
+                    and endure with grace.
+                </p>
+                <a href="avlclub.html" class="next-btn">
+                    Explore More
+                    <span class="arrow">
+                        <svg viewBox="0 0 12 12">
+                            <polyline points="2,6 10,6" />
+                            <polyline points="6,2 10,6 6,10" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Scroll indicator — far right -->
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+
+    </section>
+
+    <!-- Script For AVL Club -->
+    <script>
+        // Subtle mouse parallax on background image
+        const bg = document.querySelector('.bg-image');
+        document.addEventListener('mousemove', (e) => {
+            const cx = (e.clientX / window.innerWidth - 0.5) * 2;
+            const cy = (e.clientY / window.innerHeight - 0.5) * 2;
+            bg.style.transform = `scale(1.04) translate(${cx * 6}px, ${cy * 4}px)`;
+        });
+    </script>
+
+    <!-- About Akruti Section home -->
+
+    <style>
+        .about-akruti {
+            width: 100%;
+            height: 100vh;
+            margin-top: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            background: white;
+            position: relative;
+            z-index: 1;
+
+        }
+
+        /* ===== KEYFRAME ANIMATIONS ===== */
+        @keyframes fadeInFromLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-80px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInFromRight {
+            from {
+                opacity: 0;
+                transform: translateX(80px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Apply animations to left and right containers */
+        .about-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            animation: fadeInFromLeft 0.8s ease-out forwards;
+        }
+
+        .about-right {
+            animation: fadeInFromRight 0.8s ease-out forwards;
+            animation-delay: 0.3s;
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            max-width: 1200px;
+            width: 100%;
+            gap: 60px;
+            align-items: center;
+        }
+
+        /* ===== CASCADING DELAYS FOR INNER ELEMENTS (LEFT) ===== */
+        .about-left h4 {
+            opacity: 0;
+            animation: fadeInFromLeft 0.6s ease-out forwards 0.1s;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #76ca09;
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .about-left h4::after {
+            content: "";
+            display: block;
+            width: 40px;
+            height: 1px;
+            background: #000000;
+            margin-top: 4px;
+        }
+
+        .about-left h1 {
+            opacity: 0;
+            animation: fadeInFromLeft 0.6s ease-out forwards 0.2s;
+        }
+
+
+        .aboutimg {
+            width: 450px;
+            height: auto;
+            align-items: left;
+            display: flex;
+        }
+
+        
+
+        /* ==== RIGHT SIDE ==== */
+        .about-right {
+            color: black;
+            font-size: 14px;
+        }
+
+        .about-right p {
+            margin-bottom: 20px;
+            font-family: "Montserrat", sans-serif;
+            text-align: justify;
+        }
+
+        .about-right p strong {
+            font-weight: 700;
+            color: #111;
+            font-family: "Montserrat", sans-serif;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #579408;
+            text-decoration: none;
+            opacity: 0;
+            animation: fadeInFromRight 0.6s ease-out forwards 0.75s;
+            font-size: 14px;
+            letter-spacing: 1px;
+            border-bottom: none;
+            outline: none !important;
+            padding-bottom: 5px;
+            margin-top: 15px;
+        }
+
+        .contact-btn svg {
+            transition: transform 0.2s ease;
+        }
+
+        .contact-btn:hover svg {
+            transform: translateX(5px);
+        }
+
+        .flip {
+            animation: flipIn 2s ease-in-out forwards;
+        }
+
+        @keyframes flipIn {
+            from {
+                transform: rotateY(90deg);
+                opacity: 0;
+            }
+
+            to {
+                transform: rotateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+
+    <section class="about-akruti" id="about-akruti">
+        <div class="about-container">
+            <!-- LEFT -->
+            <div class="about-left">
+                <h4 class="about-intro"> <strong> About Us </strong></h4>
+                <h1><img src="image/Akruti Black Logo (Fetured Project).svg" alt="" class="aboutimg"></h1>
+
+                
+            </div>
+
+            <!-- RIGHT -->
+            <div class="about-right">
+                <p>
+                    &NonBreakingSpace; &NonBreakingSpace; &NonBreakingSpace; Since 2004,<strong> Akruti Developer
+                    </strong> has
+                    been contributing to Pune’s
+                    growth through high-quality construction across multiple sectors.
+                    Under the leadership of <strong> Balasaheb Karanjule</strong>, the firm has delivered
+                    <strong></strong> 26+
+                    successful projects</strong>,
+                    including residential buildings, commercial properties, healthcare facilities, and built-to-suit
+                    industrial
+                    spaces.
+                </p>
+                <p>
+                    With <strong> 18L+ Sq. Ft.</strong> of completed work, Akruti Developer stands for reliability,
+                    engineering
+                    excellence,
+                    and responsible development. Our long history of on-time delivery and <strong> zero customer
+                        grievances </strong> sets us apart as a developer committed to integrity and long-term trust.
+                </p>
+                <p>
+                    At<strong> Akruti </strong>, we build not just buildings, but <strong>long-lasting
+                        relationships</strong> with
+                    our clients.
+                </p>
+
+                <a href="https://akrutideveloper.com/" class="contact-btn" target="_blank" rel="noreferrer noopener">
+                    Know More
+                    <svg width="18" height="10" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 5H16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+                        <path d="M11 1L16 5L11 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attraction Home Section -->
+    <section class="attraction-home-section">
+
+        <!-- Background Image -->
+        <img src="image/main/attraction-home.jpg" alt="Attraction Banner">
+
+        <!-- Content -->
+        <div class="attraction-content">
+            <h1>Discover Nearby Attractions</h1>
+
+            <p>
+                Explore breathtaking destinations, scenic viewpoints, waterfalls,
+                forts, and unforgettable experiences around your luxury stay.
+            </p>
+
+            <a href="attractions.html" class="next-btn">
+                Explore Attractions
+                <span class="arrow">
+                    <svg viewBox="0 0 12 12">
+                        <polyline points="2,6 10,6" />
+                        <polyline points="6,2 10,6 6,10" />
+                    </svg>
+                </span>
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Script for Attraction  -->
+    <script>
+        // Button animation effect
+        const btn = document.querySelector(".explore-btn");
+
+        btn.addEventListener("mouseenter", () => {
+            btn.style.letterSpacing = "1px";
+        });
+
+        btn.addEventListener("mouseleave", () => {
+            btn.style.letterSpacing = "0px";
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <!-- Left Logo -->
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo">
+                </a>
+
+                <span>|</span>
+
+                <a href="index.html">
+                    <img src="image/AVL White SVG .svg" alt="AVL Logo" style="width: 80px;">
+                </a>
+            </div>
+
+            <div class="footer-logo-right">
+                <a href="index.html">
+                    <img src="image/Antaaya Villa Lonavala Logo.png" alt="Akruti Logo">
+                </a>
+            </div>
+        </div>
+
+        <!-- Middle Section -->
+        <div class="footer-middle">
+            <!-- India Map -->
+            <div class="footer-map">
+                <img src="image/white-world-map.png" alt="India Map">
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <!--<li><a href="#">Career</a></li>-->
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>NH-4 Mumbai-Pune Highway,<br>
+                    Lonavala, Pune,<br>
+                    Maharashtra, India. - 410405</p>
+
+                <p>Email: avlinfoakruti@gmail.com</p>
+                <p>Phone: +91 8007-44-9944</p>
+
+                <div class="social-icons footer-follow-icons">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 Akruti Developer. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>|</span>
+                <a href="terms.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+91 8007-44-9944" class="floating-btn all-btn" title="Contact All">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918007449944" class="floating-btn whatsapp-btn" title="Contact on WhatsApp" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

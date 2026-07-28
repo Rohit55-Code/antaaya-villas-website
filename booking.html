@@ -1,0 +1,2299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Antaaya Villas</title>
+    <!-- Favicon -->
+    <link rel="icon" href="image/AVL White SVG .svg" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon-size.svg">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <!-- Navbar Wrapper -->
+        <div class="navbar-wrapper" id="navWrapper">
+            <nav class="navbar" id="navbar">
+
+                <div class="nav-logo-group">
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Akruti White Background Logo.svg" alt="Villa Logo">
+                    </a>
+                    <span class="nav-logo-divider" aria-hidden="true"></span>
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Antaaya Villa Lonavala Logo.png" alt="Villa Logo">
+                    </a>
+                </div>
+
+                <!-- Links -->
+                <ul class="nav-links" role="list">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- Right Actions -->
+                <div class="nav-actions">
+                    <a class="nav-cta" href="booking.html">Book Now</a>
+                    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+            </nav>
+        </div>
+
+        <!-- Mobile Full-Screen Menu -->
+        <div class="nav-mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="avlclub.html">AVL Club</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="booking.html" class="mobile-cta">Book Now</a>
+        </div>
+
+    </header>
+
+    <!-- hero section in front on first bg img-->
+    <section class="hero" id="about">
+        <video id="bg-video" class="hero-video" autoplay muted loop playsinline preload="auto">
+            <source src="video/book now.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-black-overlay"></div>
+
+        <div class="hero-head-overlay">
+
+            <img src="image/Antaaya Villa Lonavala Logo.png" alt="Antaaya Villas Lonavala" class="about-logo">
+            <h1 class="about-heading">
+                <!--<span class="line1">The art of</span>-->
+                <span class="line2">Book Now</span>
+                <!--<span class="line3">in nature</span>-->
+            </h1>
+            <a href="#villaBookingForm" class="about-cta">Check Availability &rarr;</a>
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- ══════════════════════════════════════════
+       SECTION: Villa Contact Form
+  ══════════════════════════════════════════ -->
+    <style>
+        .villa-booking-form {
+            max-width: 100%;
+            min-height: 100vh;
+            height: 100%;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .booking-form-header-section {
+            background: #fcfcfc;
+            margin-top: 34px;
+        }
+
+        /* HERO */
+        .booking-form-hero {
+            background: #ffffff;
+            text-align: center;
+            padding: 120px 24px 2px;
+            border-bottom: none;
+            position: relative;
+        }
+
+
+
+        .booking-form-hero-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(34px, 5.5vw, 58px);
+            font-weight: 600;
+            line-height: 1.08;
+            color: #1A1610;
+            margin-bottom: 10px;
+            letter-spacing: -.01em;
+        }
+
+        .booking-form-hero-title em {
+            font-style: italic;
+            color: #4f9b12;
+        }
+
+        .booking-form-hero-sub {
+            font-size: 14px;
+            letter-spacing: 0.1em;
+            color: #2e2e2e;
+            margin-bottom: 20px;
+        }
+
+        /* PROGRESS */
+        .booking-form-progress-bar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 24px;
+            background: #ffffff;
+            border-bottom: none;
+        }
+
+        .booking-form-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 7px;
+            cursor: pointer;
+        }
+
+        .booking-form-step-num {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: .05em;
+            color: #2e2e2e;
+            background: #e2e2e2;
+            transition: all .3s;
+        }
+
+        .booking-form-step.active .booking-form-step-num {
+            border-color: #4f9b12;
+            color: #4f9b12;
+            background: rgba(79, 155, 18, .12);
+        }
+
+        .booking-form-step.done .booking-form-step-num {
+            border-color: #4f9b12;
+            background: #4f9b12;
+            color: #ffffff;
+        }
+
+        .booking-form-step-label {
+            font-size: 10px;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+            color: #2e2e2e;
+            white-space: nowrap;
+        }
+
+        .booking-form-step.active .booking-form-step-label {
+            color: #4f9b12;
+        }
+
+        .booking-form-step.done .booking-form-step-label {
+            color: #5a4848;
+        }
+
+        .booking-form-step-line {
+            width: clamp(50px, 10vw, 100px);
+            height: 1px;
+            background: #808080;
+            margin-bottom: 22px;
+            transition: background .3s;
+        }
+
+        .booking-form-step-line.done {
+            background: #509b12b2;
+        }
+
+        /* FORM */
+        .booking-form-form-wrapper {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .booking-form-form-section {
+            display: none;
+            animation: fadeUp .38s ease;
+        }
+
+        .booking-form-form-section.active {
+            display: block;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* SECTION HEADER */
+        .booking-form-section-header {
+            padding: 28px 0 20px 0;
+            border-bottom: none;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: flex-end;
+            gap: 16px;
+        }
+
+        .booking-form-section-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 68px;
+            font-weight: 300;
+            line-height: 1.1;
+            color: rgba(57, 153, 13, 0.384);
+            letter-spacing: -.02em;
+            margin-right: 0;
+            flex-shrink: 0;
+        }
+
+        .booking-form-section-title-wrap {
+            flex: 1;
+        }
+
+        .booking-form-section-eyebrow {
+            font-size: 10px;
+            letter-spacing: .3em;
+            text-transform: uppercase;
+            color: #4f9b12;
+            margin-bottom: 0;
+            display: block;
+        }
+
+        .booking-form-section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(22px, 3.8vw, 32px);
+            font-weight: 300;
+            color: #1A1610;
+            line-height: 1;
+            margin: 0;
+        }
+
+        /* GRID */
+        .booking-form-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .booking-form-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        /* FIELD */
+        .booking-form-field {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .booking-form-field label {
+            font-family: 'Jost', sans-serif;
+            font-size: 13.5px;
+            letter-spacing: 0.1em;
+            color: #2c2c2c;
+            font-weight: 500;
+        }
+
+        .booking-form-field label .req {
+            color: #4f9b12;
+            margin-left: 2px;
+        }
+
+        input[type=text],
+        input[type=email],
+        input[type=tel],
+        input[type=date],
+        select,
+        textarea {
+            background: transparent;
+            border: none;
+            border-bottom: 1.5px solid rgba(122, 122, 122, 0.4);
+            color: #797979;
+            font-family: 'Jost', sans-serif;
+            font-size: 14px;
+            font-weight: 300;
+            padding: 10px 0 8px;
+            border-radius: 0;
+            outline: none;
+            transition: border-color .22s, background .22s, box-shadow .22s;
+            width: 100%;
+            appearance: none;
+        }
+
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-bottom-color: #4f9b12;
+            background: transparent;
+            box-shadow: none;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #797979;
+        }
+
+        select {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%234f9b12' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 13px center;
+            padding: 10px 34px 8px 12px;
+            cursor: pointer;
+            color: #797979;
+        }
+
+        select:focus,
+        select:valid {
+            color: #1A1610;
+        }
+
+        select option {
+            padding: 8px 12px;
+            background: #fff;
+            color: #1A1610;
+        }
+
+        select option[value=""] {
+            color: #797979;
+        }
+
+        input:not(:placeholder-shown),
+        textarea:not(:placeholder-shown) {
+            color: #1A1610;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 42px;
+            height: auto;
+            line-height: 1.6;
+        }
+
+        /* SUB TITLE */
+        .booking-form-sub-section-title {
+            font-size: 14px;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            color: #4f9b12;
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+        }
+
+        /* PILLS */
+        .booking-form-pill-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .booking-form-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 9px 20px;
+            border: 1.5px solid #808080;
+            outline: none !important;
+            font-size: 12px;
+            font-weight: 400;
+            letter-spacing: .1em;
+            cursor: pointer;
+            transition: all .2s;
+            color: #5a4848;
+            background: #ffffff;
+            font-family: 'Jost', sans-serif;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .booking-form-pill input {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .booking-form-pill:hover {
+            border-color: rgba(79, 155, 18, .65);
+            color: #1A1610;
+            background: rgba(79, 155, 18, .12);
+        }
+
+        .booking-form-pill.selected {
+            border-color: #4f9b12;
+            color: #4f9b12;
+            background: rgba(79, 155, 18, .12);
+            font-weight: 500;
+        }
+
+        /* VILLA CARDS */
+        .booking-form-villa-cards {
+            display: grid;
+            max-width: 700px;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 0;
+        }
+
+        .booking-form-villa-card {
+            border: 1px solid #808080;
+            padding: 10px 14px;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: all .25s;
+            background: #ffffff;
+            position: relative;
+            text-align: center;
+        }
+
+        .booking-form-villa-card:hover {
+            border-color: rgba(79, 155, 18, .65);
+            background: rgba(79, 155, 18, .12);
+        }
+
+        .booking-form-villa-card.selected {
+            border-color: #4f9b12;
+            background: rgba(79, 155, 18, .12);
+        }
+
+        .booking-form-villa-card input {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .booking-form-villa-card-icon {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .booking-form-villa-card-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 400;
+            color: #1A1610;
+            margin-bottom: 4px;
+        }
+
+        .booking-form-villa-card.selected .booking-form-villa-card-title {
+            color: #4f9b12;
+        }
+
+        .booking-form-villa-card-sub {
+            font-size: 11px;
+            letter-spacing: .1em;
+            color: #2e2e2e;
+            text-transform: uppercase;
+        }
+
+        .booking-form-villa-card-check {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 20px;
+            height: 20px;
+            background: #4f9b12;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .booking-form-villa-card.selected .booking-form-villa-card-check {
+            display: flex;
+        }
+
+        /* VISIT CARDS */
+        .booking-form-visit-grid {
+            display: grid;
+            max-width: 500px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .booking-form-visit-card {
+            padding: 5px 10px;
+            border-radius: 10px;
+            border: 1.5px solid #808080;
+            text-align: center;
+            cursor: pointer;
+            transition: all .22s;
+            background: #ffffff;
+            position: relative;
+        }
+
+        .booking-form-visit-card:hover {
+            border-color: rgba(79, 155, 18, .65);
+            background: rgba(79, 155, 18, .12);
+        }
+
+        .booking-form-visit-card.selected {
+            border-color: #4f9b12;
+            background: rgba(79, 155, 18, .12);
+        }
+
+        .booking-form-visit-card input {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .booking-form-visit-icon {
+            font-size: 16px;
+            margin-bottom: 1px;
+        }
+
+        .booking-form-visit-label {
+            font-size: 10px;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            color: #2e2e2e;
+        }
+
+        .booking-form-visit-card.selected .booking-form-visit-label {
+            color: #4f9b12;
+            font-weight: 500;
+        }
+
+        .booking-form-visit-check {
+            position: absolute;
+            top: 7px;
+            right: 7px;
+            width: 16px;
+            height: 16px;
+            background: #4f9b12;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .booking-form-visit-card.selected .booking-form-visit-check {
+            display: flex;
+        }
+
+        /* CONSENT */
+        .booking-form-consent-list {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .booking-form-consent-item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 0 18px;
+            border: none;
+            cursor: pointer;
+            transition: all .2s;
+            background: #ffffff;
+            margin: 0 auto;
+            max-width: fit-content;
+        }
+
+        .booking-form-consent-item:hover {
+            border-color: rgba(79, 155, 18, .65);
+
+        }
+
+        .booking-form-consent-item.checked {
+            border-color: #4f9b12;
+
+        }
+
+        .booking-form-consent-item input {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .booking-form-consent-box {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            border: 1.5px solid rgba(79, 155, 18, .65);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+            transition: all .2s;
+            background: #ffffff;
+        }
+
+        .booking-form-consent-item.checked .booking-form-consent-box {
+            background: #4f9b12;
+            border-color: #4f9b12;
+        }
+
+        .booking-form-consent-box::after {
+            content: '✓';
+            font-size: 11px;
+            color: #ffffff;
+            display: none;
+            font-weight: 700;
+        }
+
+        .booking-form-consent-item.checked .booking-form-consent-box::after {
+            display: block;
+        }
+
+        .booking-form-consent-text {
+            font-size: 13px;
+            color: #5a4848;
+            line-height: 1.55;
+        }
+
+        .booking-form-consent-item.checked .booking-form-consent-text {
+            color: #1A1610;
+        }
+
+        .booking-form-consent-text strong {
+            color: #4f9b12;
+            font-weight: 500;
+        }
+
+        /* NAV */
+        .booking-form-form-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 20px;
+            border-top: none;
+            margin-top: 20px;
+        }
+
+        .booking-form-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 25px;
+            font-family: 'Jost', sans-serif;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: none;
+            outline: none;
+            transition: all .22s;
+            border-radius: 50px;
+        }
+
+        .booking-form-btn-ghost {
+            background: transparent;
+            border: 1.5px solid #808080;
+            color: #2e2e2e;
+        }
+
+        .booking-form-btn-ghost:hover {
+            border-color: rgba(79, 155, 18, .65);
+            color: #1A1610;
+            background: rgba(79, 155, 18, .12);
+        }
+
+        .booking-form-btn-primary {
+            background: #4f9b12;
+            color: #ffffff;
+        }
+
+        .booking-form-btn-primary:hover {
+            background: #1d1d1dd5;
+            color: #ffffff;
+
+        }
+
+        .booking-form-btn-arrow {
+            font-size: 15px;
+            transition: transform .2s;
+        }
+
+        .booking-form-btn-primary:hover .booking-form-btn-arrow {
+            transform: translateX(3px);
+        }
+
+        .booking-form-btn-ghost:hover .booking-form-btn-arrow {
+            transform: translateX(-3px);
+        }
+
+        /* SUCCESS */
+        #step-success {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+
+        .booking-form-success-icon {
+            width: 70px;
+            height: 70px;
+            border: 1.5px solid #4f9b12;
+            border-radius: 50%;
+            margin: 100px auto 26px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            color: #4f9b12;
+            animation: booking-form-pulse 2s ease infinite;
+            background: rgba(79, 155, 18, .12);
+        }
+
+        @keyframes booking-form-pulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(184, 150, 106, .25);
+            }
+
+            50% {
+                box-shadow: 0 0 0 14px rgba(184, 150, 106, 0);
+            }
+        }
+
+        .booking-form-success-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 36px;
+            font-weight: 300;
+            color: #1A1610;
+            margin-bottom: 10px;
+        }
+
+        .booking-form-success-title em {
+            font-style: italic;
+            color: #4f9b12;
+            margin-left: 10px;
+        }
+
+        .booking-form-success-sub {
+            font-size: 13px;
+            color: #2e2e2e;
+            letter-spacing: .04em;
+            max-width: 700px;
+            margin: 0 auto 28px;
+            line-height: 1.7;
+        }
+
+
+
+        /* RESPONSIVE 
+        @media(max-width:640px) {
+            .booking-form-grid-3 {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-form-grid-2 {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-form-villa-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-form-section-number {
+                display: none;
+            }
+
+            .booking-form-step-label {
+                display: none;
+            }
+
+            .booking-form-step-line {
+                width: 28px;
+            }
+        } */
+    </style>
+
+    <section class="villa-booking-form" id="villaBookingForm">
+        <section class="booking-form-header-section">
+            <!-- HERO -->
+            <header class="booking-form-hero">
+                <h1 class="booking-form-hero-title">Reserve Your <em>Private Villa</em></h1>
+                <p class="booking-form-hero-sub">Experience timeless luxury amidst nature</p>
+            </header>
+
+            <!-- PROGRESS -->
+            <section class="booking-form-progress-bar" id="progressBar">
+                <div class="booking-form-step active" onclick="goToStep(1)">
+                    <div class="booking-form-step-num">01</div>
+                    <div class="booking-form-step-label">Applicant</div>
+                </div>
+                <div class="booking-form-step-line" id="line-1"></div>
+                <div class="booking-form-step" onclick="goToStep(2)">
+                    <div class="booking-form-step-num">02</div>
+                    <div class="booking-form-step-label">Preferences</div>
+                </div>
+                <div class="booking-form-step-line" id="line-2"></div>
+                <div class="booking-form-step" onclick="goToStep(3)">
+                    <div class="booking-form-step-num">03</div>
+                    <div class="booking-form-step-label">Experience</div>
+                </div>
+            </section>
+        </section>
+
+        <div class="booking-form-form-wrapper">
+
+            <!-- STEP 1 -->
+            <div class="booking-form-form-section active" id="step-1">
+                <div class="booking-form-section-header">
+                    <div class="booking-form-section-number">01</div>
+                    <div class="booking-form-section-title-wrap">
+                        <div class="booking-form-section-eyebrow">Personal Details</div>
+                        <h2 class="booking-form-section-title">Applicant Information</h2>
+                    </div>
+                </div>
+
+                <div class="booking-form-grid-3" style="margin-bottom:18px">
+                    <div class="booking-form-field" id="f-fullname">
+                        <label>Full Name <span class="req">*</span></label>
+                        <input type="text" id="fullname" placeholder="As per official documents" required>
+                    </div>
+                    <div class="booking-form-field" id="f-mobile">
+                        <label>Mobile Number <span class="req">*</span></label>
+                        <input type="tel" id="mobile" placeholder="+91 00000 00000" required>
+                    </div>
+                    <div class="booking-form-field" id="f-email">
+                        <label>Email Address <span class="req">*</span></label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+                </div>
+
+                <div class="booking-form-grid-3" style="margin-bottom:18px">
+                    <div class="booking-form-field">
+                        <label>City <span class="req">*</span></label>
+                        <input type="text" id="city" placeholder="Your city" required>
+                    </div>
+                    <div class="booking-form-field">
+                        <label>State <span class="req">*</span></label>
+                        <select id="state" required>
+                            <option value="">Select State</option>
+                            <option>Maharashtra</option>
+                            <option>Gujarat</option>
+                            <option>Karnataka</option>
+                            <option>Delhi</option>
+                            <option>Tamil Nadu</option>
+                            <option>Rajasthan</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="booking-form-field">
+                        <label>Country <span class="req">*</span></label>
+                        <select id="country" required>
+                            <option value="">Select Country</option>
+                            <option value="india">India</option>
+                            <option>United States</option>
+                            <option>United Kingdom</option>
+                            <option>UAE</option>
+                            <option>Singapore</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="booking-form-grid-3">
+                    <div class="booking-form-field">
+                        <label>Date of Birth (Optional)</label>
+                        <input type="date" id="dob" name="dob">
+                    </div>
+                    <div class="booking-form-field">
+                        <label>PAN Number (Optional)</label>
+                        <input type="text" id="pan" placeholder="ABCDE1234F" maxlength="10"
+                            style="text-transform:uppercase">
+                    </div>
+                    <div class="booking-form-field">
+                        <label>Occupation <span class="req">*</span></label>
+                        <select id="occupation" required>
+                            <option value="">Select Occupation</option>
+                            <option>Salaried Professional</option>
+                            <option>Business Owner</option>
+                            <option>Self-Employed</option>
+                            <option>NRI</option>
+                            <option>Retired</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="booking-form-form-nav">
+                    <div></div>
+                    <button class="booking-form-btn booking-form-btn-primary" onclick="nextStep(1)">Continue <span
+                            class="booking-form-btn-arrow">&#8594;</span></button>
+                </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="booking-form-form-section" id="step-2">
+                <div class="booking-form-section-header">
+                    <div class="booking-form-section-number">02</div>
+                    <div class="booking-form-section-title-wrap">
+                        <div class="booking-form-section-eyebrow">Property Preferences</div>
+                        <h2 class="booking-form-section-title">Discover Your Villa</h2>
+                    </div>
+                </div>
+
+                <div class="booking-form-sub-section-title" style="margin-bottom:16px">Villa Collection</div>
+                <div class="booking-form-villa-cards" style="margin-bottom:34px">
+                    <label class="booking-form-villa-card" onclick="selectVilla(this)">
+                        <input type="radio" name="villaType" value="4.5bhk" required>
+                        <div class="booking-form-villa-card-check">&#10003;</div>
+                        <div class="booking-form-villa-card-icon">&#127960;</div>
+                        <div class="booking-form-villa-card-title">4.5 BHK Villa</div>
+                        <div class="booking-form-villa-card-sub">Premium · Open Views</div>
+                    </label>
+                    <label class="booking-form-villa-card" onclick="selectVilla(this)">
+                        <input type="radio" name="villaType" value="9bhk">
+                        <div class="booking-form-villa-card-check">&#10003;</div>
+                        <div class="booking-form-villa-card-icon">&#127960;</div>
+                        <div class="booking-form-villa-card-title">9 BHK Villa</div>
+                        <div class="booking-form-villa-card-sub">Prestige · Elevated Living</div>
+                    </label>
+                </div>
+
+                <div class="booking-form-sub-section-title" style="margin-bottom:16px">Intended Use</div>
+                <div class="booking-form-pill-group" id="intendedUse">
+                    <label class="booking-form-pill" onclick="togglePill(this,'intendedUse')">
+                        <input type="radio" name="intendedUse" value="weekend" required>
+                        Weekend Retreat
+                    </label>
+                    <label class="booking-form-pill" onclick="togglePill(this,'intendedUse')">
+                        <input type="radio" name="intendedUse" value="investment">
+                        Smart Investment
+                    </label>
+                    <label class="booking-form-pill" onclick="togglePill(this,'intendedUse')">
+                        <input type="radio" name="intendedUse" value="family">
+                        Family Residence
+                    </label>
+                    <label class="booking-form-pill" onclick="togglePill(this,'intendedUse')">
+                        <input type="radio" name="intendedUse" value="hospitality">
+                        Hospitality Investment
+                    </label>
+                </div>
+
+                <div class="booking-form-form-nav">
+                    <button class="booking-form-btn booking-form-btn-ghost" onclick="prevStep(2)"><span
+                            class="booking-form-btn-arrow">&#8592;</span> Back</button>
+                    <button class="booking-form-btn booking-form-btn-primary" onclick="nextStep(2)">Continue <span
+                            class="booking-form-btn-arrow">&#8594;</span></button>
+                </div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="booking-form-form-section" id="step-3">
+                <div class="booking-form-section-header">
+                    <div class="booking-form-section-number">03</div>
+                    <div class="booking-form-section-title-wrap">
+                        <div class="booking-form-section-eyebrow">Schedule &amp; Consent</div>
+                        <h2 class="booking-form-section-title">Experience Preferences</h2>
+                    </div>
+                </div>
+
+                <div class="booking-form-sub-section-title" style="margin-bottom:10px">Choose Your Personalized
+                    Experience</div>
+                <div class="booking-form-visit-grid" style="margin-bottom:22px">
+                    <label class="booking-form-visit-card" onclick="toggleVisit(this)">
+                        <input type="radio" name="visitMode" value="site" required>
+                        <div class="booking-form-visit-check">&#10003;</div>
+                        <div class="booking-form-visit-icon">&#127969;</div>
+                        <div class="booking-form-visit-label">Schedule a Personal Tour</div>
+                    </label>
+                    <label class="booking-form-visit-card" onclick="toggleVisit(this)">
+                        <input type="radio" name="visitMode" value="callback" required>
+                        <div class="booking-form-visit-check">&#10003;</div>
+                        <div class="booking-form-visit-icon">&#128222;</div>
+                        <div class="booking-form-visit-label">Connect With Antaaya</div>
+                    </label>
+                    <label class="booking-form-visit-card" onclick="toggleVisit(this)">
+                        <input type="radio" name="visitMode" value="whatsapp" required>
+                        <div class="booking-form-visit-check">&#10003;</div>
+                        <div class="booking-form-visit-icon">&#128172;</div>
+                        <div class="booking-form-visit-label">Personal Assistance Chat</div>
+                    </label>
+                </div>
+
+                <div class="booking-form-grid-2" style="margin-bottom:18px">
+                    <div class="booking-form-field">
+                        <label>Preferred Visit Date <span class="req">*</span></label>
+                        <input type="date" id="visitDate" required>
+                    </div>
+                    <div class="booking-form-field">
+                        <label>Preferred Time Slot <span class="req">*</span></label>
+                        <select id="visitTime" required>
+                            <option value="">Select Time</option>
+                            <option>10:00 AM &ndash; 12:00 PM</option>
+                            <option>12:00 PM &ndash; 2:00 PM</option>
+                            <option>2:00 PM &ndash; 4:00 PM</option>
+                            <option>4:00 PM &ndash; 6:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="booking-form-field" style="margin-bottom:14px">
+                    <label>Share Your Vision (Optional)</label>
+                    <textarea id="vision" name="vision" rows="1"
+                        placeholder="Any specific requirements or questions about the project..."></textarea>
+                </div>
+
+
+                <div class="booking-form-sub-section-title">Terms &amp; Consent</div>
+                <div class="booking-form-consent-list">
+                    <label class="booking-form-consent-item" for="consentCheckbox">
+                        <input type="checkbox" id="consentCheckbox" required>
+                        <div class="booking-form-consent-box"></div>
+                        <div class="booking-form-consent-text">I agree to the <strong> Terms & Conditions </strong> of
+                            AVL Antaaya project
+                            by Akruti Estate Developer LLP, consent to receive communication via <strong> Call, SMS,
+                                WhatsApp,
+                                and Email </strong> regarding this enquiry, acknowledge the <strong> RERA disclosures
+                            </strong> and all project-related
+                            details provided by the developer, and understand that <strong> pricing and availability
+                            </strong> are subject
+                            to change without prior notice.</div>
+                    </label>
+
+                </div>
+
+                <div class="booking-form-form-nav">
+                    <button class="booking-form-btn booking-form-btn-ghost" onclick="prevStep(3)"><span
+                            class="booking-form-btn-arrow">&#8592;</span> Back</button>
+                    <button class="booking-form-btn booking-form-btn-primary" onclick="submitForm()">Book Your Villa
+                        <span class="booking-form-btn-arrow">&#8594;</span></button>
+                </div>
+            </div>
+
+            <!-- SUCCESS -->
+            <div class="booking-form-form-section" id="step-success">
+                <div class="booking-form-success-icon">&#10003;</div>
+                <h2 class="booking-form-success-title">Your Exclusive Villa<em>Awaits</em></h2>
+                <p class="booking-form-success-sub">Thank you for choosing Antaaya Villas, Lonavala. Our team will get
+                    in
+                    touch with you within 24 hours regarding your booking confirmation.</p>
+                <div class="booking-form-form-nav" style="justify-content:center; margin-top:24px;">
+                    <button type="button" class="booking-form-btn booking-form-btn-ghost"
+                        onclick="location.reload()">Visit Again
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+
+        // FORM LOGIC
+        let currentStep = 1, TOTAL = 3;
+        function updateProgress(s) {
+            document.querySelectorAll('.booking-form-step').forEach((el, i) => {
+                el.classList.remove('active', 'done');
+                if (i + 1 < s) el.classList.add('done');
+                else if (i + 1 === s) el.classList.add('active');
+            });
+            document.querySelectorAll('.booking-form-step-line').forEach((el, i) => {
+                el.classList.toggle('done', i + 1 < s);
+            });
+        }
+        function showStep(n) {
+            document.querySelectorAll('.booking-form-form-section').forEach(s => s.classList.remove('active'));
+            const el = document.getElementById(n === 'success' ? 'step-success' : 'step-' + n);
+            if (el) el.classList.add('active');
+            const header = document.querySelector('.booking-form-header-section');
+            if (header) {
+                header.style.display = n === 'success' ? 'none' : '';
+            }
+        }
+        function goToStep(n) { if (n > currentStep) return; currentStep = n; updateProgress(n); showStep(n); }
+        function nextStep(from) {
+            if (from === 1 && !validateStep1()) return;
+            if (from === 2 && !validateStep2()) return;
+            currentStep = from + 1;
+            if (currentStep > TOTAL) return;
+            updateProgress(currentStep); showStep(currentStep);
+        }
+        function prevStep(from) {
+            currentStep = from - 1;
+            if (currentStep < 1) return;
+            updateProgress(currentStep); showStep(currentStep);
+        }
+
+        //STEP 1 VALIDATION
+        function validateStep1() {
+            let ok = true;
+            let firstInvalid = null;
+            [{ id: 'fullname', fid: 'f-fullname', test: v => v.trim().length >= 2 },
+            { id: 'mobile', fid: 'f-mobile', test: v => /^[0-9+\s\-]{10,15}$/.test(v.trim()) },
+            { id: 'email', fid: 'f-email', test: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) },
+            { id: 'city', fid: 'f-city', test: v => v.trim().length > 0 },
+            { id: 'state', fid: 'f-state', test: v => v.trim().length > 0 },
+            { id: 'country', fid: 'f-country', test: v => v.trim().length > 0 },
+            { id: 'occupation', fid: 'f-occupation', test: v => v.trim().length > 0 }
+            ].forEach(c => {
+                const el = document.getElementById(c.id);
+                const field = document.getElementById(c.fid);
+                const val = el ? el.value : '';
+                if (!c.test(val)) {
+                    if (field) field.classList.add('error');
+                    ok = false;
+                    if (!firstInvalid && el) firstInvalid = el;
+                } else if (field) {
+                    field.classList.remove('error');
+                }
+            });
+            if (!ok && firstInvalid) {
+                firstInvalid.reportValidity();
+                firstInvalid.focus();
+            }
+            return ok;
+        }
+
+        // STEP 2 VALIDATION
+        function validateStep2() {
+            const selectedVilla = document.querySelector('input[name="villaType"]:checked');
+            const selectedUse = document.querySelector('input[name="intendedUse"]:checked');
+            if (!selectedVilla) {
+                const villaInput = document.querySelector('input[name="villaType"]');
+                villaInput.setCustomValidity('Please select one villa option.');
+                villaInput.reportValidity();
+                villaInput.focus();
+                villaInput.setCustomValidity('');
+                return false;
+            }
+            if (!selectedUse) {
+                const useInput = document.querySelector('input[name="intendedUse"]');
+                useInput.setCustomValidity('Please select one investment preference.');
+                useInput.reportValidity();
+                useInput.focus();
+                useInput.setCustomValidity('');
+                return false;
+            }
+            return true;
+        }
+
+        // SELECTION HANDLERS
+        function selectVilla(card) {
+            document.querySelectorAll('.booking-form-villa-card').forEach(c => {
+                c.classList.remove('selected');
+                const input = c.querySelector('input[type="radio"]');
+                if (input) input.checked = false;
+            });
+            card.classList.add('selected');
+            const radio = card.querySelector('input[type="radio"]');
+            if (radio) radio.checked = true;
+        }
+        function togglePill(btn, group) {
+            document.querySelectorAll('#' + group + ' .booking-form-pill').forEach(p => {
+                p.classList.remove('selected');
+                const input = p.querySelector('input[type="radio"]');
+                if (input) input.checked = false;
+            });
+            btn.classList.add('selected');
+            const input = btn.querySelector('input[type="radio"]');
+            if (input) input.checked = true;
+        }
+        function toggleVisit(card) {
+            document.querySelectorAll('.booking-form-visit-card').forEach(c => {
+                c.classList.remove('selected');
+                const input = c.querySelector('input[type="radio"]');
+                if (input) input.checked = false;
+            });
+            card.classList.add('selected');
+            const radio = card.querySelector('input[type="radio"]');
+            if (radio) radio.checked = true;
+        }
+
+        // STEP 3 VALIDATION
+        function validateStep3() {
+            const selectedVisit = document.querySelector('input[name="visitMode"]:checked');
+            const visitDate = document.getElementById('visitDate');
+            const visitTime = document.getElementById('visitTime');
+            const consentCheckbox = document.getElementById('consentCheckbox');
+            if (!selectedVisit) {
+                const visitInput = document.querySelector('input[name="visitMode"]');
+                visitInput.setCustomValidity('Please select one experience option.');
+                visitInput.reportValidity();
+                visitInput.focus();
+                visitInput.setCustomValidity('');
+                return false;
+            }
+            if (visitDate && !visitDate.value) {
+                visitDate.setCustomValidity('Please choose a preferred visit date.');
+                visitDate.reportValidity();
+                visitDate.focus();
+                visitDate.setCustomValidity('');
+                return false;
+            }
+            if (visitTime && !visitTime.value) {
+                visitTime.setCustomValidity('Please select a preferred time slot.');
+                visitTime.reportValidity();
+                visitTime.focus();
+                visitTime.setCustomValidity('');
+                return false;
+            }
+            if (!consentCheckbox || !consentCheckbox.checked) {
+                if (consentCheckbox) {
+                    consentCheckbox.setCustomValidity('Please agree to the terms before continuing.');
+                    consentCheckbox.reportValidity();
+                    consentCheckbox.focus();
+                    consentCheckbox.setCustomValidity('');
+                }
+                return false;
+            }
+            return true;
+        }
+
+        // SUBMIT FORM
+        function submitForm() {
+            if (!validateStep3()) return;
+
+            const submitBtn = document.querySelector('#step-3 .booking-form-btn-primary');
+            submitBtn.textContent = 'Submitting…';
+            submitBtn.disabled = true;
+
+            const fd = new FormData();
+            fd.append('fullname', document.getElementById('fullname').value.trim());
+            fd.append('mobile', document.getElementById('mobile').value.trim());
+            fd.append('email', document.getElementById('email').value.trim());
+            fd.append('city', document.getElementById('city').value.trim());
+            fd.append('state', document.getElementById('state').value.trim());
+            fd.append('country', document.getElementById('country').value.trim());
+            fd.append('dob', document.getElementById('dob').value.trim());
+            fd.append('pan', document.getElementById('pan').value.trim());
+            fd.append('occupation', document.getElementById('occupation').value.trim());
+            fd.append('villaType', (document.querySelector('input[name="villaType"]:checked') || {}).value || '');
+            fd.append('intendedUse', (document.querySelector('input[name="intendedUse"]:checked') || {}).value || '');
+            fd.append('visitMode', (document.querySelector('input[name="visitMode"]:checked') || {}).value || '');
+            fd.append('visitDate', document.getElementById('visitDate').value.trim());
+            fd.append('visitTime', document.getElementById('visitTime').value.trim());
+            fd.append('vision', document.getElementById('vision').value.trim());
+
+            fetch('send-booking-mail.php', { method: 'POST', body: fd })
+                .then(r => r.text())
+                .then(text => {
+                    if (text.startsWith('success:')) {
+                        document.getElementById('progressBar').style.display = 'none';
+                        showStep('success');
+                    } else {
+                        const msg = text.replace('error:', '') || 'Something went wrong. Please try again.';
+                        alert(msg);
+                        submitBtn.textContent = 'Book Your Villa →';
+                        submitBtn.disabled = false;
+                    }
+                })
+                .catch(() => {
+                    alert('Network error. Please check your connection and try again.');
+                    submitBtn.textContent = 'Book Your Villa →';
+                    submitBtn.disabled = false;
+                });
+        }
+
+        // SHOW SUCCESS SECTION
+        function showSuccessSection() {
+            document.getElementById('progressBar').style.display = 'none';
+            currentStep = TOTAL;
+            updateProgress(TOTAL);
+            showStep('success');
+        }
+        document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA') e.preventDefault(); });
+        document.getElementById('pan').addEventListener('input', function () { this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, ''); });
+        const consentCheckbox = document.getElementById('consentCheckbox');
+        const consentLabel = document.querySelector('.booking-form-consent-item');
+        if (consentCheckbox && consentLabel) {
+            consentCheckbox.addEventListener('change', () => consentLabel.classList.toggle('checked', consentCheckbox.checked));
+        }
+    </script>
+
+    <!-- ============ ABOVE FOLD (100vh) ============ -->
+
+    <style>
+        :root {
+
+            --glass: rgba(255, 255, 255, 0.055);
+            --glass-border: rgba(255, 255, 255, 0.09);
+            --gold: #4f9b12;
+            --gold-light: #509b12b2;
+            --teal: #2dd4bf;
+            --blue: #60a5fa;
+            --green: #4ade80;
+            --orange: #fb923c;
+            --purple: #c084fc;
+            --red: #f87171;
+            --text: #e8eaf0;
+            --muted: rgba(232, 234, 240, 0.5);
+        }
+
+
+        /* ===================== ABOVE-FOLD SECTION ===================== */
+        #roi-fold {
+            position: relative;
+            z-index: 1;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 120px 10vw 24px;
+            overflow: hidden;
+            color: #f8fafc;
+        }
+
+        #roi-fold::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: center/cover no-repeat url('image/main/roi-bg.jpeg');
+            filter: blur(10px) brightness(0.55);
+            transform: scale(1.03);
+            z-index: 0;
+        }
+
+        #roi-fold::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.88) 50%, rgba(0, 0, 0, 0.95) 100%),
+                radial-gradient(circle at top, rgba(0, 0, 0, 0.25), transparent 40%);
+            mix-blend-mode: normal;
+            z-index: 1;
+        }
+
+        /* HEADER */
+        .rio-header {
+            text-align: center;
+            flex-shrink: 0;
+            margin-bottom: 26px;
+            position: relative;
+            z-index: 2;
+        }
+
+
+
+        .rio-header h1 {
+            font-family: 'Nunito', sans-serif;
+            font-size: clamp(22px, 3vw, 38px);
+            font-weight: 700;
+            background: linear-gradient(135deg, #ffffff 30%, #ffffff 70%);
+            /* Ensure gradient fills the text: include both prefixed and unprefixed rules, and make text color transparent */
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.15;
+            margin-bottom: 4px;
+            display: inline-block;
+        }
+
+        .rio-header p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* MAIN LAYOUT */
+        .layout {
+            display: grid;
+            grid-template-columns: 500px 1fr;
+            gap: 20px;
+            flex: 1;
+            min-height: 0;
+        }
+
+        /* GLASS PANEL */
+        .glass {
+            position: relative;
+            z-index: 2;
+            background: rgba(10, 18, 30, 0.58);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 20px;
+            padding: 10px 22px;
+            backdrop-filter: blur(24px);
+            box-shadow: 0 18px 70px rgba(0, 0, 0, 0.32);
+        }
+
+        /* INPUT PANEL */
+        .panel-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .input-scroll {
+            overflow-y: auto;
+            height: calc(100% - 50px);
+            padding-right: 4px;
+        }
+
+        .input-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .input-scroll::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+
+        .field {
+            margin-bottom: 12px;
+        }
+
+        .field label {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: .5px;
+            color: var(--muted);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .field input {
+            width: 100%;
+            padding: 10px 13px;
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text);
+            font-size: 14px;
+            font-family: 'DM Sans', sans-serif;
+            transition: border-color .25s, background .25s;
+            outline: none;
+        }
+
+        .field input:focus {
+            border-color: var(--gold);
+            background: rgba(232, 184, 75, 0.07);
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid var(--glass-border);
+            margin: 12px 0;
+        }
+
+        .calc-btn {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            outline: none !important;
+            border-radius: 12px;
+            background: linear-gradient(90deg, #48920b, var(--gold), #509b12b2);
+            color: #0d0900;
+            font-size: 15px;
+            font-weight: 700;
+            font-family: 'DM Sans', sans-serif;
+            letter-spacing: .5px;
+            cursor: pointer;
+            transition: transform .2s, box-shadow .2s;
+            box-shadow: none;
+            margin-top: 10px;
+        }
+
+        .calc-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: none;
+        }
+
+        .calc-btn:active {
+            transform: translateY(0);
+        }
+
+        /* RIGHT COLUMN */
+        .right-col {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            min-height: 0;
+            overflow: hidden;
+        }
+
+        /* STAT CARDS */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .stat-card {
+            padding: 16px 14px;
+            border-radius: 16px;
+            background: rgba(10, 18, 30, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+            transition: transform .2s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .stat-card .label {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: .8px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.72);
+            margin-bottom: 8px;
+        }
+
+        .stat-card .val {
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1;
+            color: #f8fafc;
+        }
+
+        .stat-card .val.pos {
+            color: var(--green);
+        }
+
+        .stat-card .val.neg {
+            color: var(--red);
+        }
+
+        /* DETAIL GRID */
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .detail-item {
+            background: rgba(10, 18, 30, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 12px;
+            padding: 20px 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .detail-item .d-label {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.72);
+        }
+
+        .detail-item .d-val {
+            font-size: 13px;
+            font-weight: 600;
+            color: #f8fafc;
+        }
+
+        /* CHARTS */
+        .charts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            flex: 1;
+            min-height: 0;
+        }
+
+        .chart-card {
+            background: rgba(10, 18, 30, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 18px;
+            padding: 16px 18px;
+            backdrop-filter: blur(18px);
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.16);
+            display: flex;
+            flex-direction: column;
+            min-height: 0;
+        }
+
+        .chart-card h3 {
+            font-size: 14px;
+            color: var(--gold);
+            margin-bottom: 10px;
+            flex-shrink: 0;
+        }
+
+        .chart-wrap {
+            position: relative;
+            width: 100%;
+            height: 350px;
+        }
+
+        .chart-card .chart-wrap canvas {
+            flex: 1;
+            min-height: 0;
+        }
+
+        /* positive / negative */
+        .pos {
+            color: var(--green);
+        }
+
+        .neg {
+            color: var(--red);
+        }
+
+        /* ===================== AMORTIZATION TABLE ===================== */
+        #amortization-section {
+            display: none;
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            padding: 28px 10vw 28px;
+            box-sizing: border-box;
+            overflow: hidden;
+            flex-direction: column;
+            color: #f8fafc;
+        }
+
+        #amortization-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: center/cover no-repeat url('image/main/roi-bg.jpeg');
+            filter: blur(10px) brightness(0.55);
+            transform: scale(1.03);
+            z-index: 0;
+        }
+
+        #amortization-section::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.88) 50%, rgba(0, 0, 0, 0.95) 100%),
+                radial-gradient(circle at top, rgba(0, 0, 0, 0.25), transparent 40%);
+            mix-blend-mode: normal;
+            z-index: 1;
+        }
+
+        #amortization-section.visible {
+            display: flex;
+        }
+
+        .am-header {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .am-header h2 {
+            font-size: 26px;
+            color: var(--gold);
+        }
+
+
+
+        .table-glass {
+            position: relative;
+            z-index: 2;
+            background: rgba(10, 18, 30, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 20px;
+            padding: 24px;
+            backdrop-filter: blur(18px);
+            box-shadow: 0 18px 70px rgba(0, 0, 0, 0.32);
+            flex: 1;
+            min-height: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .table-wrap {
+            overflow-y: auto;
+            overflow-x: auto;
+            border-radius: 12px;
+            flex: 1;
+            min-height: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        table thead tr {
+            background: rgba(79, 155, 18, 0.18);
+        }
+
+        table th {
+            padding: 13px 16px;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #b3d634;
+            font-weight: 600;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            white-space: nowrap;
+        }
+
+        table td {
+            padding: 11px 16px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            color: #f0f4f8;
+        }
+
+        table tbody tr:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* scroll-to-table button */
+        #scrollBtn {
+            display: none;
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 99;
+            background: linear-gradient(90deg, #b7860a, var(--gold));
+            color: #0d0900;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 22px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(232, 184, 75, 0.4);
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        #scrollBtn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(232, 184, 75, 0.55);
+        }
+
+        #scrollBtn.show {
+            display: block;
+        }
+
+        /* animation */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        .stat-card,
+        .chart-card,
+        .detail-item {
+            animation: fadeUp .4s ease both;
+        }
+    </style>
+
+    <section>
+        <section id="roi-fold">
+
+            <div class="rio-header">
+                <h1>Antaaya Villa ROI Calculator</h1>
+                <!--<p>EMI · Cash Flow · Appreciation · Amortization · Full Profit Breakdown</p>-->
+            </div>
+
+            <div class="layout">
+
+                <!-- INPUT PANEL -->
+                <div class="glass" style="display:flex;flex-direction:column;">
+                    <div class="panel-title">Property Details</div>
+                    <div class="input-scroll">
+                        <div class="field">
+                            <label>Property Price (₹)</label>
+                            <input type="text" id="propertyPrice" value="10000000">
+                        </div>
+                        <div class="field">
+                            <label>Down Payment (%)</label>
+                            <input type="number" id="downPayment" value="20">
+                        </div>
+                        <hr class="divider">
+                        <div class="field">
+                            <label>Loan Interest Rate (%)</label>
+                            <input type="number" id="interestRate" value="8.5" step="0.1">
+                        </div>
+                        <div class="field">
+                            <label>Loan Tenure (Years)</label>
+                            <input type="number" id="loanYears" value="20">
+                        </div>
+                        <hr class="divider">
+                        <div class="field">
+                            <label>Monthly Rental Income (₹)</label>
+                            <input type="text" id="monthlyRent" value="50000">
+                        </div>
+                        <div class="field">
+                            <label>Monthly Maintenance (₹)</label>
+                            <input type="text" id="maintenance" value="5000">
+                        </div>
+                        <hr class="divider">
+                        <div class="field">
+                            <label>Annual Property Appreciation (%)</label>
+                            <input type="number" id="appreciation" value="5" step="0.5">
+                        </div>
+                        <button class="calc-btn" onclick="calculate()">Calculate Investment ›</button>
+                    </div>
+                </div>
+
+                <!-- RIGHT PANEL -->
+                <div class="right-col">
+
+                    <div class="stats">
+                        <div class="stat-card">
+                            <div class="label">Loan Amount</div>
+                            <div class="val" style="color:var(--blue)" id="s-loan">—</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="label">Monthly EMI</div>
+                            <div class="val" style="color:var(--orange)" id="s-emi">—</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="label">Net Cash Flow/mo</div>
+                            <div class="val" id="s-cf">—</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="label">Total Profit</div>
+                            <div class="val" id="s-profit">—</div>
+                        </div>
+                    </div>
+
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <span class="d-label">Total Interest Paid</span>
+                            <span class="d-val" style="color:var(--orange)" id="d-interest">—</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="d-label">Total Rental Income</span>
+                            <span class="d-val" style="color:var(--teal)" id="d-rental">—</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="d-label">Total Maintenance Cost</span>
+                            <span class="d-val" style="color:var(--muted)" id="d-maint">—</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="d-label">Future Property Value</span>
+                            <span class="d-val" style="color:var(--purple)" id="d-future">—</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="d-label">Down Payment</span>
+                            <span class="d-val" style="color:var(--blue)" id="d-dp">—</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="d-label">Total Investment</span>
+                            <span class="d-val" style="color:var(--gold)" id="d-tinv">—</span>
+                        </div>
+                    </div>
+
+                    <div class="charts">
+                        <div class="chart-card">
+                            <h3>Investment Breakdown</h3>
+                            <div class="chart-wrap"><canvas id="pieChart"></canvas></div>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Loan Balance Over Time</h3>
+                            <div class="chart-wrap"><canvas id="lineChart"></canvas></div>
+                        </div>
+                    </div>
+
+                </div><!-- /right-col -->
+            </div><!-- /layout -->
+        </section><!-- /above-fold -->
+
+        <!-- ============ AMORTIZATION TABLE (hidden until calculate) ============ -->
+        <section id="amortization-section">
+            <div class="am-header">
+                <h2>Year-by-Year Amortization</h2>
+
+            </div>
+            <div class="table-glass">
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Year</th>
+                                <th>Loan Balance</th>
+                                <th>Principal Paid (Yr)</th>
+                                <th>Interest Paid (Yr)</th>
+                                <th>Cumulative Rental</th>
+                                <th>Net Cash Flow (Yr)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="amTable"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Floating "View Table" button -->
+        <button id="scrollBtn" onclick="scrollToTable()" style="display: none;">↓ View Amortization Table</button>
+    </section>
+
+    <script>
+        let pieChart, lineChart;
+        const fmt = n => new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(n);
+        const fmtNumber = n => new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 }).format(Math.round(n));
+        const parseNumber = value => parseFloat(String(value).replace(/,/g, '').trim()) || 0;
+        const el = id => document.getElementById(id);
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const amountFields = ['propertyPrice', 'monthlyRent', 'maintenance'];
+
+            amountFields.forEach(id => {
+                const input = el(id);
+                if (!input) return;
+
+                input.value = fmtNumber(parseNumber(input.value));
+
+                input.addEventListener('focus', () => {
+                    const raw = parseNumber(input.value);
+                    input.value = raw > 0 ? raw : '';
+                });
+
+                input.addEventListener('blur', () => {
+                    if (input.value.trim()) {
+                        input.value = fmtNumber(parseNumber(input.value));
+                    }
+                });
+            });
+        });
+
+        function scrollToTable() {
+            el('amortization-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Recover time plugin for center text in pie charts
+        Chart.register({
+            id: 'centerText',
+            beforeDraw(chart) {
+                const plugin = chart.config.options.plugins.centerText;
+                if (!plugin) return;
+                const { ctx, chartArea: { width, height, left, top } } = chart;
+                const cx = left + width / 2, cy = top + height / 2;
+                ctx.save();
+
+                // ── RESET all inherited blur/shadow from Chart.js ──
+                ctx.shadowBlur = 0;
+                ctx.shadowOffsetX = 0;
+                ctx.shadowOffsetY = 0;
+                ctx.shadowColor = 'transparent';
+                ctx.filter = 'none';
+
+                if (plugin.years !== null && plugin.years !== undefined) {
+                    const yrs = Math.floor(plugin.years);
+                    const months = Math.round((plugin.years - yrs) * 12);
+                    const timeStr = months > 0 ? `${yrs}y ${months}m` : `${yrs} yrs`;
+
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'middle';
+
+                    // ── DP Amount ──
+                    ctx.font = '700 18px DM Sans, sans-serif';
+                    ctx.fillStyle = 'rgba(255,255,255,0.65)';
+                    ctx.fillText(plugin.dp, cx, cy - 26);
+
+                    // ── "RECOVERED IN" label ──
+                    ctx.font = '600 10px DM Sans, sans-serif';
+                    ctx.fillStyle = 'rgba(255,255,255,0.28)';
+                    ctx.fillText('RECOVERED IN', cx, cy - 6);
+
+                    // ── Big Time Text ──
+                    ctx.font = '800 22px DM Sans, sans-serif';
+                    const g = ctx.createLinearGradient(cx - 50, 0, cx + 50, 0);
+                    g.addColorStop(0, '#4ade80');
+                    g.addColorStop(1, '#2dd4bf');
+                    ctx.fillStyle = g;
+                    ctx.fillText(timeStr, cx, cy + 22);
+
+                } else {
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'middle';
+                    ctx.font = '700 14px DM Sans, sans-serif';
+                    ctx.fillStyle = '#f87171';
+                    ctx.fillText('Negative', cx, cy - 8);
+                    ctx.fillText('cash flow', cx, cy + 8);
+                }
+                ctx.restore();
+            }
+        });
+
+        function calculate() {
+            const P = parseNumber(el('propertyPrice').value);
+            const dpPc = parseFloat(el('downPayment').value) || 0;
+            const rate = parseFloat(el('interestRate').value) || 0;
+            const yrs = parseInt(el('loanYears').value) || 0;
+            const rent = parseNumber(el('monthlyRent').value);
+            const mnt = parseNumber(el('maintenance').value);
+            const appr = parseFloat(el('appreciation').value) || 0;
+
+            const dp = P * dpPc / 100;
+            const loan = P - dp;
+            const mr = rate / 12 / 100;
+            const months = yrs * 12;
+            const emi = loan * mr * Math.pow(1 + mr, months) / (Math.pow(1 + mr, months) - 1);
+            const totalInterest = (emi * months) - loan;
+            const totalRental = rent * 12 * yrs;
+            const maintTotal = mnt * 12 * yrs;
+            const cashFlow = rent - emi - mnt;
+            const futureVal = P * Math.pow(1 + appr / 100, yrs);
+            const totalInv = dp + totalInterest + maintTotal;
+            const profit = futureVal + totalRental - totalInv - dp;
+            // Add this after: const profit = futureVal + totalRental - totalInv - dp;
+            const recoveryYears = cashFlow > 0 ? dp / (cashFlow * 12) : null;
+
+            // stat cards
+            el('s-loan').innerText = fmt(loan);
+            el('s-emi').innerText = fmt(emi);
+            el('s-cf').innerText = fmt(cashFlow);
+            el('s-cf').className = 'val ' + (cashFlow >= 0 ? 'pos' : 'neg');
+            el('s-profit').innerText = fmt(profit);
+            el('s-profit').className = 'val ' + (profit >= 0 ? 'pos' : 'neg');
+
+            el('d-interest').innerText = fmt(totalInterest);
+            el('d-rental').innerText = fmt(totalRental);
+            el('d-maint').innerText = fmt(maintTotal);
+            el('d-future').innerText = fmt(futureVal);
+            el('d-dp').innerText = fmt(dp);
+            el('d-tinv').innerText = fmt(totalInv);
+
+            // PIE CHART
+            if (pieChart) pieChart.destroy();
+            pieChart = new Chart(el('pieChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['Down Payment', 'Interest Paid', 'Maintenance'],
+                    datasets: [{
+                        data: [dp, totalInterest, maintTotal],
+                        backgroundColor: ['#60a5fa', '#fb923c', '#2dd4bf'],
+                        borderWidth: 0, hoverOffset: 6
+                    }]
+                },
+                options: {
+                    maintainAspectRatio: false,  // ← add this line
+                    plugins: {
+                        legend: { labels: { color: '#e8eaf0', font: { size: 11 } }, position: 'bottom' },
+                        centerText: {
+                            dp: fmt(dp),
+                            years: recoveryYears
+                        }
+                    },
+                    cutout: '62%',
+                    maintainAspectRatio: false
+                }
+            });
+
+            // AMORTIZATION
+            let balance = loan;
+            const balances = [], labels = [];
+            let tableHTML = '', cumRental = 0;
+
+            for (let y = 1; y <= yrs; y++) {
+                let yrP = 0, yrI = 0;
+                for (let m = 1; m <= 12; m++) {
+                    const iA = balance * mr, pA = emi - iA;
+                    yrI += iA; yrP += pA; balance -= pA;
+                }
+                if (balance < 0) balance = 0;
+                cumRental += rent * 12;
+                const yrCF = (rent - emi - mnt) * 12;
+                labels.push('Yr ' + y);
+                balances.push(Math.round(balance));
+                tableHTML += `<tr>
+      <td>${y}</td>
+      <td>${fmt(balance)}</td>
+      <td style="color:var(--blue)">${fmt(yrP)}</td>
+      <td style="color:var(--orange)">${fmt(yrI)}</td>
+      <td style="color:var(--teal)">${fmt(cumRental)}</td>
+      <td class="${yrCF >= 0 ? 'pos' : 'neg'}">${fmt(yrCF)}</td>
+    </tr>`;
+            }
+
+            el('amTable').innerHTML = tableHTML;
+
+            // LINE CHART
+            if (lineChart) lineChart.destroy();
+            lineChart = new Chart(el('lineChart'), {
+                type: 'line',
+                data: {
+                    labels,
+                    datasets: [{
+                        label: 'Remaining Loan',
+                        data: balances,
+                        borderColor: '#60a5fa',
+                        backgroundColor: 'rgba(96,165,250,0.12)',
+                        fill: true, tension: 0.4, pointRadius: 2, pointHoverRadius: 5
+                    }]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { legend: { labels: { color: '#e8eaf0', font: { size: 11 } } } },
+                    scales: {
+                        x: { ticks: { color: '#9ca3af', maxTicksLimit: 10 }, grid: { color: 'rgba(255,255,255,0.05)' } },
+                        y: {
+                            ticks: { color: '#9ca3af', callback: v => new Intl.NumberFormat('en-IN', { notation: 'compact', maximumFractionDigits: 1 }).format(v) },
+                            grid: { color: 'rgba(255,255,255,0.05)' }
+                        }
+                    }
+                }
+            });
+
+            // Show amortization section + floating button
+            const amSection = el('amortization-section');
+            amSection.classList.add('visible');
+            el('scrollBtn').classList.add('show');
+
+            // Smooth scroll to table after a tiny delay
+            setTimeout(() => amSection.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <!-- Left Logo -->
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo">
+                </a>
+
+                <span>|</span>
+
+                <a href="index.html">
+                    <img src="image/AVL White SVG .svg" alt="AVL Logo" style="width: 80px;">
+                </a>
+            </div>
+
+            <div class="footer-logo-right">
+                <a href="index.html">
+                    <img src="image/Antaaya Villa Lonavala Logo.png" alt="Akruti Logo">
+                </a>
+            </div>
+        </div>
+
+        <!-- Middle Section -->
+        <div class="footer-middle">
+            <!-- India Map -->
+            <div class="footer-map">
+                <img src="image/white-world-map.png" alt="India Map">
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <!--<li><a href="#">Career</a></li>-->
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>NH-4 Mumbai-Pune Highway,<br>
+                    Lonavala, Pune,<br>
+                    Maharashtra, India. - 410405</p>
+
+                <p>Email: avlinfoakruti@gmail.com</p>
+                <p>Phone: +91 8007-44-9944</p>
+
+                <div class="social-icons footer-follow-icons">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 Akruti Developer. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>|</span>
+                <a href="terms.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+91 8007-44-9944" class="floating-btn all-btn" title="Contact All">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918007449944" class="floating-btn whatsapp-btn" title="Contact on WhatsApp"
+            target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVL Club | Antaaya Villas</title>
+    <!-- Favicon -->
+    <link rel="icon" href="image/AVL White SVG .svg" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon-size.svg">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <!-- Navbar Wrapper -->
+        <div class="navbar-wrapper" id="navWrapper">
+            <nav class="navbar" id="navbar">
+
+                <div class="nav-logo-group">
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Akruti White Background Logo.svg" alt="Villa Logo">
+                    </a>
+                    <span class="nav-logo-divider" aria-hidden="true"></span>
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Antaaya Villa Lonavala Logo.png" alt="Villa Logo">
+                    </a>
+                </div>
+
+                <!-- Links -->
+                <ul class="nav-links" role="list">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- Right Actions -->
+                <div class="nav-actions">
+                    <a class="nav-cta" href="booking.html">Book Now</a>
+                    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+            </nav>
+        </div>
+
+        <!-- Mobile Full-Screen Menu -->
+        <div class="nav-mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="avlclub.html">AVL Club</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="booking.html" class="mobile-cta">Book Now</a>
+        </div>
+
+    </header>
+
+    <!-- hero section in front on first bg img-->
+    <section class="hero" id="avlclub">
+        <video id="bg-video" class="hero-video" autoplay muted loop playsinline preload="auto">
+            <source src="video/avlclub.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-black-overlay"></div>
+
+        <div class="hero-head-overlay">
+
+            <!-- Logo Animation Stage (copied from home) -->
+            <div class="hero-logo-stage">
+                <div class="center-stage">
+                    <div class="logo-block" id="logoLeft">
+                        <img src="image/Akruti White Background Logo.svg" alt="Akruti"
+                            onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+                    </div>
+                    <div class="v-divider" id="vDivider"></div>
+                    <div class="logo-block" id="logoRight">
+                        <img src="image/avlclub-white-logo.png" alt="AVL Club"
+                            onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <a href="#amenities" class="hero-scroll-hint">
+                    <div class="hero-scroll-line"></div>
+                    <div class="hero-scroll-label">Discover</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        (function () {
+            // AVL Club: Logo animation only (12s animate + 6s static display = 18s total, then reset)
+            const TOTAL = 18000; // 18 seconds
+
+            function whenReady(fn) {
+                if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+                else fn();
+            }
+
+            whenReady(() => {
+                const video = document.getElementById('bg-video');
+                const logoLeft = document.getElementById('logoLeft');
+                const logoRight = document.getElementById('logoRight');
+                const vDivider = document.getElementById('vDivider');
+
+                if (!logoLeft || !logoRight || !vDivider) return;
+
+                function instant(el, props) {
+                    if (!el) return;
+                    el.style.transition = 'none';
+                    Object.assign(el.style, props);
+                }
+
+                function animate(el, transition, props) {
+                    if (!el) return;
+                    el.style.transition = transition;
+                    Object.assign(el.style, props);
+                }
+
+                let loopTimer = null;
+                function clearLoop() { if (loopTimer) { clearTimeout(loopTimer); loopTimer = null; } }
+
+                function resetAll() {
+                    clearLoop();
+                    instant(logoLeft, { opacity: '0', transform: 'translateX(0)' });
+                    instant(logoRight, { opacity: '0', transform: 'translateX(0)' });
+                    vDivider.classList.remove('show');
+                    vDivider.style.transition = 'none';
+                }
+
+                function runOnce() {
+                    resetAll();
+
+                    const logoTranslateX = window.matchMedia('(max-width: 425px)').matches ? 90 : 130;
+
+                    // 12s Animation Phase
+                    // Step 1: Left logo fade in (0-2s)
+                    setTimeout(() => animate(logoLeft, 'opacity 2s ease', { opacity: '1' }), 0);
+
+                    // Step 2: Left logo slide left (1-4s)
+                    setTimeout(() => animate(logoLeft, 'transform 3s cubic-bezier(0.25,0.1,0.1,1)', { transform: `translateX(-${logoTranslateX}px)` }), 1000);
+
+                    // Step 3: Right logo fade in (4.5-7s)
+                    setTimeout(() => animate(logoRight, 'opacity 2.5s ease', { opacity: '1' }), 4500);
+
+                    // Step 4: Right logo slide right + divider grows (5.5-8.5s)
+                    setTimeout(() => {
+                        animate(logoRight, 'transform 3s cubic-bezier(0.25,0.1,0.1,1)', { transform: `translateX(${logoTranslateX}px)` });
+                        vDivider.style.transition = 'height 3s cubic-bezier(0.4,0,0.2,1), opacity 2s ease';
+                        vDivider.classList.add('show');
+                    }, 5500);
+
+                    // Step 5: Animation completes at 12s, logos stay visible for 6s
+                    // No fade out, logos remain at final position until reset
+
+                    // Reset at 18s
+                    loopTimer = setTimeout(() => {
+                        runOnce();
+                    }, TOTAL);
+                }
+
+                function start() {
+                    clearLoop();
+                    runOnce();
+                }
+
+                // Resync when video loops
+                let lastTime = 0;
+                if (video) {
+                    video.addEventListener('timeupdate', () => {
+                        const t = video.currentTime;
+                        const d = video.duration || 18;
+                        if (t < 0.25 && lastTime > (d - 0.5)) {
+                            // video looped
+                            clearLoop();
+                            setTimeout(runOnce, 50);
+                        }
+                        lastTime = t;
+                    });
+
+                    video.addEventListener('play', () => start());
+                    if (!video.paused) start();
+                } else {
+                    start();
+                }
+            });
+        })();
+    </script>
+
+
+
+    <style>
+        /* ── SECTION ── */
+        #amenities {
+            position: relative;
+            z-index: 0;
+            background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("image/Antaaya Villas front bg.jpg") center/cover no-repeat;
+            background-blend-mode: multiply;
+            font-family: 'DM Sans', sans-serif;
+            overflow: hidden;
+
+            height: 100vh;
+            padding: 80px 0 36px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+
+        }
+
+        #amenities::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: inherit;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            filter: blur(8px);
+            transform: scale(1.04);
+            z-index: -1;
+        }
+
+        #amenities>* {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ── HEADER ── */
+        .section-header {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            margin-bottom: 32px;
+            padding: 0 24px;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: #76ca09;
+            margin-bottom: 18px;
+        }
+
+        .section-heading {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 4.5vw, 58px);
+            font-weight: 900;
+            color: #f1f5e8;
+            line-height: 1;
+            letter-spacing: -1px;
+            margin-bottom: 14px;
+        }
+
+        .section-heading span {
+            color: #76ca09;
+            font-style: italic;
+        }
+
+        .tagline-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+            color: #888;
+            font-size: 15px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        .tagline-wrap::before,
+        .tagline-wrap::after {
+            content: '';
+            flex: 1;
+            max-width: 120px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #7ac912ec, transparent);
+        }
+
+        /* ── SLIDER WRAPPER ── */
+        .slider-outer {
+            position: relative;
+            z-index: 1;
+            max-width: 1220px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .slider-track-wrap {
+            overflow: hidden;
+            border-radius: 4px;
+            padding: 12px;
+
+        }
+
+        .slider-track {
+            display: flex;
+            gap: 24px;
+            transition: transform 0.7s cubic-bezier(0.77, 0, 0.175, 1);
+            will-change: transform;
+        }
+
+        /* ── CARD ── */
+        .card {
+            flex: 0 0 560px;
+            height: 400px;
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            box-shadow: none;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px) scale(1.01);
+            box-shadow: none;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.7s ease;
+            background: #1a1a1a;
+        }
+
+        .card:hover .card-img {
+            transform: scale(1.07);
+        }
+
+        /* permanent subtle gradient at bottom */
+        .card-base-gradient {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top,
+                    rgba(0, 0, 0, 0.75) 0%,
+                    rgba(0, 0, 0, 0.2) 35%,
+                    transparent 60%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* card heading – always visible at bottom */
+        .card-title {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 3;
+            padding: 16px 26px 0;
+            transform: translateY(0);
+            transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .card-title h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 0.2px;
+            line-height: 1.2;
+        }
+
+        /* hover overlay */
+        .card-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            background: rgba(0, 0, 0, 0);
+            transition: background 0.45s ease;
+            pointer-events: none;
+        }
+
+        /* description – slides up on hover */
+        .card-desc {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 4;
+            padding: 0 26px 6px;
+            margin-top: -12px;
+            transform: translateY(100%);
+            transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+                opacity 0.35s ease;
+            opacity: 0;
+        }
+
+        .card-desc p {
+            font-size: 14px;
+            line-height: 1.65;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 300;
+        }
+
+        /* HOVER STATE */
+        .card:hover .card-overlay {
+            background: rgba(0, 0, 0, 0.58);
+        }
+
+        .card:hover .card-title {
+            transform: translateY(calc(-100% + -20px));
+        }
+
+        .card:hover .card-desc {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* ── AMENITIES PROGRESS TRACK ── */
+        .amenities-progress {
+            width: min(880px, calc(100% - 48px));
+            margin: 24px auto 0;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            align-items: center;
+            padding: 0 24px;
+        }
+
+        .progress-dot {
+            flex: 1 1 0;
+            min-width: 24px;
+            max-width: 40px;
+            height: 2px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.12);
+            transition: background 0.35s ease, transform 0.35s ease, max-width 0.35s ease;
+            cursor: pointer;
+        }
+
+        .progress-dot.active {
+            background: linear-gradient(90deg, #7ac912ec, #76ca09);
+            max-width: 60px;
+            transform: scaleX(1.15);
+            box-shadow: 0 0 14px rgba(201, 168, 76, 0.25);
+        }
+
+        /* ── ARROWS ── */
+        .nav-arrows {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 24px;
+        }
+
+        .arrow-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 1.5px solid rgba(247, 247, 247, 0.4);
+            outline: none !important;
+            background: rgba(255, 255, 255, 0.06);
+            color: rgba(247, 247, 247, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(8px);
+        }
+
+        .arrow-btn:hover {
+            background: #76ca0944;
+            color: #fff;
+            border-color: #76ca09;
+            transform: scale(1.05);
+        }
+
+        .arrow-btn:active {
+            transform: scale(0.96);
+        }
+
+        .arrow-btn svg {
+            width: 20px;
+            height: 20px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            transition: transform 0.2s ease;
+        }
+
+        .arrow-btn.prev:hover svg {
+            transform: translateX(-1px);
+        }
+
+        .arrow-btn.next:hover svg {
+            transform: translateX(1px);
+        }
+
+        .arrow-btn:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .arrow-btn {
+            position: relative;
+        }
+
+        /* ── COUNTER ── */
+        .counter {
+            text-align: center;
+            font-size: 12px;
+            letter-spacing: 3px;
+            color: #555;
+            margin-top: 20px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .counter em {
+            color: #76ca09;
+            font-style: normal;
+        }
+
+        /* image placeholders using CSS art */
+        .card-img-placeholder {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: flex-end;
+        }
+    </style>
+
+    <section id="amenities" class="amenities-section">
+        <div class="section-header">
+            <span class="section-label">Exclusively Curated</span>
+            <h2 class="section-heading">World-Class <span>Amenities</span></h2>
+            <div class="tagline-wrap">
+                Every detail crafted for extraordinary living
+            </div>
+        </div>
+
+        <div class="slider-outer">
+            <div class="slider-track-wrap">
+                <div class="slider-track" id="sliderTrack"></div>
+            </div>
+
+            <div class="amenities-progress" id="progressBar"></div>
+
+            <div class="nav-arrows">
+                <button class="arrow-btn prev" id="prevBtn" aria-label="Previous">
+                    <svg viewBox="0 0 24 24">
+                        <polyline points="15 18 9 12 15 6" />
+                    </svg>
+                </button>
+                <button class="arrow-btn next" id="nextBtn" aria-label="Next">
+                    <svg viewBox="0 0 24 24">
+                        <polyline points="9 6 15 12 9 18" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="counter">
+                <em id="currentNum">01</em> / <span id="totalNum">10</span>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const amenities = [
+            //01
+            {
+                title: "Premium Villa Gated Community",
+                desc: "A gated community that redefines luxury and private living Crafted for modern families and peaceful lifestyles.",
+                bg: "url('image/main/avlclub/villa gated community1.jpg') center/cover no-repeat"
+            },
+            //02
+            {
+                title: "Advanced 3 Tier Security with CCTV Surveillance",
+                desc: "Advanced CCTV surveillance and round-the-clock monitoring ensure safety with the sophistication you deserve.",
+                bg: "url('image/main/avlclub/cctv servillance.jpg') center/cover no-repeat"
+            },
+            //03
+            {
+                title: "Premium Cabana Sit Outs",
+                desc: "Experience open-air luxury with exquisitely designed cabana sit-outs that bring comfort  and elegance together.",
+                bg: "url('image/main/avlclub/cabana sitout.jpg') center/cover no-repeat"
+            },
+            //04
+            {
+                title: "Indoor Games",
+                desc: "An exclusive indoor recreation hub thoughtfully crafted with elegant interiors and engaging entertainment experiences.",
+                bg: "url('image/main/avlclub/game.png') center/cover no-repeat"
+            },
+            //05
+            {
+                title: "Multipurpose Hall & Banquet Space",
+                desc: "An exclusive indoor recreation zone created to deliver premium entertainment in an elegant setting.",
+                bg: "url('image/main/avlclub/hall.jpg') center/cover no-repeat"
+            },
+            //06
+            {
+                title: "State Art of Gymnasium",
+                desc: "Our exclusive gymnasium brings premium fitness experiences into the comfort of your villa community.",
+                bg: "url('image/main/avlclub/gym in villa.png') center/cover no-repeat"
+            },
+            //07
+            {
+                title: "Dedicated Yoga Lawn",
+                desc: "Embrace a lifestyle of tranquillity with a dedicated yoga lawn surrounded by nature and calm surroundings.",
+                bg: "url('image/main/avlclub/yoga lawn.jpg') center/cover no-repeat"
+            },
+            //08
+            {
+                title: "Expansive Green Lawns",
+                desc: "A signature landscape that reflects luxury in every detail.",
+                bg: "url('image/main/avlclub/green-lawns.jpg') center/cover no-repeat"
+            },
+            //09
+            {
+                title: "Landscaped Jogging & Walking Trails",
+                desc: "Where everyday walks become a luxurious lifestyle experience.",
+                bg: "url('image/main/avlclub/jogging and walking.jpg') center/cover no-repeat"
+            },
+            //10
+            {
+                title: "Lush Green Landscaped Spaces",
+                desc: "Experience the beauty of richly curated green spaces that add freshness, elegance, and serenity to your villa lifestyle.",
+                bg: "url('image/main/avlclub/green-landscaped-spaces.jpg') center/cover no-repeat"
+            },
+            //11
+            {
+                title: "Outdoor Sit Out Zones",
+                desc: "Premium outdoor sit-out spaces designed to create a refreshing atmosphere of comfort and elegance.",
+                bg: "url('image/main/avlclub/outdoor sitouts.png') center/cover no-repeat"
+            },
+            //12
+            {
+                title: "Sky Deck for Star Gazing",
+                desc: "Revel in the charm of moonlit skies from a beautifully elevated deck crafted for refined relaxation and stargazing.",
+                bg: "url('image/main/avlclub/star.jpg') center/cover no-repeat"
+            }
+        ];
+
+        const VISIBLE = 2;
+        const AUTOPLAY_MS = 3500;
+        const TRANSITION = 'transform 0.7s cubic-bezier(0.77, 0, 0.175, 1)';
+
+        const track = document.getElementById('sliderTrack');
+        const progressBar = document.getElementById('progressBar');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const currentNum = document.getElementById('currentNum');
+        const totalNum = document.getElementById('totalNum');
+
+        let current = VISIBLE;
+        let autoTimer = null;
+
+        totalNum.textContent = String(amenities.length).padStart(2, '0');
+
+        function createCard(a) {
+            const card = document.createElement('div');
+            card.className = 'card';
+            card.innerHTML = `
+    <div style="position:absolute;inset:0;background:${a.bg};background-size:cover;background-position:center;background-repeat:no-repeat;display:flex;align-items:center;justify-content:center;">
+    </div>
+    <div class="card-base-gradient"></div>
+    <div class="card-overlay"></div>
+    <div class="card-title">
+      <h3>${a.title}</h3>
+    </div>
+    <div class="card-desc">
+      <p>${a.desc}</p>
+    </div>
+  `;
+            return card;
+        }
+
+        // Clone last and first cards to support seamless looping.
+        amenities.slice(-VISIBLE).forEach(a => track.appendChild(createCard(a)));
+        amenities.forEach(a => track.appendChild(createCard(a)));
+        amenities.slice(0, VISIBLE).forEach(a => track.appendChild(createCard(a)));
+
+        // Build dots
+        amenities.forEach((_, i) => {
+            const dot = document.createElement('div');
+            dot.className = 'progress-dot' + (i === 0 ? ' active' : '');
+            dot.addEventListener('click', () => goTo(i + VISIBLE));
+            progressBar.appendChild(dot);
+        });
+
+        function getOffset() {
+            const card = document.querySelector('.card');
+
+            if (!card) return 0;
+
+            // card width from CSS
+            const cardWidth = card.getBoundingClientRect().width;
+
+            // gap from CSS
+            const trackStyles = window.getComputedStyle(track);
+            const gap = parseFloat(trackStyles.columnGap || trackStyles.gap) || 0;
+
+            return current * (cardWidth + gap);
+        }
+
+        window.addEventListener('resize', () => {
+            updateSlider(false);
+        });
+
+        function updateSlider(animate = true) {
+            track.style.transition = animate ? TRANSITION : 'none';
+            track.style.transform = `translateX(-${getOffset()}px)`;
+
+            const activeIndex = (current - VISIBLE + amenities.length) % amenities.length;
+            document.querySelectorAll('.progress-dot').forEach((d, i) => {
+                d.classList.toggle('active', i === activeIndex);
+            });
+
+            currentNum.textContent = String(activeIndex + 1).padStart(2, '0');
+        }
+
+        function goTo(idx) {
+            const maxIndex = amenities.length + VISIBLE;
+            current = Math.max(0, Math.min(maxIndex, idx));
+            updateSlider();
+            resetAutoplay();
+        }
+
+        function handleLoopTransition(e) {
+            if (e.propertyName !== 'transform') return;
+
+            if (current === 0) {
+                current = amenities.length;
+                updateSlider(false);
+            }
+            if (current === amenities.length + VISIBLE) {
+                current = VISIBLE;
+                updateSlider(false);
+            }
+        }
+
+        prevBtn.addEventListener('click', () => goTo(current - 1));
+        nextBtn.addEventListener('click', () => goTo(current + 1));
+
+        track.addEventListener('transitionend', handleLoopTransition);
+
+        // keyboard
+        document.addEventListener('keydown', e => {
+            if (e.key === 'ArrowLeft') goTo(current - 1);
+            if (e.key === 'ArrowRight') goTo(current + 1);
+        });
+
+        // touch swipe
+        let touchX = null;
+        track.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; });
+        track.addEventListener('touchend', e => {
+            if (touchX === null) return;
+            const dx = e.changedTouches[0].clientX - touchX;
+            if (Math.abs(dx) > 40) goTo(current + (dx < 0 ? 1 : -1));
+            touchX = null;
+        });
+
+        // Autoplay
+        function resetAutoplay() {
+            clearTimeout(autoTimer);
+            autoTimer = setTimeout(() => {
+                goTo(current + 1);
+            }, AUTOPLAY_MS);
+        }
+
+        updateSlider(false);
+        resetAutoplay();
+    </script>
+
+
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap');
+
+        .cp-wrap {
+            position: relative;
+            min-height: 100vh;
+            width: 100%;
+            overflow: hidden;
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .cp-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('image/main/avlclub/connection-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            z-index: 0;
+        }
+
+        .cp-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.62);
+            z-index: 1;
+        }
+
+        .cp-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 150px 32px;
+            text-align: center;
+        }
+
+        .cp-heading {
+            font-size: clamp(1.7rem, 4vw, 2.6rem);
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.25;
+            margin: 0 0 14px;
+            opacity: 0;
+            transform: translateY(28px);
+            animation: fadeUp 0.7s ease forwards 0.1s;
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+        }
+
+        .cp-subheading {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.75);
+            max-width: 600px;
+            margin: 0 auto 48px;
+            line-height: 1.7;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeUp 0.7s ease forwards 0.25s;
+        }
+
+        .cp-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .cp-card {
+            position: relative;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            border-radius: 20px;
+            padding: 32px 28px 28px;
+            text-align: left;
+            cursor: default;
+            opacity: 0;
+            transform: translateY(36px) scale(0.97);
+            transition: transform 0.3s ease, box-shadow 0.3s ease,
+                background 0.3s ease, border-color 0.3s ease;
+        }
+
+        .cp-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 20px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0) 60%);
+            pointer-events: none;
+        }
+
+        .cp-card:nth-child(1) {
+            animation: cardIn 0.65s ease forwards 0.4s;
+        }
+
+        .cp-card:nth-child(2) {
+            animation: cardIn 0.65s ease forwards 0.55s;
+        }
+
+        .cp-card:nth-child(3) {
+            animation: cardIn 0.65s ease forwards 0.7s;
+        }
+
+        .cp-card:nth-child(4) {
+            animation: cardIn 0.65s ease forwards 0.85s;
+        }
+
+        .cp-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 48px rgba(0, 0, 0, 0.35);
+            background: rgba(255, 255, 255, 0.18);
+            border-color: rgba(255, 255, 255, 0.38);
+        }
+
+        .cp-icon-wrap {
+            width: 52px;
+            height: 52px;
+            background: rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .cp-card:hover .cp-icon-wrap {
+            background: rgba(255, 255, 255, 0.28);
+            transform: scale(1.1);
+        }
+
+        .cp-icon-wrap svg {
+            width: 26px;
+            height: 26px;
+            fill: #ffffff;
+        }
+
+        .cp-card-title {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .cp-card-text {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.72);
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes cardIn {
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* imp Responsive */
+        @media (max-width: 580px) {
+            .cp-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cp-content {
+                padding: 48px 20px;
+            }
+        }
+    </style>
+
+
+    <section class="cp-wrap">
+        <div class="cp-bg"></div>
+        <div class="cp-overlay"></div>
+
+        <div class="cp-content">
+            <h2 class="cp-heading">Seamlessly Connected to Every<br>Essential Destination</h2>
+            <p class="cp-subheading">Stay effortlessly linked to airports, railway stations, hospitals, schools, and key
+                city landmarks from your location.</p>
+
+            <div class="cp-grid">
+
+                <!-- Card 1 -->
+                <div class="cp-card">
+                    <div class="cp-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <path
+                                d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                        </svg>
+                    </div>
+                    <h3 class="cp-card-title">Easy Access to International Airports</h3>
+                    <p class="cp-card-text">Quick access to nearby domestic and international airports for smooth and
+                        convenient travel.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="cp-card">
+                    <div class="cp-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <path
+                                d="M12 2C8 2 5 3.5 5 7v8c0 2.2 1.8 4 4 4l-1 2h8l-1-2c2.2 0 4-1.8 4-4V7c0-3.5-3-5-7-5zm-3 2h6v4H9V4zm-2 9a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM9 10h6v3H9v-3z" />
+                        </svg>
+                    </div>
+                    <h3 class="cp-card-title">Well-Connected Railway Network</h3>
+                    <p class="cp-card-text">Well-connected railway stations ensure easy daily commuting and intercity
+                        travel.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="cp-card">
+                    <div class="cp-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <path
+                                d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 3a1 1 0 0 1 1 1v3h3a1 1 0 0 1 0 2h-3v3a1 1 0 0 1-2 0v-3H8a1 1 0 0 1 0-2h3V7a1 1 0 0 1 1-1z" />
+                        </svg>
+                    </div>
+                    <h3 class="cp-card-title">Leading Hospitals Within Reach</h3>
+                    <p class="cp-card-text">Leading hospitals and healthcare centers are located within easy reach for
+                        added convenience.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="cp-card">
+                    <div class="cp-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />
+                        </svg>
+                    </div>
+                    <h3 class="cp-card-title">Top Schools & Educational Institutes Nearby</h3>
+                    <p class="cp-card-text">Reputed schools and educational institutions nearby provide quality learning
+                        opportunities.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <!-- Left Logo -->
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo">
+                </a>
+
+                <span>|</span>
+
+                <a href="index.html">
+                    <img src="image/AVL White SVG .svg" alt="AVL Logo" style="width: 80px;">
+                </a>
+            </div>
+
+            <div class="footer-logo-right">
+                <a href="index.html">
+                    <img src="image/Antaaya Villa Lonavala Logo.png" alt="Akruti Logo">
+                </a>
+            </div>
+        </div>
+
+        <!-- Middle Section -->
+        <div class="footer-middle">
+            <!-- India Map -->
+            <div class="footer-map">
+                <img src="image/white-world-map.png" alt="India Map">
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <!--<li><a href="#">Career</a></li>-->
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>NH-4 Mumbai-Pune Highway,<br>
+                    Lonavala, Pune,<br>
+                    Maharashtra, India. - 410405</p>
+
+                <p>Email: avlinfoakruti@gmail.com</p>
+                <p>Phone: +91 8007-44-9944</p>
+
+                <div class="social-icons footer-follow-icons">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 Akruti Developer. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>|</span>
+                <a href="terms.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+91 8007-44-9944" class="floating-btn all-btn" title="Contact All">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918007449944" class="floating-btn whatsapp-btn" title="Contact on WhatsApp"
+            target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

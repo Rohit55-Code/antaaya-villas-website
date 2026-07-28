@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Antaaya Villas</title>
+    <!-- Favicon -->
+    <link rel="icon" href="image/AVL White SVG .svg" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon-size.svg">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <!-- ═══════════════════════════════════════════
+       PASTE THIS INTO YOUR PROJECT'S HTML FILE
+       ═══════════════════════════════════════════ -->
+
+        <!-- Navbar Wrapper -->
+        <div class="navbar-wrapper" id="navWrapper">
+            <nav class="navbar" id="navbar">
+
+                <div class="nav-logo-group">
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Akruti White Background Logo.svg" alt="Villa Logo">
+                    </a>
+                    <span class="nav-logo-divider" aria-hidden="true"></span>
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Antaaya Villa Lonavala Logo.png" alt="Villa Logo">
+                    </a>
+                </div>
+
+                <!-- Links -->
+                <ul class="nav-links" role="list">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- Right Actions -->
+                <div class="nav-actions">
+                    <a class="nav-cta" href="booking.html">Book Now</a>
+                    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+            </nav>
+        </div>
+
+        <!-- Mobile Full-Screen Menu -->
+        <div class="nav-mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="avlclub.html">AVL Club</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="booking.html" class="mobile-cta">Book Now</a>
+        </div>
+
+    </header>
+
+
+    <!-- hero section in front on first bg img-->
+    <section class="hero" id="contact">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto">
+            <source src="video/contact.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-black-overlay"></div>
+
+        <div class="hero-head-overlay">
+            <img src="image/Antaaya Villa Lonavala Logo.png" alt="Antaaya Villas Lonavala" class="about-logo">
+            <h1 class="page-heading">
+                Let's
+                <span class="dim">talk.</span>
+            </h1>
+            <div class="hero-cta">
+                <a href="#contact-form" class="btn-light">Get in touch &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact-section">
+        <h2 class="contact-heading">Get In Touch With Us</h2>
+
+        <div class="container">
+            <!-- LEFT FORM -->
+            <div class="form-container">
+                <form id="contact-form" method="POST" action="send-contact-mail.php">
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="name">First Name <span>*</span></label>
+                            <input type="text" id="name" name="first_name" required>
+                        </div>
+                        <div class="form-group half">
+                            <label for="contact">last Name <span>*</span></label>
+                            <input type="text" id="name" name="last_name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="contact">Contact Number <span>*</span></label>
+                            <input type="tel" id="contact" name="contact" required>
+                        </div>
+                        <div class="form-group half">
+                            <label for="email">Email <span>*</span></label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row full-width-row">
+                        <div class="form-group full black-section">
+                            <label for="user-type">Are you Looking for? <span>*</span></label>
+                            <select id="user-type" name="user-type" required>
+                                <option value="">Select Option</option>
+                                <option value="For Myself / Investment">For Myself / Investment</option>
+                                <option value="Agents / Channel Partners">Agents / Channel Partners</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="agent-message" class="agent-message d-none">
+                        <p>For Agents, Join our Akruti Channel Partner Program.</p>
+                        <a href="https://akrutideveloper.com/channel-partner" target="_blank">Join Now</a>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="updates" name="updates" required>
+                        <label for="updates">
+                            Keep me updated on Villa Launching <i class="fab fa-whatsapp"> </i> <i
+                                class="fa fa-envelope"></i>
+                        </label>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+
+            </div>
+
+            <!-- RIGHT INFO -->
+            <div class="contact-info">
+
+                <div class="brand">
+                    <a href=""><img src="image/Antaaya SVG (fetured project).svg" alt="Antaaya"></a>
+                </div>
+
+                <div class="info-block">
+                    <h3 class="info-head">Villas | Lonavala</h3>
+                    <p>NH-4 Mumbai-Pune Highway,<br>
+                        Lonavala, Pune,<br>
+                        Maharashtra, India. - 410405</p>
+                </div>
+
+                <div class="info-block">
+                    <h3 class="info-head">Connect With Us Directly</h3>
+                    <p>avlinfoakruti@gmail.com
+                        <br>
+                        +91 8007-44-9944
+                    </p>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <style>
+        .map-section {
+            width: 100%;
+            padding: 100px 5%;
+            background: #ffffff;
+
+        }
+
+        .map-top {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .map-top span {
+            display: inline-block;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #76ca09;
+            margin-bottom: 15px;
+        }
+
+        .map-top h2 {
+            font-size: 42px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            color: #000000;
+        }
+
+        .map-top p {
+            max-width: 750px;
+            margin: auto;
+            color: #000000;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .map-wrapper {
+            width: 100%;
+            height: 550px;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            background: transparent !important;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            /*filter: grayscale(100%) contrast(1.1);*/
+        }
+
+        .location-card {
+            position: absolute;
+            left: 40px;
+            bottom: 40px;
+            background: rgba(17, 17, 17, 0.92);
+            backdrop-filter: blur(10px);
+            padding: 28px;
+            border-radius: 20px;
+            max-width: 320px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .location-card h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .location-card p {
+            color: #d4d4d4;
+            line-height: 1.7;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .location-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #111;
+            background: #fff;
+            padding: 14px 22px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .location-btn:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+
+    <section class="map-section">
+
+        <div class="map-top">
+            <span>Prime Connectivity</span>
+            <h2>Connected To Every Important Destination</h2>
+            <p>
+                Enjoy seamless access to highways, railway stations, airports,
+                hospitals, schools, and lifestyle destinations from your location.
+            </p>
+        </div>
+
+        <div class="map-wrapper">
+
+            <!-- Replace the location URL below with your Google Map Embed Link -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3777.7062863164942!2d73.49484077593118!3d18.766652061609744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2aa5a4d4d8c43%3A0x5fd47d8efc49e9b6!2sSidhu%20Punjabi%20Dhaba!5e0!3m2!1sen!2sin!4v1779105214672!5m2!1sen!2sin"
+                allowfullscreen="" loading="lazy">
+            </iframe>
+
+            <!--<div class="location-card">
+                <h3>Your Location</h3>
+
+`                <p>
+                    Strategically located with smooth connectivity to Mumbai, Pune,
+                    expressways, tourist attractions, and daily essentials.
+                </p>
+
+                <a href="#" class="location-btn">
+                    Explore Location →
+                </a>
+            </div>-->
+
+        </div>
+
+    </section>
+
+    <script>
+        const card = document.querySelector(".location-card");
+        if (card) {
+            window.addEventListener("mousemove", (e) => {
+                const x = (window.innerWidth / 2 - e.pageX) / 90;
+                const y = (window.innerHeight / 2 - e.pageY) / 90;
+                card.style.transform = `translate(${x}px, ${y}px)`;
+            });
+        }
+    </script>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <!-- Left Logo -->
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo">
+                </a>
+
+                <span>|</span>
+
+                <a href="index.html">
+                    <img src="image/AVL White SVG .svg" alt="AVL Logo" style="width: 80px;">
+                </a>
+            </div>
+
+            <div class="footer-logo-right">
+                <a href="index.html">
+                    <img src="image/Antaaya Villa Lonavala Logo.png" alt="Akruti Logo">
+                </a>
+            </div>
+        </div>
+
+        <!-- Middle Section -->
+        <div class="footer-middle">
+            <!-- India Map -->
+            <div class="footer-map">
+                <img src="image/white-world-map.png" alt="India Map">
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <!--<li><a href="#">Career</a></li>-->
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>NH-4 Mumbai-Pune Highway,<br>
+                    Lonavala, Pune,<br>
+                    Maharashtra, India. - 410405</p>
+
+                <p>Email: avlinfoakruti@gmail.com</p>
+                <p>Phone: +91 8007-44-9944</p>
+
+                <div class="social-icons footer-follow-icons">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 Akruti Developer. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>|</span>
+                <a href="terms.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+91 8007-44-9944" class="floating-btn all-btn" title="Contact All">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918007449944" class="floating-btn whatsapp-btn" title="Contact on WhatsApp"
+            target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

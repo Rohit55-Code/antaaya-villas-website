@@ -1,0 +1,8 @@
+# Real credentials — never commit this
+config.php
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

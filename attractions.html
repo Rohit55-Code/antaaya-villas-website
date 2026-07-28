@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attractions | Antaaya Villas</title>
+    <!-- Favicon -->
+    <link rel="icon" href="image/AVL White SVG .svg" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon-size.svg">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&family=Beau+Rivage&display=swap">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <style>
+        /* ════════════════════════════════════════
+       HERO SECTION  –  fully self-contained
+       ════════════════════════════════════════ */
+        .wj-hero {
+            --accent-blue: #1e90ff;
+            --accent-red: #76ca09;
+            --white: #ffffff;
+            --overlay: rgba(10, 20, 40, 0.38);
+            --tab-bg: rgba(255, 255, 255, 0.18);
+            --tab-active-bg: rgba(255, 255, 255, 0.92);
+            --tab-border: rgba(255, 255, 255, 0.4);
+            --transition: 0.85s cubic-bezier(0.77, 0, 0.18, 1);
+
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            /* change to any fixed height e.g. 700px */
+            overflow: hidden;
+            background: #0a1428;
+            font-family: 'Nunito', sans-serif;
+        }
+
+        /* ── SLIDES ── */
+        .wj-hero .wj-slider {
+            position: absolute;
+            inset: 0;
+        }
+
+        .wj-hero .wj-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            z-index: 0;
+            transition: opacity var(--transition);
+            pointer-events: none;
+        }
+
+        .wj-hero .wj-slide.active {
+            opacity: 1;
+            z-index: 1;
+            pointer-events: auto;
+        }
+
+        /* Background zoom */
+        .wj-hero .wj-slide-bg {
+            position: absolute;
+            inset: -8%;
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.08);
+            transition: transform 7s ease;
+            filter: brightness(0.72);
+        }
+
+        .wj-hero .wj-slide.active .wj-slide-bg {
+            transform: scale(1);
+        }
+
+        .wj-hero .wj-slide:nth-child(1) .wj-slide-bg {
+            background-image: url('image/main/attractions/magic-mountain.jpg');
+        }
+
+        .wj-hero .wj-slide:nth-child(2) .wj-slide-bg {
+            background-image: url('image/main/attractions/wetn-joy.jpg');
+        }
+
+        .wj-hero .wj-slide:nth-child(3) .wj-slide-bg {
+            background-image: url('image/main/attractions/paragliding.jpg');
+        }
+
+        .wj-hero .wj-slide:nth-child(4) .wj-slide-bg {
+            background-image: url('image/main/attractions/della-adv.jpg');
+        }
+
+        .wj-hero .wj-slide:nth-child(5) .wj-slide-bg {
+            background-image: url('image/main/attractions/Imagicaa.jpg');
+        }
+
+        .wj-hero .wj-slide-overlay {
+            position: absolute;
+            inset: 0;
+            background: var(--overlay);
+        }
+
+        /* ── TOP HEADING ── */
+        .wj-hero .wj-heading {
+            position: absolute;
+            top: 130px;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            text-align: center;
+            padding: 28px 20px 0;
+            pointer-events: none;
+        }
+
+        .wj-hero .wj-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: clamp(1rem, 2.8vw, 2.5rem);
+            letter-spacing: 0.07em;
+            color: var(--white);
+            text-shadow: 0 2px 24px rgba(0, 0, 0, 0.55);
+            font-weight: 400;
+        }
+
+        /* ── BOTTOM LEFT CONTENT ── */
+        .wj-hero .wj-slide-content {
+            position: absolute;
+            bottom: 70px;
+            left: 60px;
+            z-index: 10;
+            max-width: 500px;
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.7s 0.3s ease, transform 0.7s 0.3s ease;
+        }
+
+        .wj-hero .wj-slide.active .wj-slide-content {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .wj-hero .wj-logo-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            border-radius: 14px;
+            padding: 10px 18px;
+            margin-bottom: 5px;
+        }
+
+
+
+        .wj-hero .wj-logo-text {
+            font-family: 'Beau Rivage', cursive;
+            font-size: 1.55rem;
+            line-height: 1;
+        }
+
+        .wj-hero .wj-logo-text img {
+            width: 100px;
+            height: auto;
+            max-width: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+
+
+        .wj-hero .wj-tagline {
+            font-family: 'Beau Rivage', cursive;
+            font-size: 30px;
+            color: rgba(255, 255, 255, 0.88);
+            margin-bottom: 12px;
+            letter-spacing: 0.02em;
+        }
+
+        .wj-hero .wj-description {
+            font-size: 0.82rem;
+            font-weight: 300;
+            color: rgba(255, 255, 255, 0.72);
+            line-height: 1.7;
+            letter-spacing: 0.03em;
+            text-align: left;
+        }
+
+        /* ── RIGHT SIDE TABS ── */
+        .wj-hero .wj-tabs {
+            position: absolute;
+            right: 28px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 60;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            align-items: flex-end;
+        }
+
+        .wj-hero .wj-tab-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        .wj-hero .wj-tab-label {
+            background: var(--tab-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--tab-border);
+            color: rgba(255, 255, 255, 0.85);
+            font-family: 'Nunito', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            padding: 5px 14px;
+            border-radius: 20px;
+            white-space: nowrap;
+            opacity: 0;
+            transform: translateX(14px);
+            transition: opacity 0.25s ease, transform 0.25s ease, background 0.25s;
+            pointer-events: none;
+        }
+
+        .wj-hero .wj-tab-item:hover .wj-tab-label,
+        .wj-hero .wj-tab-item.active .wj-tab-label {
+            opacity: 1;
+            transform: translateX(0);
+            background: var(--tab-active-bg);
+            color: #1a2a3a;
+        }
+
+        .wj-hero .wj-tab-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--tab-bg);
+            backdrop-filter: blur(10px);
+            border: 2px solid var(--tab-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.85);
+            letter-spacing: 0.05em;
+            transition: background 0.3s, border-color 0.3s, transform 0.3s, color 0.3s;
+            flex-shrink: 0;
+        }
+
+        .wj-hero .wj-tab-item.active .wj-tab-dot {
+            background: var(--white);
+            color: #1a2a3a;
+            border-color: var(--white);
+            transform: scale(1.12);
+            box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.22);
+        }
+
+        .wj-hero .wj-tab-item:hover .wj-tab-dot {
+            background: rgba(255, 255, 255, 0.45);
+            border-color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* ── PROGRESS BAR ── */
+        .wj-hero .wj-progress {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            width: 0%;
+            background: linear-gradient(90deg, var(--accent-blue), var(--accent-red));
+            z-index: 70;
+        }
+
+        /* ── SLIDE COUNTER ── */
+        .wj-hero .wj-counter {
+            position: absolute;
+            bottom: 40px;
+            right: 88px;
+            z-index: 60;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.55);
+            letter-spacing: 0.15em;
+        }
+
+        .wj-hero .wj-counter .current {
+            color: var(--white);
+            font-size: 20px;
+        }
+    </style>
+
+    <!-- Navbar -->
+    <header>
+
+        <!-- Navbar Wrapper -->
+        <div class="navbar-wrapper" id="navWrapper">
+            <nav class="navbar" id="navbar">
+
+                <div class="nav-logo-group">
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Akruti White Background Logo.svg" alt="Villa Logo">
+                    </a>
+                    <span class="nav-logo-divider" aria-hidden="true"></span>
+                    <a href="home.html" class="nav-logo" aria-label="Home">
+                        <img src="image/Antaaya Villa Lonavala Logo.png" alt="Villa Logo">
+                    </a>
+                </div>
+
+                <!-- Links -->
+                <ul class="nav-links" role="list">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- Right Actions -->
+                <div class="nav-actions">
+                    <a class="nav-cta" href="booking.html">Book Now</a>
+                    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+            </nav>
+        </div>
+
+        <!-- Mobile Full-Screen Menu -->
+        <div class="nav-mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="avlclub.html">AVL Club</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="booking.html" class="mobile-cta">Book Now</a>
+        </div>
+
+    </header>
+
+    <!-- hero section in front on first bg img-->
+    <section class="hero" id="attractions">
+        <video id="bg-video" class="hero-video" autoplay muted loop playsinline preload="auto">
+            <source src="video/attractions.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-black-overlay"></div>
+
+        <div class="hero-head-overlay">
+            <div class="hero-left">
+                <h1 class="page-heading">
+                    <em>Attractions</em>
+                    <span class="amp-exp">
+                        <span class="small-label">&</span>
+                        <em>Experiences.</em>
+                    </span>
+                </h1>
+            </div>
+            <div class="hero-center">
+                <p class="hero-stat-label">Nearby Attractions</p>
+                <span class="hero-stat-num">24 <em>+</em></span>
+            </div>
+
+            <div class="hero-right">
+                <a href="#carousel-section-id" class="hero-scroll-hint">
+                    <div class="hero-scroll-line"></div>
+                    <div class="hero-scroll-label">Discover</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section Styles and Script -->
+    <style>
+        /* ── Section ── */
+        .carousel-section {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        /* ── Background Layer (scoped inside section) ── */
+        #bg-layer {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            background-size: cover;
+            background-position: center;
+            transition: background-image 0s;
+        }
+
+        #bg-layer .bg-img {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            transition: opacity 1.1s ease;
+        }
+
+        #bg-layer::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            z-index: 1;
+        }
+
+        /* ── Heading ── */
+        .carousel-section .carousel-section-heading {
+            position: relative;
+            z-index: 2;
+            font-family: 'Playfair Display', serif;
+            font-weight: 300;
+            font-size: 30px;
+            line-height: 1.1;
+            text-align: left;
+            letter-spacing: -0.02em;
+            color: #fff;
+            margin-bottom: 5px;
+            margin-top: 40px;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .carousel-section .carousel-section-heading em {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #fff;
+            font-weight: 400;
+            font-size: clamp(42px, 6vw, 80px);
+        }
+
+        /* ── Tagline ── */
+        .tagline-wrapper {
+            position: relative;
+            z-index: 2;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            margin-top: 40px;
+            overflow: hidden;
+            position: relative;
+            max-width: 900px;
+            width: 100%;
+            opacity: 0;
+        }
+
+        .tagline {
+            position: absolute;
+            font-family: 'Beau Rivage', cursive;
+            font-weight: 500;
+            font-size: 28px;
+            letter-spacing: 0.05em;
+            color: rgba(255, 255, 255, 0.788);
+            text-align: center;
+            transition: opacity 0.5s ease, transform 0.5s ease;
+
+        }
+
+        .tagline span {
+            color: #76ca09;
+        }
+
+        .tagline.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .tagline.out-up {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+
+        .tagline.out-down {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .tagline.in-down {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        /* ── Carousel Wrapper ── */
+        .carousel-wrapper {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+        }
+
+        /* ── Arrow Buttons ── */
+        .arrow-btn {
+            position: absolute;
+            z-index: 10;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            background: rgba(255, 255, 255, 0.05);
+            color: #fff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(8px);
+            transition: background 0.3s ease, border-color 0.3s ease, transform 0.25s ease;
+            top: 50%;
+            transform: translateY(-50%);
+            outline: none !important;
+        }
+
+        .arrow-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.5);
+            transform: translateY(-50%) scale(1.08);
+        }
+
+        .arrow-btn:active {
+            transform: translateY(-50%) scale(0.96);
+        }
+
+        .arrow-btn svg {
+            width: 20px;
+            height: 20px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+
+
+        .arrow-left {
+            left: clamp(16px, 5vw, 80px);
+        }
+
+        .arrow-right {
+            right: clamp(16px, 5vw, 80px);
+        }
+
+        /* ── Cards Track ── */
+        .cards-track {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            perspective: 1600px;
+            perspective-origin: 50% 50%;
+            height: calc(380px + 80px);
+            width: 100%;
+            position: relative;
+        }
+
+        /* ── Card ── */
+        .card {
+            position: absolute;
+            width: 260px;
+            height: 380px;
+            border-radius: 20px;
+            border: none;
+            overflow: hidden;
+            cursor: pointer;
+            will-change: transform, opacity, filter;
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+            background-color: #000;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            transform-style: preserve-3d;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            pointer-events: none;
+            user-select: none;
+            border: none;
+            border-radius: inherit;
+            background-color: transparent;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.1) 55%, transparent 100%);
+            z-index: 1;
+            border-radius: inherit;
+            background-clip: padding-box;
+        }
+
+        .card-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 2;
+            padding: 28px 22px 24px;
+        }
+
+        .card-place {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 400;
+            font-size: 22px;
+            line-height: 1.2;
+            color: #fff;
+            margin-bottom: 4px;
+        }
+
+        .card-country {
+            font-family: 'Jost', sans-serif;
+            font-weight: 300;
+            font-size: 12px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.55);
+        }
+
+        /* ── Dots ── */
+        .dots {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 52px;
+            opacity: 0;
+        }
+
+        .carousel-section.animate .carousel-section-heading,
+        .carousel-section.animate .tagline-wrapper,
+        .carousel-section.animate .carousel-wrapper,
+        .carousel-section.animate .dots {
+            animation: fadeUp 0.9s ease forwards;
+        }
+
+        .carousel-section.animate .carousel-section-heading {
+            animation-delay: 0.2s;
+        }
+
+        .carousel-section.animate .tagline-wrapper {
+            animation-delay: 0.45s;
+        }
+
+        .carousel-section.animate .carousel-wrapper {
+            animation-delay: 0.65s;
+        }
+
+        .carousel-section.animate .dots {
+            animation-delay: 0.85s;
+        }
+
+        .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: background 0.4s ease, transform 0.4s ease;
+        }
+
+        .dot.active {
+            background: #fff;
+            transform: scale(1.4);
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section" id="carousel-section-id">
+
+        <div id="bg-layer">
+            <div class="bg-img" id="bg-a"></div>
+            <div class="bg-img" id="bg-b" style="opacity:0"></div>
+        </div>
+
+        <h2 class="carousel-section-heading">Discover<br><em>Extraordinary </em> places</h2>
+
+        <div class="tagline-wrapper" id="tagline-wrapper"></div>
+
+        <div class="carousel-wrapper">
+            <button class="arrow-btn arrow-left" id="prev" aria-label="Previous">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+            </button>
+            <div class="cards-track" id="cards-track"></div>
+            <button class="arrow-btn arrow-right" id="next" aria-label="Next">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="9 18 15 12 9 6" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="dots" id="dots"></div>
+
+
+    </section>
+
+    <!-- Carousel Section Script -->
+    <script>
+        const places = [
+            //01
+            {
+                name: "Pawna Lake",
+                country: "36 min Away",
+                tagline: "Where Monsoon <span>Beauty</span> Turns Iconic",
+                img: "image/main/attractions/pwna-lake.avif"
+            },
+            //02
+
+            //03
+
+            //04
+            {
+                name: "Tikona Fort",
+                country: "45 min Away",
+                tagline: "A Historic Landmark with Elite <span>Charm</span>",
+                img: "image/main/attractions/Tikona-fort.jpg"
+            },
+            //05
+            {
+                name: "Vishapur Fort",
+                country: "28 min Away",
+                tagline: "A Majestic <span>Address</span> Inspired by Timeless History",
+                img: "image/main/attractions/visapur-fort.png"
+            },
+            //06
+            {
+                name: "Morgiri Fort",
+                country: "47 min Away",
+                tagline: "A Heritage <span>Escape</span> Beyond Ordinary-R",
+                img: "image/main/attractions/Morgiri-fort1.png"
+            },
+            //07
+            {
+                name: "korigad Fort",
+                country: "57 min Away",
+                tagline: "A Legendary Stronghold of <span>Refinement</span>",
+                img: "image/main/attractions/korigad-fort.png"
+            },
+            //08
+            {
+                name: "Khandi Waterfall",
+                country: "20 min Away",
+                tagline: "Where Monsoon <span>Beauty</span> Turns Iconic",
+                img: "image/main/attractions/khandi-waterfall.png"
+            },
+            //09
+            {
+                name: "Shivling Point",
+                country: "35 min Away",
+                tagline: "<span>Breathe</span> the Heights of Elegance",
+                img: "image/main/attractions/shivling-point.jpg"
+            },
+            //10
+            {
+                name: "Lion's Point",
+                country: "20 min Away",
+                tagline: "A Destination Crafted for <span>Prestige</span>.",
+                img: "image/main/attractions/Lion-point-lonavala.png"
+            },
+            //11
+            {
+                name: "Tiger Point",
+                country: "35 min Away",
+                tagline: "Where <span>Nature</span> Turns Iconic",
+                img: "image/main/attractions/tiger-point.png"
+            },
+            //12
+            {
+                name: "Bhushi Dam",
+                country: "26 min Away",
+                tagline: "The <span>Charm</span> of Waterside Grandeur-R",
+                img: "image/main/attractions/Bhushi-Dam.png"
+            },
+            //13
+            {
+                name: "Kataldhar Waterfall",
+                country: "20 min Away",
+                tagline: "Flowing Through Nature’s Finest <span>Luxury</span>",
+                img: "image/main/attractions/kataldhara-waterfall.png"
+            },
+            //14
+            {
+                name: "lohagad Fort",
+                country: "28 min Away",
+                tagline: "Stone <span>Gateways</span> with Monumental Presence-R",
+                img: "image/main/attractions/lohagad-fort-lonavala.png"
+            },
+            //15
+            {
+                name: "Duke's Nose",
+                country: "27 min Away",
+                tagline: "Open <span>Landscapes</span> with Lavish Appeal",
+                img: "image/main/attractions/duke-nose.png"
+            }
+
+        ];
+
+        const N = places.length;
+
+        /* ── Layout config ── */
+        let CARD_W = 260;
+        let CARD_H = 380;
+        const SPACING = 300;   // horizontal distance between card slots
+        const TILT = 32;    // rotateY degrees per slot
+        const SCALE_STEP = 0.13;
+        const EASE = 'cubic-bezier(0.55, 0, 0.1, 1)';
+        const DUR = 680;   // ms
+
+        /* ── State ── */
+        let animating = false;
+        let current = 0;
+
+        /* ── DOM refs ── */
+        const track = document.getElementById('cards-track');
+        const dotsEl = document.getElementById('dots');
+        const bgA = document.getElementById('bg-a');
+        const bgB = document.getElementById('bg-b');
+        const taglineWrapper = document.getElementById('tagline-wrapper');
+        let activeBg = 'a';
+
+        /* ── Build cards ── */
+        const cardEls = places.map((p, i) => {
+            const card = document.createElement('div');
+            card.className = 'card';
+            card.style.backgroundImage = `url(${p.img})`;
+            card.innerHTML = `
+    <img src="${p.img}" alt="${p.name}" loading="lazy" draggable="false">
+    <div class="card-info">
+      <div class="card-place">${p.name}</div>
+      <div class="card-country">${p.country}</div>
+    </div>`;
+            card.addEventListener('click', () => { if (!animating) goTo(i); });
+            track.appendChild(card);
+            return card;
+        });
+
+        // Update CARD_W / CARD_H to actual rendered card size (fixes centering on mobile)
+        if (cardEls.length > 0) {
+            CARD_W = cardEls[0].offsetWidth || CARD_W;
+            CARD_H = cardEls[0].offsetHeight || CARD_H;
+        }
+
+        // Recompute sizes and positions on resize
+        window.addEventListener('resize', () => {
+            if (cardEls.length > 0) {
+                CARD_W = cardEls[0].offsetWidth || CARD_W;
+                CARD_H = cardEls[0].offsetHeight || CARD_H;
+                applyPositions(current);
+            }
+        });
+
+        /* ── Build taglines ── */
+        const taglineEls = places.map(p => {
+            const span = document.createElement('div');
+            span.className = 'tagline in-down';
+            span.innerHTML = p.tagline;
+            taglineWrapper.appendChild(span);
+            return span;
+        });
+
+        /* ── Build dots ── */
+        places.forEach((_, i) => {
+            const dot = document.createElement('div');
+            dot.className = 'dot' + (i === 0 ? ' active' : '');
+            dot.addEventListener('click', () => { if (!animating) goTo(i); });
+            dotsEl.appendChild(dot);
+        });
+
+        /* ─────────────────────────────────────────
+           Core: compute each card's visual slot
+           relative position is fractional offset
+           from the current center (wraps around N)
+        ───────────────────────────────────────── */
+        function getRelPos(cardIdx, centerOff) {
+            // raw distance in slot units
+            let rel = cardIdx - centerOff;
+            // wrap to [-N/2, N/2]
+            while (rel > N / 2) rel -= N;
+            while (rel < -N / 2) rel += N;
+            return rel;
+        }
+
+        function applyPositions(centerOff) {
+            const halfW = track.offsetWidth / 2;
+            const halfH = CARD_H / 2;
+
+            cardEls.forEach((card, i) => {
+                const rel = getRelPos(i, centerOff);
+                const absRel = Math.abs(rel);
+
+                // cards beyond ±4.5 slots: hide
+                if (absRel > 4.5) {
+                    card.style.cssText = `
+        left: ${halfW - CARD_W / 2}px;
+        top:  ${halfH - CARD_H / 2 + 40}px;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 0;
+        transform: rotateY(${rel > 0 ? 80 : -80}deg) scale(0.2);
+        transition: none;
+      `;
+                    return;
+                }
+
+                const tx = rel * SPACING * (1 - absRel * 0.08);
+                const ry = -rel * TILT;
+                const scale = Math.max(0.3, 1 - absRel * SCALE_STEP);
+                const opac = Math.max(0, 1 - absRel * 0.22);
+                const bright = Math.max(0.25, 1 - absRel * 0.18);
+                const zi = Math.round(10 - absRel * 2);
+
+                card.style.cssText = `
+      left: ${halfW - CARD_W / 2}px;
+      top:  ${halfH - CARD_H / 2 + 40}px;
+      opacity: ${opac};
+      pointer-events: ${absRel < 4.5 ? 'auto' : 'none'};
+      z-index: ${zi};
+      transform: translateX(${tx}px) rotateY(${ry}deg) scale(${scale});
+      filter: brightness(${bright});
+      transition: transform ${DUR}ms ${EASE},
+                  opacity   ${DUR}ms ${EASE},
+                  filter    ${DUR}ms ${EASE};
+    `;
+            });
+        }
+
+        /* ── Background crossfade ── */
+        function updateBackground(idx) {
+            const url = `url(${places[idx].img})`;
+            if (activeBg === 'a') {
+                bgB.style.backgroundImage = url;
+                bgB.style.opacity = '1';
+                bgA.style.opacity = '0';
+                activeBg = 'b';
+            } else {
+                bgA.style.backgroundImage = url;
+                bgA.style.opacity = '1';
+                bgB.style.opacity = '0';
+                activeBg = 'a';
+            }
+        }
+
+        /* ── Tagline swap ── */
+        function updateTagline(newIdx, dir) {
+            const prevEl = taglineEls.find(el => el.classList.contains('active'));
+            if (prevEl && prevEl !== taglineEls[newIdx]) {
+                prevEl.classList.remove('active');
+                prevEl.classList.add(dir > 0 ? 'out-up' : 'out-down');
+                setTimeout(() => {
+                    prevEl.classList.remove('out-up', 'out-down');
+                    prevEl.classList.add('in-down');
+                }, 520);
+            }
+            const next = taglineEls[newIdx];
+            next.classList.remove('active', 'out-up', 'out-down', 'in-down');
+            next.style.transition = 'none';
+            next.style.opacity = '0';
+            next.style.transform = dir > 0 ? 'translateY(20px)' : 'translateY(-20px)';
+            requestAnimationFrame(() => {
+                next.style.transition = '';
+                next.style.opacity = '';
+                next.style.transform = '';
+                next.classList.add('active');
+            });
+        }
+
+        /* ── Dots ── */
+        function updateDots(idx) {
+            document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i === idx));
+        }
+
+        /* ── goTo — circular loop navigation ── */
+        function goTo(idx, dir) {
+            if (idx === current || animating) return;
+            animating = true;
+
+            const d = dir !== undefined ? dir
+                : (() => {
+                    const fw = ((idx - current) + N) % N;
+                    const bw = ((current - idx) + N) % N;
+                    return fw <= bw ? 1 : -1;
+                })();
+
+            /* For the wrap-around illusion:
+               When a card exits one side it needs to instantly teleport
+               to the far opposite side before CSS transition kicks in.
+               We do this by: for each card that will "loop around",
+               briefly remove its transition, snap its position to the
+               incoming side, then re-add transition so it animates in. */
+
+            const prevCenter = current;
+            current = idx;
+
+            // Cards that need to teleport: those that jump across the wrap boundary
+            // i.e. their rel pos flips sign dramatically on this move
+            cardEls.forEach((card, i) => {
+                const relBefore = getRelPos(i, prevCenter);
+                const relAfter = getRelPos(i, current);
+                // If the card crossed the wrap (sign flip + large jump), teleport it
+                const crossed = Math.abs(relBefore - relAfter) > N / 2;
+                if (crossed) {
+                    // snap without transition to the far side
+                    const halfW = track.offsetWidth / 2;
+                    const halfH = CARD_H / 2;
+                    const snapRel = relAfter > 0 ? -(N / 2) : (N / 2);
+                    const tx = snapRel * SPACING;
+                    const ry = -snapRel * TILT;
+                    const sc = Math.max(0.25, 1 - Math.abs(snapRel) * SCALE_STEP);
+                    card.style.transition = 'none';
+                    card.style.transform = `translateX(${tx}px) rotateY(${ry}deg) scale(${sc})`;
+                    card.style.opacity = '0';
+                }
+            });
+
+            // Force reflow so the snap positions are painted before we re-enable transitions
+            track.getBoundingClientRect();
+
+            // Now animate everyone to their new positions
+            applyPositions(current);
+            updateTagline(current, d);
+            updateBackground(current);
+            updateDots(current);
+
+            setTimeout(() => { animating = false; }, DUR + 50);
+        }
+
+        function next() { goTo((current + 1) % N, 1); }
+        function prev() { goTo((current - 1 + N) % N, -1); }
+
+        document.getElementById('next').addEventListener('click', next);
+        document.getElementById('prev').addEventListener('click', prev);
+        document.addEventListener('keydown', e => {
+            if (e.key === 'ArrowRight') next();
+            if (e.key === 'ArrowLeft') prev();
+        });
+
+        /* Touch / swipe */
+        let touchStartX = 0;
+        track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+        track.addEventListener('touchend', e => {
+            const dx = touchStartX - e.changedTouches[0].clientX;
+            if (Math.abs(dx) > 50) dx > 0 ? next() : prev();
+        }, { passive: true });
+
+        /* ── Init ── */
+        const carouselSection = document.getElementById('carousel-section-id');
+        let carouselStarted = false;
+
+        function startCarousel() {
+            if (carouselStarted) return;
+            carouselStarted = true;
+            carouselSection.classList.add('animate');
+            bgA.style.backgroundImage = `url(${places[0].img})`;
+            bgA.style.opacity = '1';
+            requestAnimationFrame(() => {
+                requestAnimationFrame(() => {
+                    applyPositions(0);
+                    taglineEls[0].classList.remove('in-down');
+                    taglineEls[0].classList.add('active');
+                });
+            });
+        }
+
+        bgA.style.backgroundImage = `url(${places[0].img})`;
+        bgA.style.opacity = '1';
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    startCarousel();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.18 });
+
+        observer.observe(carouselSection);
+    </script>
+
+
+    <!-- ═══════════════════════════════════════
+     ACTIVITY SECTION — copy everything below
+     ═══════════════════════════════════════ -->
+    <section class="wj-hero">
+
+        <!-- Top Heading -->
+        <div class="wj-heading">
+            <h2>The Perfect Place For Fun &amp; Laughter</h2>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="wj-progress" id="wjProgress"></div>
+
+        <!-- Slide Counter -->
+        <div class="wj-counter">
+            <span class="current" id="wjCurrentNum">01</span>&nbsp;/&nbsp;05
+        </div>
+
+        <!-- Right Tabs -->
+        <nav class="wj-tabs" id="wjTabs">
+            <div class="wj-tab-item active" data-index="0">
+                <div class="wj-tab-label">Wet'n Joy</div>
+                <div class="wj-tab-dot"></div>
+            </div>
+            <div class="wj-tab-item" data-index="1">
+                <div class="wj-tab-label">Magic Mountain</div>
+                <div class="wj-tab-dot"></div>
+            </div>
+            <div class="wj-tab-item" data-index="2">
+                <div class="wj-tab-label">Kamshet Paragliding</div>
+                <div class="wj-tab-dot"></div>
+            </div>
+            <div class="wj-tab-item" data-index="3">
+                <div class="wj-tab-label">Della Adventure Park</div>
+                <div class="wj-tab-dot"></div>
+            </div>
+            <div class="wj-tab-item" data-index="4">
+                <div class="wj-tab-label">Imagicaa</div>
+                <div class="wj-tab-dot"></div>
+            </div>
+        </nav>
+
+        <!-- Slides -->
+        <div class="wj-slider" id="wjSlider">
+
+            <!-- 01 -->
+            <div class="wj-slide active">
+                <div class="wj-slide-bg"></div>
+                <div class="wj-slide-overlay"></div>
+                <div class="wj-slide-content">
+                    <div class="wj-logo-badge">
+
+                        <div class="wj-logo-text">
+                            <img src="image/wetnjoy logo.png" alt="Logo" />
+                        </div>
+                    </div>
+                    <div class="wj-tagline">Beyond Splash, Beyond Ordinary</div>
+                    <p class="wj-description">A destination where refined entertainment meets immersive water adventures
+                        in a luxurious setting.</p>
+                </div>
+            </div>
+
+            <!-- 02 -->
+            <div class="wj-slide">
+                <div class="wj-slide-bg"></div>
+                <div class="wj-slide-overlay"></div>
+                <div class="wj-slide-content">
+                    <div class="wj-logo-badge">
+
+                        <div class="wj-logo-text">
+                            <img src="image/magic-mountain-logo.png" alt="Logo" />
+                        </div>
+                    </div>
+                    <div class="wj-tagline">Where Excitement Reaches New Heights</div>
+                    <p class="wj-description">A premium recreation destination offering immersive attractions and scenic
+                        charm.</p>
+                </div>
+            </div>
+
+            <!-- 03 -->
+            <div class="wj-slide">
+                <div class="wj-slide-bg"></div>
+                <div class="wj-slide-overlay"></div>
+                <div class="wj-slide-content">
+                    <div class="wj-logo-badge">
+
+                        <div class="wj-logo-text">
+                            <img src="image/Paragliding-Logo.png" alt="Logo" />
+                        </div>
+                    </div>
+                    <div class="wj-tagline">Speed, splash &amp; smiles</div>
+                    <p class="wj-description">A premium paragliding destination offering breathtaking aerial views and
+                        unforgettable adventures.</p>
+                </div>
+            </div>
+
+            <!-- 04 -->
+            <div class="wj-slide">
+                <div class="wj-slide-bg"></div>
+                <div class="wj-slide-overlay"></div>
+                <div class="wj-slide-content">
+                    <div class="wj-logo-badge">
+
+                        <div class="wj-logo-text">
+                            <img src="image/della-adv-logo.png" alt="Logo" />
+                        </div>
+                    </div>
+                    <div class="wj-tagline">Nature meets adventure</div>
+                    <p class="wj-description">Discover an extraordinary blend of adventure, freedom, and panoramic
+                        beauty.</p>
+                </div>
+            </div>
+
+            <!-- 05 -->
+            <div class="wj-slide">
+                <div class="wj-slide-bg"></div>
+                <div class="wj-slide-overlay"></div>
+                <div class="wj-slide-content">
+                    <div class="wj-logo-badge">
+
+                        <div class="wj-logo-text">
+                            <img src="image/Imagicaa Logo.png" alt="Logo" />
+                        </div>
+                    </div>
+                    <div class="wj-tagline">Golden memories await</div>
+                    <p class="wj-description">A vibrant water destination offering immersive adventures, joyful escapes,
+                        and refined experiences.</p>
+                </div>
+            </div>
+
+        </div><!-- /wj-slider -->
+
+    </section>
+
+
+    <!-- Activity Section Script -->
+    <script>
+        (function () {
+            const hero = document.querySelector('.wj-hero');
+            const slides = hero.querySelectorAll('.wj-slide');
+            const tabItems = hero.querySelectorAll('.wj-tab-item');
+            const progress = hero.querySelector('#wjProgress');
+            const counter = hero.querySelector('#wjCurrentNum');
+
+            let current = 0;
+            let autoTimer = null;
+            let progTimer = null;
+            const INTERVAL = 5000;
+
+            function pad(n) { return String(n + 1).padStart(2, '0'); }
+
+            function goTo(idx) {
+                slides[current].classList.remove('active');
+                tabItems[current].classList.remove('active');
+                current = (idx + slides.length) % slides.length;
+                slides[current].classList.add('active');
+                tabItems[current].classList.add('active');
+                counter.textContent = pad(current);
+                resetProgress();
+            }
+
+            function resetProgress() {
+                clearInterval(progTimer);
+                progress.style.transition = 'none';
+                progress.style.width = '0%';
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        progress.style.transition = `width ${INTERVAL}ms linear`;
+                        progress.style.width = '100%';
+                    });
+                });
+            }
+
+            function startAutoplay() {
+                clearInterval(autoTimer);
+                autoTimer = setInterval(() => goTo(current + 1), INTERVAL);
+            }
+
+            tabItems.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    goTo(parseInt(tab.dataset.index));
+                    startAutoplay();
+                });
+            });
+
+            document.addEventListener('keydown', e => {
+                if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { goTo(current + 1); startAutoplay(); }
+                if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { goTo(current - 1); startAutoplay(); }
+            });
+
+            resetProgress();
+            startAutoplay();
+        })();
+    </script>
+
+    <style>
+        /* SECTION */
+
+        .temple-section {
+            width: 100%;
+            max-width: 95vw;
+            min-height: 100vh;
+            margin: 0 auto;
+            padding: 120px 24px 80px;
+            background: #ffffff;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+        /* HEADING */
+
+        .section-top {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-top h2 {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 40px;
+            font-weight: 700;
+            color: #000000;
+            letter-spacing: -1px;
+            margin-bottom: 14px;
+        }
+
+        .section-top p {
+            font-size: 16px;
+            color: rgb(37, 37, 37);
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        /* CARDS WRAPPER */
+
+        /* CARDS WRAPPER */
+        .cards-wrapper {
+            width: 100%;
+            display: flex;
+            gap: 14px;
+            height: 540px;
+        }
+
+        /* LEFT FEATURED IMAGE */
+        .featured-card {
+            position: relative;
+            flex: 1.4;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: default;
+        }
+
+        .featured-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.35s ease, transform 0.5s ease;
+        }
+
+        #featured-img {
+            transition: opacity 0.2s ease, transform 0.6s ease;
+        }
+
+        .featured-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.08));
+            z-index: 1;
+        }
+
+        .featured-card .card-content {
+            position: absolute;
+            left: 28px;
+            bottom: 24px;
+            z-index: 2;
+            color: #fff;
+        }
+
+        .featured-card .card-content h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 0 0 4px;
+        }
+
+        .featured-card .card-content p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            margin: 0;
+        }
+
+        /* RIGHT 2x2 GRID */
+        .grid-cards {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .image-card {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .image-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            display: block;
+        }
+
+        .image-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .image-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.05));
+            z-index: 1;
+        }
+
+        .image-card .card-content {
+            position: absolute;
+            left: 16px;
+            bottom: 14px;
+            z-index: 2;
+            color: #fff;
+        }
+
+        .image-card .card-content h3 {
+            font-size: 14px;
+            font-weight: 600;
+            margin: 0 0 3px;
+        }
+
+        .image-card .card-content p {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.8);
+            margin: 0;
+        }
+    </style>
+
+    <section class="temple-section">
+
+        <!-- HEADING -->
+        <div class="section-top">
+            <h2>Explore the Sacred Temples & Timeless <br> Historical Wonders Around You</h2>
+            <p>
+                Immerse yourself in spiritual serenity and timeless history through nearby temples and heritage
+                destinations.
+            </p>
+        </div>
+
+        <!-- CARDS -->
+        <div class="cards-wrapper">
+
+            <!-- LEFT FEATURED CARD -->
+            <div class="featured-card">
+                <img id="featured-img" src="image/main/attractions/ekvira-temple.png" alt="">
+                <div class="card-content">
+                    <h3 id="featured-title">Ekvira Devi Temple</h3>
+                    <p id="featured-dist">10 Min Away</p>
+                </div>
+            </div>
+
+            <!-- RIGHT 2x2 GRID -->
+            <div class="grid-cards">
+
+                <div class="image-card" data-src="image/main/attractions/karla-caves.png" data-title="Karla Caves"
+                    data-dist="10 Min Away">
+                    <img src="image/main/attractions/karla-caves.png" alt="">
+                    <div class="card-content">
+                        <h3>Karla Caves</h3>
+                        <p>10 Min Away</p>
+                    </div>
+                </div>
+
+                <div class="image-card" data-src="image/main/attractions/Wagheshwar-temple-lonavala.png"
+                    data-title="Wagheshwar Temple" data-dist="36 Min Away">
+                    <img src="image/main/attractions/Wagheshwar-temple-lonavala.png" alt="">
+                    <div class="card-content">
+                        <h3>Wagheshwar Temple</h3>
+                        <p>36 Min Away</p>
+                    </div>
+                </div>
+
+                <div class="image-card" data-src="image/main/attractions/shree-narayani-temple.png"
+                    data-title="Shree Narayni Temple" data-dist="21 Min Away">
+                    <img src="image/main/attractions/shree-narayani-temple.png" alt="">
+                    <div class="card-content">
+                        <h3>Shree Narayni Temple</h3>
+                        <p>21 Min Away</p>
+                    </div>
+                </div>
+
+                <div class="image-card" data-src="image/main/attractions/jayanand-dham.jpg"
+                    data-title="Jayanand Dham Temple" data-dist="12 Min Away">
+                    <img src="image/main/attractions/jayanand-dham.jpg" alt="">
+                    <div class="card-content">
+                        <h3>Jayanand Dham Temple</h3>
+                        <p>12 Min Away</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <script>
+        const gridCards = document.querySelectorAll(".image-card");
+        const featuredImg = document.getElementById("featured-img");
+        const featuredTitle = document.getElementById("featured-title");
+        const featuredDist = document.getElementById("featured-dist");
+
+        gridCards.forEach(card => {
+            card.addEventListener("click", () => {
+                const clickedSrc = card.dataset.src;
+                const clickedTitle = card.dataset.title;
+                const clickedDist = card.dataset.dist;
+
+                const prevSrc = featuredImg.src;
+                const prevTitle = featuredTitle.textContent;
+                const prevDist = featuredDist.textContent;
+
+                const cardImg = card.querySelector("img");
+                const cardTitle = card.querySelector("h3");
+                const cardDistEl = card.querySelector("p");
+
+                // --- FEATURED: fade new image ON TOP of old one ---
+                const featuredWrapper = featuredImg.parentElement;
+
+                const tempFeatured = document.createElement("img");
+                tempFeatured.src = clickedSrc;
+                tempFeatured.style.cssText = `
+                position: absolute; inset: 0;
+                width: 100%; height: 100%;
+                object-fit: cover;
+                opacity: 0;
+                transition: opacity 0.5s ease;
+                z-index: 0;
+            `;
+                featuredWrapper.appendChild(tempFeatured);
+
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        tempFeatured.style.opacity = "1";
+                    });
+                });
+
+                setTimeout(() => {
+                    featuredImg.src = clickedSrc;
+                    featuredTitle.textContent = clickedTitle;
+                    featuredDist.textContent = clickedDist;
+                    featuredWrapper.removeChild(tempFeatured);
+
+                    card.dataset.src = prevSrc;
+                    card.dataset.title = prevTitle;
+                    card.dataset.dist = prevDist;
+                }, 520);
+
+                // --- GRID CARD: same technique ---
+                const tempCard = document.createElement("img");
+                tempCard.src = prevSrc;
+                tempCard.style.cssText = `
+                position: absolute; inset: 0;
+                width: 100%; height: 100%;
+                object-fit: cover;
+                opacity: 0;
+                transition: opacity 0.5s ease;
+                z-index: 0;
+            `;
+                card.appendChild(tempCard);
+
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        tempCard.style.opacity = "1";
+                    });
+                });
+
+                setTimeout(() => {
+                    cardImg.src = prevSrc;
+                    cardTitle.textContent = prevTitle;
+                    cardDistEl.textContent = prevDist;
+                    card.removeChild(tempCard);
+                }, 520);
+            });
+        });
+    </script>
+
+    <!-- Attractions Map -->
+    <section class="attractions-map">
+        <div class="attractions-map-wrapper">
+            <img src="image/Map for brochure with logo.jpg" alt="Attractions Map" class="attractions-map-image">
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <!-- Left Logo -->
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="image/Akruti White Background Logo.svg" alt="Akruti Logo">
+                </a>
+
+                <span>|</span>
+
+                <a href="index.html">
+                    <img src="image/AVL White SVG .svg" alt="AVL Logo" style="width: 80px;">
+                </a>
+            </div>
+
+            <div class="footer-logo-right">
+                <a href="index.html">
+                    <img src="image/Antaaya Villa Lonavala Logo.png" alt="Akruti Logo">
+                </a>
+            </div>
+        </div>
+
+        <!-- Middle Section -->
+        <div class="footer-middle">
+            <!-- India Map -->
+            <div class="footer-map">
+                <img src="image/white-world-map.png" alt="India Map">
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="avlclub.html">AVL Club</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <!--<li><a href="#">Career</a></li>-->
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>NH-4 Mumbai-Pune Highway,<br>
+                    Lonavala, Pune,<br>
+                    Maharashtra, India. - 410405</p>
+
+                <p>Email: avlinfoakruti@gmail.com</p>
+                <p>Phone: +91 8007-44-9944</p>
+
+                <div class="social-icons footer-follow-icons">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 Akruti Developer. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>|</span>
+                <a href="terms.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+91 8007-44-9944" class="floating-btn all-btn" title="Contact All">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918007449944" class="floating-btn whatsapp-btn" title="Contact on WhatsApp"
+            target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
