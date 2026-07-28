@@ -38,7 +38,7 @@ Built as part of my ongoing work at Akruti Developer Ltd.
 ![Site walkthrough GIF](assets/screenshots/booking.png), ![Site walkthrough GIF](assets/screenshots/booking-form.png), ![Site walkthrough GIF](assets/screenshots/roi.png), ![Site walkthrough GIF](assets/screenshots/roi2.png)
 
 ### Mobile View
-<img src="assets/screenshots/mobile-view.png" width="320" alt="Mobile view screenshot"/>
+<img src="assets/screenshots/mobile-welcome.png" width="320" alt="Mobile view screenshot"/>
 
 </div>
 
